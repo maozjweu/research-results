@@ -1,4 +1,0 @@
-@echo off
-REM run-daemon.cmd - ?????? (?10??)
-cd /d "%~dp0.."
-node tools\daemon.js
