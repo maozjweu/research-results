@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:11:53.994Z",
+  "generatedAt": "2026-12-14T05:21:53.704Z",
   "domains": [
     {
       "id": "llm",
@@ -14,8 +14,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -624,7 +623,326 @@
         "Keqiang Li"
       ],
       "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an a",
+      "published": "2026-12-11T18:59:41Z",
+      "updated": "2026-12-11T18:59:41Z",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "arxivId": "2612.19034v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "summary": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal",
+      "published": "2026-12-11T18:59:17Z",
+      "updated": "2026-12-11T18:59:17Z",
+      "url": "https://arxiv.org/abs/2612.19032v1",
+      "arxivId": "2612.19032v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
+      "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+      "summary": "Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present DexAnchor, a video-to-robot system built around a relation-sp",
+      "published": "2026-12-11T16:57:15Z",
+      "updated": "2026-12-11T16:57:15Z",
+      "url": "https://arxiv.org/abs/2612.18819v1",
+      "arxivId": "2612.18819v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Gilbert Tanner",
+        "Matthias Heyrman",
+        "Mayank Mittal",
+        "Shengzhi Wang",
+        "Marco Hutter"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed to reason across tim",
+      "published": "2026-12-11T15:32:14Z",
+      "updated": "2026-12-11T15:32:14Z",
+      "url": "https://arxiv.org/abs/2612.18693v1",
+      "arxivId": "2612.18693v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Youngbeom Yoo",
+        "Seoung Wug Oh",
+        "Seon Joo Kim"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a rea",
+      "published": "2026-12-11T15:17:25Z",
+      "updated": "2026-12-11T15:17:25Z",
+      "url": "https://arxiv.org/abs/2612.18668v1",
+      "arxivId": "2612.18668v1",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Thinker Team",
+        "Peng Gao",
+        "Jichao Jiao",
+        "Wenhao Li",
+        "Chen Liao",
+        "Daqin Luo"
+      ],
+      "authorCount": 12
+    },
+    {
+      "domain": "emb",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "summary": "Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Rea",
+      "published": "2026-12-11T14:13:04Z",
+      "updated": "2026-12-11T14:13:04Z",
+      "url": "https://arxiv.org/abs/2612.18550v1",
+      "arxivId": "2612.18550v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yueci Deng",
+        "Junhui Chen",
+        "Yulong Wu",
+        "Menghong Xie",
+        "Yang Ju",
+        "Tao Wang"
+      ],
+      "authorCount": 33
+    },
+    {
+      "domain": "emb",
+      "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+      "summary": "World action models (WAMs) generate robot actions while predicting how these actions will change the scene. Nearly identical scenes may call for very different actions depending on what happened earlier. In long-horizon manipulation, a robot may need to keep an event in memory to choose the right action many steps later. During the intervening steps, a WAM can accurately predict scene changes and act correctly yet fa",
+      "published": "2026-12-11T12:06:19Z",
+      "updated": "2026-12-11T12:06:19Z",
+      "url": "https://arxiv.org/abs/2612.18403v1",
+      "arxivId": "2612.18403v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jiahao Liu",
+        "Yupeng Zheng",
+        "Chaoyue Li",
+        "Yuhang Zheng",
+        "Zhongpu Xia",
+        "Haoran Li"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
+      "summary": "A few demonstrations often cover only a small part of the workspace in which a robot must act. We study whether a frozen vision-language-action (VLA) policy can use these demonstrations to correct its actions while continuing to respond to the current scene. We introduce Residual Velocity Steering (RVS), a training-free, inversion-free adaptation method for flow-based policies. For each demonstrated action chunk, RVS",
+      "published": "2026-12-11T11:47:16Z",
+      "updated": "2026-12-11T11:47:16Z",
+      "url": "https://arxiv.org/abs/2612.18383v1",
+      "arxivId": "2612.18383v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinghua Guo",
+        "Tianxiao Bao",
+        "Xinrong Zheng",
+        "Mengyuan Zhang",
+        "Shibo He"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator",
+      "summary": "A hybrid geometric computed-torque (CT) controller for a custom-built quadrotor with an attached 2-DOF planar manipulator is implemented on an unmodified PX4 autopilot and evaluated in Software-In-The-Loop (SITL)/Gazebo simulations and in outdoor flights. The CT controller is derived from the fully coupled 8-DoF Euler-Lagrange (EL) model, and was tested only in RotorS simulations in prior work. The direct rotor alloc",
+      "published": "2026-12-11T11:41:28Z",
+      "updated": "2026-12-11T11:41:28Z",
+      "url": "https://arxiv.org/abs/2612.18377v1",
+      "arxivId": "2612.18377v1",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "authors": [
+        "Stamatina C. Barakou",
+        "Lorenzo Bonelli",
+        "Omar Manaf Azzawi",
+        "Costas S. Tzafestas",
+        "Kimon P. Valavanis"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes",
+      "summary": "Semantic occupancy prediction enables embodied agents to build 3D scene representations by integrating single-frame predictions into a streaming map. Existing ray-based Gaussian methods use rays for candidate sampling before independent regression, overlooking the relationships among candidates originating from the same pixel. For streaming mapping, dense Gaussian memory represents unknown space at high cost, while s",
+      "published": "2026-12-11T09:25:52Z",
+      "updated": "2026-12-11T09:25:52Z",
+      "url": "https://arxiv.org/abs/2612.18211v1",
+      "arxivId": "2612.18211v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Yanheng Wen",
+        "Jing Yang",
+        "Yuehai Chen",
+        "Yuewen Liu",
+        "Badong Chen",
+        "Shaoyi Du"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction",
+      "summary": "To enable scalable embodied AI and human-centric learning, recent methods increasingly use 3D hands recovered from Internet videos and egocentric capture devices. Since these sources span heterogeneous cameras and sensors, a unified model that can handle all of them is essential. We present MiroHand, a unified multimodal framework for world-space, metric-scale, egocentric hand reconstruction. MiroHand uses a Mixture-",
+      "published": "2026-12-11T09:21:24Z",
+      "updated": "2026-12-11T09:21:24Z",
+      "url": "https://arxiv.org/abs/2612.18207v1",
+      "arxivId": "2612.18207v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Yifan Wu",
+        "Boran Wang",
+        "Zijing Yang",
+        "Yuyang Yang",
+        "Jianibieke Adalibieke",
+        "Jiaxi Jiang"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Beyond Task Success in Language-Conditioned Robotics",
+      "summary": "Natural language offers a way to connect human intentions with robot actions. Understanding this connection requires examining how instructions are represented and translated into behavior. We bring together two empirical studies that examine this process in learned policies and language-guided control. The first investigates language grounding after finetuning vision-language-action models (VLAs) on a pick-up task u",
+      "published": "2026-12-11T08:49:19Z",
+      "updated": "2026-12-11T08:49:19Z",
+      "url": "https://arxiv.org/abs/2612.18169v1",
+      "arxivId": "2612.18169v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Margareta A. Kulcsar",
+        "Ege Gursoy",
+        "Raffaella Bernardi",
+        "Alessandro Suglia",
+        "Stefania Bracci",
+        "Joao Cavalcanti Santos"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+      "summary": "Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference in the recorded signals. Array pose therefore constitutes an important y",
+      "published": "2026-12-11T08:21:40Z",
+      "updated": "2026-12-11T08:21:40Z",
+      "url": "https://arxiv.org/abs/2612.18140v1",
+      "arxivId": "2612.18140v1",
+      "categories": [
+        "cs.SD",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yuanhang Qian",
+        "Hanchen Pei",
+        "Hao Zhang",
+        "Gongping Huang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory",
+      "summary": "Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations should guide decisions w",
+      "published": "2026-12-11T08:13:27Z",
+      "updated": "2026-12-11T08:13:27Z",
+      "url": "https://arxiv.org/abs/2612.18131v1",
+      "arxivId": "2612.18131v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yeyi Guan",
+        "Jihong Wang",
+        "Jiawei Tian",
+        "Ran Chen",
+        "Cheng Zhang",
+        "Wei Fang"
+      ],
+      "authorCount": 17
+    },
+    {
+      "domain": "emb",
+      "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+      "summary": "To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although vision-language-action (VLA) models have shown promising results toward generalist robot manipulation, they require large-scale action-labeled data, which remain expensive to collect. We introduce GLA, a VLA model pretrained on 14.1k hours of heterogeneous videos using l",
+      "published": "2026-12-11T07:18:56Z",
+      "updated": "2026-12-11T07:18:56Z",
+      "url": "https://arxiv.org/abs/2612.18079v1",
+      "arxivId": "2612.18079v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jung Min Lee",
+        "Kyuhwan Shim",
+        "Dowon Kim",
+        "Jisung Kim",
+        "Sihaeng Lee",
+        "Seung Hwan Kim"
+      ],
+      "authorCount": 8
     }
   ],
-  "total": 30
+  "total": 45
 }
