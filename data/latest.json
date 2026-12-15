@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:31:49.397Z",
+  "generatedAt": "2026-12-15T18:41:49.382Z",
   "domains": [
     {
       "id": "llm",
@@ -10,8 +10,7 @@
     {
       "id": "ad",
       "name": "自动驾驶",
-      "count": 0,
-      "error": "arxiv ad status 429"
+      "count": 15
     },
     {
       "id": "emb",
@@ -20,6 +19,316 @@
     }
   ],
   "items": [
+    {
+      "domain": "ad",
+      "title": "Reins: Agentic Autonomous Driving",
+      "summary": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, an",
+      "published": "2026-12-14T18:15:58Z",
+      "updated": "2026-12-14T18:15:58Z",
+      "url": "https://arxiv.org/abs/2612.22840v1",
+      "arxivId": "2612.22840v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Ellington Kirby",
+        "Elias Ramzi",
+        "Éloi Zablocki",
+        "Monika Wysoczanska",
+        "Amaia Cardiel",
+        "Andrei Bursuc"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+      "summary": "End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we propose an asymmetric learning framework that combines explicit physical safety supervision with imitation learning. Inspired by the first-order structure of constr",
+      "published": "2026-12-14T17:47:32Z",
+      "updated": "2026-12-14T17:47:32Z",
+      "url": "https://arxiv.org/abs/2612.22782v1",
+      "arxivId": "2612.22782v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Lechen Hu",
+        "Zhengxian Chen",
+        "Maolin Wang",
+        "Zhirong Liang",
+        "Mingxuan Zhang",
+        "Jun Li"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual fo",
+      "published": "2026-12-14T17:29:26Z",
+      "updated": "2026-12-14T17:29:26Z",
+      "url": "https://arxiv.org/abs/2612.22746v1",
+      "arxivId": "2612.22746v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Dongxu Wei",
+        "Minqing Huang",
+        "Tingguang Zhou",
+        "Hangning Zhou",
+        "Feiyang Tan",
+        "Mu Yang"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
+      "summary": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the ",
+      "published": "2026-12-14T17:00:15Z",
+      "updated": "2026-12-14T17:00:15Z",
+      "url": "https://arxiv.org/abs/2612.22690v1",
+      "arxivId": "2612.22690v1",
+      "categories": [
+        "cs.RO",
+        "cs.MA"
+      ],
+      "authors": [
+        "Nitya Narahari",
+        "Prerana Somarapu",
+        "Ayush Pandey"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+      "summary": "World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and post-training in driving relies on external rewards derived from hand-designed rules or separate simulators. Inspired by recursive self-improvement (RS",
+      "published": "2026-12-14T16:22:23Z",
+      "updated": "2026-12-14T16:22:23Z",
+      "url": "https://arxiv.org/abs/2612.22613v1",
+      "arxivId": "2612.22613v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Zhenjie Yang",
+        "Xinqi Wang",
+        "Haochen Tian",
+        "Caojun Wang",
+        "Shaofeng Zhang",
+        "Xiaosong Jia"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action",
+      "summary": "Neuro-symbolic systems have largely focused on deriving symbolic answers from a predefined knowledge base or neural network, leaving open how explicit knowledge can be adaptively acquired from unstructured experience, grounded in multimodal observations, and realized as continuous actions. We present FORGE, an adaptive multimodal neuro-symbolic learning paradigm that uses an expandable production-rule system as a per",
+      "published": "2026-12-14T13:24:41Z",
+      "updated": "2026-12-14T13:24:41Z",
+      "url": "https://arxiv.org/abs/2612.22230v1",
+      "arxivId": "2612.22230v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Zihao Deng",
+        "Peijun Ye",
+        "Renrui Zhang",
+        "Jinyi Huang",
+        "Yisheng Lv",
+        "Shanguang Chen"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
+      "summary": "World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically rely on large pretrained video generation models, resulting in high parameter counts and inference costs. We therefore ask whether a compact 3",
+      "published": "2026-12-14T12:36:27Z",
+      "updated": "2026-12-14T12:36:27Z",
+      "url": "https://arxiv.org/abs/2612.22137v1",
+      "arxivId": "2612.22137v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Sibing Yang",
+        "Haoang Lu",
+        "Zhenye Wang",
+        "Junnan Qi",
+        "Jianbo Zhao",
+        "Jie Cheng"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction",
+      "summary": "Reliable 3D semantic occupancy prediction is essential for autonomous driving. Despite recent advances in camera-based methods, depth ambiguity and adverse imaging conditions remain challenging, motivating radar-camera fusion to exploit radar's direct range measurements and environmental robustness. However, existing radar-camera occupancy methods primarily focus on multimodal fusion, leaving spatial representations ",
+      "published": "2026-12-14T07:03:47Z",
+      "updated": "2026-12-14T07:03:47Z",
+      "url": "https://arxiv.org/abs/2612.21626v1",
+      "arxivId": "2612.21626v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Geunju Baek",
+        "Geonho Bang",
+        "Dongyoung Lee",
+        "Eunho Lee",
+        "Wonjun Jeong",
+        "Jun Won Choi"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "LaVLA: Learning Latent Reasoning from Evidence-Action Links in Autonomous Driving",
+      "summary": "Explicit Chain-of-Thought (CoT) reasoning can improve trajectory planning in autonomous driving, but generating reasoning text before the trajectory adds decoding overhead. Latent CoT avoids this text generation, yet uniform reconstruction of full traces does not distinguish their content by planning relevance. We propose LaVLA, a method for learning latent reasoning through supervision construction, decoder capacity",
+      "published": "2026-12-14T04:32:47Z",
+      "updated": "2026-12-14T04:32:47Z",
+      "url": "https://arxiv.org/abs/2612.21471v1",
+      "arxivId": "2612.21471v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Dongqian Guo",
+        "Yucheng Zhou",
+        "Xingtai Gui",
+        "Jikai Wang",
+        "Wencheng Han",
+        "Zhongying Qiu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "ad",
+      "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+      "summary": "Vision-Language-Action (VLA) models enable autonomous driving with interpretable language reasoning, yet their computational demands hinder real-time deployment. We introduce DriveDistill, a unified distillation framework that preserves driving and reasoning capabilities in lightweight student models while decoupling time-critical action prediction from optional post-hoc language generation. Validated across two stru",
+      "published": "2026-12-14T02:52:38Z",
+      "updated": "2026-12-14T02:52:38Z",
+      "url": "https://arxiv.org/abs/2612.21380v1",
+      "arxivId": "2612.21380v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "authors": [
+        "Xiangyu Huang",
+        "Zhenlin Hua",
+        "Qiaoan Shen",
+        "Han Zhou",
+        "Shounak Sural",
+        "Ragunathan Rajkumar"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "Learning Robust Visual Grounding from Noisy Referring Expressions and Bounding Boxes",
+      "summary": "Visual Grounding (VG) aims to localize objects referred to by natural-language expressions. In specialized domains such as autonomous driving and medical imaging, VG provides an efficient way to connect domain-specific descriptions to image regions, supporting expert interpretation and decision-making. However, limited domain knowledge in vision-language models (VLMs) and human annotators usually lead to inaccurate d",
+      "published": "2026-12-14T01:21:13Z",
+      "updated": "2026-12-14T01:21:13Z",
+      "url": "https://arxiv.org/abs/2612.21293v1",
+      "arxivId": "2612.21293v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Haoran Zhu",
+        "Wen Yang",
+        "Chang Xu",
+        "Ruixiang Zhang",
+        "Chengfeng Liu",
+        "Fang Xu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "ROS-EVS: Reliable Off-Trajectory Supervision for Extrapolative View Synthesis for Autonomous Driving",
+      "summary": "Extrapolative view synthesis (EVS) is essential for closed-loop autonomous driving training and evaluation, yet reliable off-trajectory rendering remains challenging due to geometric inaccuracies and viewpoint-dependent visibility changes beyond the recorded trajectory. Existing methods attempt to improve extrapolative rendering with LiDAR constraints, depth priors, or pseudo-view supervision. However, the problem re",
+      "published": "2026-12-12T14:38:27Z",
+      "updated": "2026-12-12T14:38:27Z",
+      "url": "https://arxiv.org/abs/2612.20007v1",
+      "arxivId": "2612.20007v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Miaoxin Shen",
+        "Yunong Mao",
+        "Lei He"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
+      "summary": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its intended target. Repairs may satisfy build requirements while introducing incomplete artifacts or substituting locally defined code for the orig",
+      "published": "2026-12-12T11:18:38Z",
+      "updated": "2026-12-12T11:18:38Z",
+      "url": "https://arxiv.org/abs/2612.19864v1",
+      "arxivId": "2612.19864v1",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "authors": [
+        "Md Wasiul Haque",
+        "Sagar Dasgupta",
+        "Mizanur Rahman",
+        "Md Rayhanur Rahman"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+      "summary": "Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic paths under nominal road-adhesion assumptions, whereas downstream chassis actuators (active front steering (AFS), direct yaw-moment control (DYC), anti-lock braking systems (ABS), and active suspension) must jointly contend for a coupled tire friction circle. Altho",
+      "published": "2026-12-12T00:48:31Z",
+      "updated": "2026-12-12T00:48:31Z",
+      "url": "https://arxiv.org/abs/2612.19520v1",
+      "arxivId": "2612.19520v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yuan Ji",
+        "Ruihai Ma",
+        "Junzhi Zhang",
+        "Chen Lv"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+      "summary": "When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space programming (WSP) offers an alternative. A large language model (LLM) agent reads the weights of the trained network, works out what individual parts of the network do, and then edits a few weights directly, without gradient descent. In this paper, we apply WSP to ne",
+      "published": "2026-12-11T20:36:09Z",
+      "updated": "2026-12-11T20:36:09Z",
+      "url": "https://arxiv.org/abs/2612.19363v1",
+      "arxivId": "2612.19363v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Bhanuteja Vadlamudi",
+        "Aron Distelzweig",
+        "Faris Janjoš",
+        "Andreas Look"
+      ],
+      "authorCount": 4
+    },
     {
       "domain": "emb",
       "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
@@ -330,5 +639,5 @@
       "authorCount": 7
     }
   ],
-  "total": 15
+  "total": 30
 }
