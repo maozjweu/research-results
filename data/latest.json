@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:11:48.798Z",
+  "generatedAt": "2026-12-16T04:31:48.816Z",
   "domains": [
     {
       "id": "llm",
@@ -307,6 +307,109 @@
     },
     {
       "domain": "ad",
+      "title": "FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications",
+      "summary": "Wheel odometry has long been described as inaccurate and unreliable. In this field report, we factually analyze the performance of one of the simplest wheel-based state estimation approaches for autonomous driving: Odometer-Gyroscope (OG) odometry. It integrates the forward displacement measured by a single encoder on a fixed-orientation wheel and the angular velocities of a three-axis gyroscope to estimate SE(3) tra",
+      "published": "2026-12-15T16:05:26Z",
+      "updated": "2026-12-15T16:05:26Z",
+      "url": "https://arxiv.org/abs/2612.24759v1",
+      "arxivId": "2612.24759v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Cedric Le Gentil",
+        "Katya M. Papais",
+        "Daniil Lisus",
+        "Stefan Leutenegger",
+        "Timothy D. Barfoot"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
+      "summary": "In closed-loop driving, end-to-end systems shape not only their future observations but also the behavior of surrounding traffic. Yet existing benchmarks focus primarily on ego-centric measures of task completion, safety, and comfort, leaving their effects on traffic efficiency, kinematic fluctuations, and disturbance evolution insufficiently characterized. We present Scene2Flow, a traffic-aware closed-loop evaluatio",
+      "published": "2026-12-15T16:02:47Z",
+      "updated": "2026-12-15T16:02:47Z",
+      "url": "https://arxiv.org/abs/2612.24753v1",
+      "arxivId": "2612.24753v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuanbiao Cao",
+        "Siying Li",
+        "Yujia Zhao",
+        "Tong Nie",
+        "Xiaocong Zhao",
+        "Jie Sun"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "ad",
+      "title": "LOGIC+: LiDAR-Only Geometric-Intensity Confidence Grids for Drivable Area Estimation",
+      "summary": "Autonomous vehicles today rely on high-definition maps for navigation and scene understanding. The creation and maintenance of these maps are costly processes that raise the entry bar for the deployment of autonomous driving technologies in the real world. A potential solution to this problem is estimating the drivable area in real time, a capability made possible by recent advancements in sensor technology and parti",
+      "published": "2026-12-15T15:50:59Z",
+      "updated": "2026-12-15T15:50:59Z",
+      "url": "https://arxiv.org/abs/2612.24727v1",
+      "arxivId": "2612.24727v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Juan Luis Hortelano",
+        "Victor Jiménez-Bermejo",
+        "Jorge Villagra"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
+      "summary": "Instance segmentation is a critical computer vision task for applications ranging from autonomous driving to medical imaging, but existing methods struggle to balance high-quality segmentation with real-time performance. While transformer-based approaches achieve state-of-the-art accuracy, they are computationally prohibitive for real-time applications, and lightweight alternatives often sacrifice precision on comple",
+      "published": "2026-12-15T15:06:00Z",
+      "updated": "2026-12-15T15:06:00Z",
+      "url": "https://arxiv.org/abs/2612.24633v1",
+      "arxivId": "2612.24633v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Zhou Fang",
+        "Hai Huang",
+        "Hong Chen",
+        "Shan Yue",
+        "Zhenqi Tang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+      "summary": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one mode",
+      "published": "2026-12-15T11:34:58Z",
+      "updated": "2026-12-15T11:34:58Z",
+      "url": "https://arxiv.org/abs/2612.24279v1",
+      "arxivId": "2612.24279v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Weicheng Zheng",
+        "Qiao Sun",
+        "Bin Zhang",
+        "Baoyun Wang",
+        "Wenbo Wang",
+        "Fei Su"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "ad",
       "title": "DRUM: Dense Reliability Utilization Module for Robust Autonomous Driving Perception",
       "summary": "Robust autonomous driving perception requires effective LiDAR-camera fusion to understand complex driving scenes. However, existing Bird's-Eye View (BEV) fusion methods often combine modalities without considering the region-dependent reliability of each sensor. This design limits robustness against camera and LiDAR degradation caused by occlusion, visual corruption, adverse weather, and long-range sparsity. To overc",
       "published": "2026-12-15T10:46:35Z",
@@ -512,109 +615,6 @@
         "Mu Yang"
       ],
       "authorCount": 7
-    },
-    {
-      "domain": "ad",
-      "title": "MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset",
-      "summary": "Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations (MARCS) from the Waymo Open Motion Dataset. This pipeline converts annotated real driving scenes into Scenic programs for CARLA. We use the ",
-      "published": "2026-12-14T17:00:15Z",
-      "updated": "2026-12-14T17:00:15Z",
-      "url": "https://arxiv.org/abs/2612.22690v1",
-      "arxivId": "2612.22690v1",
-      "categories": [
-        "cs.RO",
-        "cs.MA"
-      ],
-      "authors": [
-        "Nitya Narahari",
-        "Prerana Somarapu",
-        "Ayush Pandey"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "ad",
-      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
-      "summary": "World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and post-training in driving relies on external rewards derived from hand-designed rules or separate simulators. Inspired by recursive self-improvement (RS",
-      "published": "2026-12-14T16:22:23Z",
-      "updated": "2026-12-14T16:22:23Z",
-      "url": "https://arxiv.org/abs/2612.22613v1",
-      "arxivId": "2612.22613v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Zhenjie Yang",
-        "Xinqi Wang",
-        "Haochen Tian",
-        "Caojun Wang",
-        "Shaofeng Zhang",
-        "Xiaosong Jia"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action",
-      "summary": "Neuro-symbolic systems have largely focused on deriving symbolic answers from a predefined knowledge base or neural network, leaving open how explicit knowledge can be adaptively acquired from unstructured experience, grounded in multimodal observations, and realized as continuous actions. We present FORGE, an adaptive multimodal neuro-symbolic learning paradigm that uses an expandable production-rule system as a per",
-      "published": "2026-12-14T13:24:41Z",
-      "updated": "2026-12-14T13:24:41Z",
-      "url": "https://arxiv.org/abs/2612.22230v1",
-      "arxivId": "2612.22230v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "authors": [
-        "Zihao Deng",
-        "Peijun Ye",
-        "Renrui Zhang",
-        "Jinyi Huang",
-        "Yisheng Lv",
-        "Shanguang Chen"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
-      "summary": "World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically rely on large pretrained video generation models, resulting in high parameter counts and inference costs. We therefore ask whether a compact 3",
-      "published": "2026-12-14T12:36:27Z",
-      "updated": "2026-12-14T12:36:27Z",
-      "url": "https://arxiv.org/abs/2612.22137v1",
-      "arxivId": "2612.22137v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Sibing Yang",
-        "Haoang Lu",
-        "Zhenye Wang",
-        "Junnan Qi",
-        "Jianbo Zhao",
-        "Jie Cheng"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "RCGOcc: Scale-Adaptive Gaussian Splatting for Radar-Camera 3D Occupancy Prediction",
-      "summary": "Reliable 3D semantic occupancy prediction is essential for autonomous driving. Despite recent advances in camera-based methods, depth ambiguity and adverse imaging conditions remain challenging, motivating radar-camera fusion to exploit radar's direct range measurements and environmental robustness. However, existing radar-camera occupancy methods primarily focus on multimodal fusion, leaving spatial representations ",
-      "published": "2026-12-14T07:03:47Z",
-      "updated": "2026-12-14T07:03:47Z",
-      "url": "https://arxiv.org/abs/2612.21626v1",
-      "arxivId": "2612.21626v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Geunju Baek",
-        "Geonho Bang",
-        "Dongyoung Lee",
-        "Eunho Lee",
-        "Wonjun Jeong",
-        "Jun Won Choi"
-      ],
-      "authorCount": 6
     },
     {
       "domain": "emb",
