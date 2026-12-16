@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:11:48.710Z",
+  "generatedAt": "2026-12-16T02:41:48.742Z",
   "domains": [
     {
       "id": "llm",
@@ -642,6 +642,132 @@
     },
     {
       "domain": "emb",
+      "title": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+      "summary": "Vision-language-action (VLA) policies fine-tuned on LIBERO-Object clear nearly every benchmark episode, yet each target item starts at almost the same table coordinate across its demonstrations, so a policy can memorize where to go without locating what to pick. When object positions swap, the released SimVLA and VLA-Adapter-Pro solve none of 400 test episodes, and SimVLA drives back to the target's training spot in ",
+      "published": "2026-12-15T01:09:02Z",
+      "updated": "2026-12-15T01:09:02Z",
+      "url": "https://arxiv.org/abs/2612.23524v1",
+      "arxivId": "2612.23524v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Zhengcheng Shen",
+        "Florian Fleckner",
+        "Volodymyr Shcherbyna",
+        "Jiaming Wang",
+        "Jens Lambrecht",
+        "Linh Kästner"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+      "summary": "Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine shield drops the part onto the human worker, while early motion pinches hands. Because people look at a fastener before reaching, wearable eye gaze signals when to brace and which arms must wait. We introduce GazeSafe, a physics-based benchmark for gaze-guided ",
+      "published": "2026-12-15T00:08:01Z",
+      "updated": "2026-12-15T00:08:01Z",
+      "url": "https://arxiv.org/abs/2612.23479v1",
+      "arxivId": "2612.23479v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Trong-Thang Pham",
+        "Phu Loc Nguyen",
+        "Hao Vo",
+        "Ngo Xuan Cuong",
+        "Anh Nguyen",
+        "Hien Van Nguyen"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "SceneFields: Fast Scene Representation for Robotic Manipulation",
+      "summary": "Robotic manipulation needs low-latency perception that provides detailed object geometry for contact-rich tasks and collision fields for motion planning. We present SceneFields, which combines a unified perception network with a shared geometric map. A compact network with 12 million parameters, trained from scratch using commercially usable data, jointly estimates stereo depth, detects objects, and segments objects ",
+      "published": "2026-12-14T22:17:58Z",
+      "updated": "2026-12-14T22:17:58Z",
+      "url": "https://arxiv.org/abs/2612.23382v1",
+      "arxivId": "2612.23382v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Balakumar Sundaralingam",
+        "Adithyavairavan Murali",
+        "Stan Birchfield"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
+      "summary": "Designing social robots predominantly means making them humanlike in appearance and behaviour, a costly shortcut that reproduces social norms and stereotypes and limits what a robot can be as much as what relations we can have with it. This article presents a counter proposition where a robot's relational and social capacities are enacted in the encounter across differently constituted bodies and a machine's othernes",
+      "published": "2026-12-14T19:36:26Z",
+      "updated": "2026-12-14T19:36:26Z",
+      "url": "https://arxiv.org/abs/2612.23233v1",
+      "arxivId": "2612.23233v1",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "authors": [
+        "Petra Gemeinboeck",
+        "Audrey Rochette",
+        "Steph Hutchison",
+        "Kristina Mah",
+        "Rob Saunders"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+      "summary": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world mod",
+      "published": "2026-12-14T19:17:33Z",
+      "updated": "2026-12-14T19:17:33Z",
+      "url": "https://arxiv.org/abs/2612.23210v1",
+      "arxivId": "2612.23210v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Penglin Li",
+        "Weihang Li",
+        "Wanli Ma",
+        "Qizhen Ying",
+        "Yuan Feng",
+        "Brian Sheil"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+      "summary": "Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember what happened earlier, react to a world that keeps changing around it, and act at the right moment in continuous time. Existing embodied benchmarks rarely stress these aspects, situating agents in static environments where each task is solvable in ",
+      "published": "2026-12-14T19:14:27Z",
+      "updated": "2026-12-14T19:14:27Z",
+      "url": "https://arxiv.org/abs/2612.23203v1",
+      "arxivId": "2612.23203v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Anatoly Onishchenko",
+        "Alexander Borodin",
+        "Aleksandr I. Panov",
+        "Alexey K. Kovalev"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
       "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
       "summary": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a",
       "published": "2026-12-14T18:59:19Z",
@@ -805,126 +931,6 @@
         "BoWen Ye"
       ],
       "authorCount": 9
-    },
-    {
-      "domain": "emb",
-      "title": "Collective Robot Learning through Shared Motor Experience",
-      "summary": "Deploying generalist vision-language-action (VLA) policies across diverse environments continually generates valuable robot data, from policy rollouts to newly collected demonstrations, yet this experience is largely wasted because multi-view camera videos capture private spaces or are costly to transmit and store centrally. Federated learning (FL) avoids centralizing raw data, but parameter averaging degrades when h",
-      "published": "2026-12-14T16:37:37Z",
-      "updated": "2026-12-14T16:37:37Z",
-      "url": "https://arxiv.org/abs/2612.22644v1",
-      "arxivId": "2612.22644v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Zhekai Duan",
-        "Kevin Ziyang Xie",
-        "Xiangyu Wen",
-        "Shikai Geng",
-        "Ziyue Xu",
-        "Ramana Rao Kompella"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation",
-      "summary": "Human-robot collaboration has been a driving factor of Industry 4.0, encouraged by safety-oriented manipulators such as cobots, which operate without protective barriers separating the human and robot workspace. These robots enable new programming paradigms for human operators, with Learning from Demonstration (LfD) being one of the emerging tools. In this paper, we propose a human-robot co-manipulation framework bas",
-      "published": "2026-12-14T14:08:35Z",
-      "updated": "2026-12-14T14:08:35Z",
-      "url": "https://arxiv.org/abs/2612.22309v1",
-      "arxivId": "2612.22309v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Georgios Kassavetakis",
-        "Paris Oikonomou",
-        "Costas S. Tzafestas"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation",
-      "summary": "Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand. Since hands act on objects only through surface contact, we introduce CoMaR (Contact Map Representation), a morphology-agnostic interface encoding timed 3D contact positions, normals, and forces (t, p, n, f) i",
-      "published": "2026-12-14T13:58:48Z",
-      "updated": "2026-12-14T13:58:48Z",
-      "url": "https://arxiv.org/abs/2612.22294v1",
-      "arxivId": "2612.22294v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Jia Zuo",
-        "Tianhao Long",
-        "Yuyang Cai",
-        "Shiqi Pan",
-        "Junyi Chen",
-        "Jitong Li"
-      ],
-      "authorCount": 15
-    },
-    {
-      "domain": "emb",
-      "title": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
-      "summary": "Vision-language-action (VLA) models have shown great promise for embodied AI, yet repeatedly processing hundreds of visual tokens during robot execution incurs substantial computational overhead. Existing pruning methods reduce this cost by retaining task-relevant visual tokens and discarding irrelevant ones. However, the retention priority of task-relevant evidence changes with execution progress, particularly in lo",
-      "published": "2026-12-14T13:56:38Z",
-      "updated": "2026-12-14T13:56:38Z",
-      "url": "https://arxiv.org/abs/2612.22290v1",
-      "arxivId": "2612.22290v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Wentao Huang",
-        "Jie Liu",
-        "Joaquin Vanschoren"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
-      "summary": "Vision-Language Navigation (VLN) is progressing toward instruction-driven UAV agents for autonomous inspection. Prevailing benchmarks focus on destination arrival, neglecting whether agents acquire task-valid visual evidence after arrival. We formalize this discrepancy as the reachability-completion gap, wherein navigation success does not entail embodied completion. To study this gap, we introduce AirInspect, a benc",
-      "published": "2026-12-14T13:51:30Z",
-      "updated": "2026-12-14T13:51:30Z",
-      "url": "https://arxiv.org/abs/2612.22279v1",
-      "arxivId": "2612.22279v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "authors": [
-        "Lin Zhao",
-        "Xiangxian Li",
-        "Yang Gu",
-        "Anran Lu",
-        "Yawen Zheng",
-        "Haiyan Li"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "emb",
-      "title": "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
-      "summary": "Learning from diverse robot embodiments requires VLA models to capture both shared manipulation skills and embodiment-specific kinematics, making effective representations of robot structure important for policy learning and cross-embodiment generalization. We propose KA-VLA, a kinematics-aware vision-language-action model that explicitly conditions action generation on robot morphology. At its core is a structure en",
-      "published": "2026-12-14T13:13:00Z",
-      "updated": "2026-12-14T13:13:00Z",
-      "url": "https://arxiv.org/abs/2612.22208v1",
-      "arxivId": "2612.22208v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Bing Huang",
-        "Xin Deng",
-        "Liulong Ma",
-        "Yunfan Fu",
-        "Bo Li",
-        "Yu Zhu"
-      ],
-      "authorCount": 7
     }
   ],
   "total": 44
