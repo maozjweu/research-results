@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:51:49.381Z",
+  "generatedAt": "2026-12-16T02:11:48.710Z",
   "domains": [
     {
       "id": "llm",
@@ -328,6 +328,68 @@
     },
     {
       "domain": "ad",
+      "title": "Open Perception Error Models for Connected and Autonomous Driving",
+      "summary": "Connected and Autonomous Vehicles (CAVs) rely on sensing and perception systems to detect and characterize objects in their surroundings. Modelling the performance of these systems by explicitly reproducing the underlying sensing and perception processes can be computationally demanding. Perception Error Models (PEMs) offer a computationally efficient alternative by statistically characterizing key perception metrics",
+      "published": "2026-12-15T00:13:27Z",
+      "updated": "2026-12-15T00:13:27Z",
+      "url": "https://arxiv.org/abs/2612.23484v1",
+      "arxivId": "2612.23484v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Luca Lusvarghi",
+        "Miguel Sepulcre",
+        "Javier Gozalvez",
+        "Sergio Alacid Riquelme",
+        "Jaime Torres Gisbert"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "Distributional Safety for Autonomous Driving via Neural Control Barrier Functions",
+      "summary": "We present a practical way to impose safety constraints on an imitation-learned (IL) policy for autonomous driving, in such a way as to preserve the naturalistic behavior of the IL policy while greatly enhancing its safety profile. Our method applies a safety filter derived from a learned control barrier function (CBF), which only intervenes when it is necessary to avoid adverse outcomes, thus minimally interfering w",
+      "published": "2026-12-14T22:42:16Z",
+      "updated": "2026-12-14T22:42:16Z",
+      "url": "https://arxiv.org/abs/2612.23407v1",
+      "arxivId": "2612.23407v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Gilbert Bahati",
+        "Paul Vernaza",
+        "John Lathrop",
+        "Eric M. Wolff"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
+      "summary": "Scenario mining retrieves events of interest from large collections of multimodal autonomous vehicle (AV) driving logs. Existing methods struggle to identify and evaluate the evidence required by open-ended natural-language queries with sufficient accuracy and efficiency. To address this limitation, we present Argonaut, an evidence-aware framework for natural-language scenario mining. In Argonaut, a large language mo",
+      "published": "2026-12-14T22:09:02Z",
+      "updated": "2026-12-14T22:09:02Z",
+      "url": "https://arxiv.org/abs/2612.23374v1",
+      "arxivId": "2612.23374v1",
+      "categories": [
+        "cs.CV",
+        "cs.ET"
+      ],
+      "authors": [
+        "Zhijie Qiao",
+        "Xiangzhong Ye",
+        "Kunda Yang",
+        "Jiawei Wang",
+        "Henry X. Liu"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
       "title": "Reins: Agentic Autonomous Driving",
       "summary": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on existing closed-loop driving benchmarks: the agent looks at the cameras, calls perception tools, writes its own code, an",
       "published": "2026-12-14T18:15:58Z",
@@ -577,64 +639,6 @@
         "Lei He"
       ],
       "authorCount": 3
-    },
-    {
-      "domain": "ad",
-      "title": "Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack",
-      "summary": "Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its intended target. Repairs may satisfy build requirements while introducing incomplete artifacts or substituting locally defined code for the orig",
-      "published": "2026-12-12T11:18:38Z",
-      "updated": "2026-12-12T11:18:38Z",
-      "url": "https://arxiv.org/abs/2612.19864v1",
-      "arxivId": "2612.19864v1",
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "authors": [
-        "Md Wasiul Haque",
-        "Sagar Dasgupta",
-        "Mizanur Rahman",
-        "Md Rayhanur Rahman"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
-      "summary": "Autonomous driving (AD) stacks and over-actuated intelligent chassis systems remain structurally decoupled: upstream planners typically generate kinematic paths under nominal road-adhesion assumptions, whereas downstream chassis actuators (active front steering (AFS), direct yaw-moment control (DYC), anti-lock braking systems (ABS), and active suspension) must jointly contend for a coupled tire friction circle. Altho",
-      "published": "2026-12-12T00:48:31Z",
-      "updated": "2026-12-12T00:48:31Z",
-      "url": "https://arxiv.org/abs/2612.19520v1",
-      "arxivId": "2612.19520v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Yuan Ji",
-        "Ruihai Ma",
-        "Junzhi Zhang",
-        "Chen Lv"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
-      "summary": "When a neural network fails in a specific situation, the usual remedy is to collect more data of that situation and to retrain the network. Weight-space programming (WSP) offers an alternative. A large language model (LLM) agent reads the weights of the trained network, works out what individual parts of the network do, and then edits a few weights directly, without gradient descent. In this paper, we apply WSP to ne",
-      "published": "2026-12-11T20:36:09Z",
-      "updated": "2026-12-11T20:36:09Z",
-      "url": "https://arxiv.org/abs/2612.19363v1",
-      "arxivId": "2612.19363v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Bhanuteja Vadlamudi",
-        "Aron Distelzweig",
-        "Faris Janjoš",
-        "Andreas Look"
-      ],
-      "authorCount": 4
     },
     {
       "domain": "emb",
