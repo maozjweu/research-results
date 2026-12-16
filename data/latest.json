@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:51:48.702Z",
+  "generatedAt": "2026-12-16T04:11:48.798Z",
   "domains": [
     {
       "id": "llm",
@@ -20,294 +20,290 @@
   "items": [
     {
       "domain": "llm",
-      "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
-      "summary": "Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. When the prefix cache is shared across users, however, timing differences caused by cache hits can leak information about one user's query to another. Existing defenses either isolate users, forfeiting cross-user reuse, or rely on heuristics without for",
-      "published": "2026-12-15T03:22:55Z",
-      "updated": "2026-12-15T03:22:55Z",
-      "url": "https://arxiv.org/abs/2612.23651v1",
-      "arxivId": "2612.23651v1",
-      "categories": [
-        "cs.CR",
-        "cs.LG"
-      ],
-      "authors": [
-        "Seokjin Hwang",
-        "Kiwan Maeng"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "Betting on Truth: Shaping LLM Metacognitive Confidence through Game-Theoretic Incentives and Batch Contrast",
-      "summary": "Large language models (LLMs) may possess internal signals correlated with answer correctness, yet these signals are not necessarily expressed faithfully through verbalized confidence. We argue that LLM metacognition should therefore be viewed not only as an intrinsic model capability but also as an elicited behavior shaped by external rules, incentives, and interaction contexts. Motivated by this perspective, we form",
-      "published": "2026-12-15T03:19:39Z",
-      "updated": "2026-12-15T03:19:39Z",
-      "url": "https://arxiv.org/abs/2612.23649v1",
-      "arxivId": "2612.23649v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Hang Gao",
-        "Dimitris N. Metaxas"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
-      "summary": "Large language models generate fluent long-form answers, but these answers often contain factual errors. Most factuality evaluators decompose a response into atomic claims and verify each claim independently against retrieved evidence. This approach detects incorrect facts but misses incorrect connections between facts that are individually supported. We define such an unsupported connection as a relational hallucina",
-      "published": "2026-12-15T03:14:51Z",
-      "updated": "2026-12-15T03:14:51Z",
-      "url": "https://arxiv.org/abs/2612.23642v1",
-      "arxivId": "2612.23642v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Shubo Zhang",
-        "Zhengyi Zhao",
-        "Binyang Li",
-        "Kam-Fai Wong"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-      "summary": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models.",
-      "published": "2026-12-15T02:55:24Z",
-      "updated": "2026-12-15T02:55:24Z",
-      "url": "https://arxiv.org/abs/2612.23623v1",
-      "arxivId": "2612.23623v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Kaizhi Xu",
-        "Xiaohan Wang",
-        "Yuliang Zhang",
-        "Yunzhe Liu",
-        "Miao Su",
-        "Jinyan Su"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "llm",
-      "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
-      "summary": "Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward hack. A detection probe can be trained to recognize dishonest internal activation drifts, which can then be used to harness the training process. However, a probe applies a penalty based on what it learned from its training examples, making the training source",
-      "published": "2026-12-15T02:40:09Z",
-      "updated": "2026-12-15T02:40:09Z",
-      "url": "https://arxiv.org/abs/2612.23605v1",
-      "arxivId": "2612.23605v1",
+      "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+      "summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnostic, multimodal, multi",
+      "published": "2026-12-15T16:55:21Z",
+      "updated": "2026-12-15T16:55:21Z",
+      "url": "https://arxiv.org/abs/2612.24876v1",
+      "arxivId": "2612.24876v1",
       "categories": [
         "cs.LG"
       ],
       "authors": [
-        "Siddharth Gadepalli",
-        "Lan Dinh",
-        "Arnav Mahajan"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
-      "summary": "Low-bit quantization is usually judged by whether the compressed model still works: perplexity, output KL, downstream accuracy, or layer reconstruction error. These metrics are useful, but they can hide which part of the internal computation was preserved. We study 4-bit language-model compression by decomposing each transformer layer update into a teacher-fixed predictable drift and a drift-subtracted residual. On L",
-      "published": "2026-12-15T02:34:47Z",
-      "updated": "2026-12-15T02:34:47Z",
-      "url": "https://arxiv.org/abs/2612.23595v1",
-      "arxivId": "2612.23595v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Jun-Sik Yoo"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "llm",
-      "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
-      "summary": "Small local language models can produce valid-looking records that disagree with benchmark annotations. Signals available at inference were compared for selecting such records for review. First, Qwen2.5-3B, Gemma 3 4B and Qwen2.5-7B extracted intents and slots for 1,000 requests from MASSIVE, with one greedy and four sampled replies each. The field score is the negative log-probability of the least probable intent or",
-      "published": "2026-12-15T02:17:07Z",
-      "updated": "2026-12-15T02:17:07Z",
-      "url": "https://arxiv.org/abs/2612.23581v1",
-      "arxivId": "2612.23581v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Oleksandr Kholodniak",
-        "Oleksandr Prokhorov"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
-      "summary": "Identifying unknown small molecules from tandem mass spectra and predicting spectra from molecular structures are complementary tasks with conflicting representation requirements: identification benefits from robustness to changing experimental conditions, whereas simulation must capture how collision energy and ionization chemistry alter fragmentation. Existing approaches typically train separate specialist models--",
-      "published": "2026-12-15T02:02:26Z",
-      "updated": "2026-12-15T02:02:26Z",
-      "url": "https://arxiv.org/abs/2612.23572v1",
-      "arxivId": "2612.23572v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Yanting Li",
-        "Lei Wang",
-        "Wen-Cai Ye",
-        "Enyan Dai",
-        "Li Liu"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale",
-      "summary": "Monitoring vaccine discourse at internet scale could help detect emerging narratives and understand shifts in vaccine concerns to inform public health communication. Online vaccine concerns may emerge across many websites and change in wording and framing over time, making it difficult to study at web scale and trace back to supporting evidence. We present VaxCC, a system that utilizes both the representation and rea",
-      "published": "2026-12-15T01:56:47Z",
-      "updated": "2026-12-15T01:56:47Z",
-      "url": "https://arxiv.org/abs/2612.23568v1",
-      "arxivId": "2612.23568v1",
-      "categories": [
-        "cs.CL",
-        "cs.CY"
-      ],
-      "authors": [
-        "Sanxing Chen",
-        "Zini Yang",
-        "Ilse Campos",
-        "Yukun Huang",
-        "Jun Yang",
-        "Lavanya Vasudevan"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-      "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how specialist analyses are combined. Existing methods either rely on predefined workflows, which limits their adaptability to dynamic market co",
-      "published": "2026-12-15T01:56:22Z",
-      "updated": "2026-12-15T01:56:22Z",
-      "url": "https://arxiv.org/abs/2612.23566v1",
-      "arxivId": "2612.23566v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Shaolei Zhang",
-        "Shiqi Meng",
-        "Ju Fan"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "NLS: Native Local Search for Asymmetric Routing via Learned Guidance",
-      "summary": "Many real-world routing settings are inherently asymmetric because travel cost depends on direction. However, high-quality local search solvers, most notably the Lin-Kernighan-Helsgaun (LKH) family, typically handle asymmetry through the Jonker-Volgenant transformation, which expands an $n$-node asymmetric instance into a $2n$-node symmetric one. The absence of a native asymmetric search framework has consequently li",
-      "published": "2026-12-15T01:32:42Z",
-      "updated": "2026-12-15T01:32:42Z",
-      "url": "https://arxiv.org/abs/2612.23542v1",
-      "arxivId": "2612.23542v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Lejun Zhou",
-        "Yi Ju",
-        "Scott Moura"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Unfreezing Fast Transforms: Trainable Quantum Circuits for Tensor Completion",
-      "summary": "This paper trains the gates of fast-transform circuits and uses the resulting unitary transforms as sparsifying bases for tensor completion. Algebraic signal processing derives fast algorithms, of complexity $O(N\\log N)$ for size $N$, for classical transforms such as the discrete Fourier and cosine transforms. Written on the binary digits of the index, such an algorithm is a quantum circuit, a product of $2\\times2$ a",
-      "published": "2026-12-15T00:59:56Z",
-      "updated": "2026-12-15T00:59:56Z",
-      "url": "https://arxiv.org/abs/2612.23515v1",
-      "arxivId": "2612.23515v1",
-      "categories": [
-        "eess.SP",
-        "cs.LG"
-      ],
-      "authors": [
-        "Shiwen An",
-        "Konstantinos Slavakis"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
-      "summary": "Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical limitations: compression-based memory discards retrieval-critical context, fixed single-turn access policies cannot adapt to question complexit",
-      "published": "2026-12-15T00:55:26Z",
-      "updated": "2026-12-15T00:55:26Z",
-      "url": "https://arxiv.org/abs/2612.23512v1",
-      "arxivId": "2612.23512v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "authors": [
-        "Naen Xu",
-        "Wanqing Cui",
-        "Yibo Hu",
-        "Shixin Hong",
-        "Hengyu An",
-        "Meiguang Jin"
-      ],
-      "authorCount": 10
-    },
-    {
-      "domain": "llm",
-      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
-      "summary": "Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-use training methods primarily improve general tool-use capabilities under reliable responses, leaving recovery from such interruptions unde",
-      "published": "2026-12-15T00:49:13Z",
-      "updated": "2026-12-15T00:49:13Z",
-      "url": "https://arxiv.org/abs/2612.23508v1",
-      "arxivId": "2612.23508v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "authors": [
-        "Sirui Chen",
-        "Yutian Chen",
-        "Yuting Luo",
-        "Yu Wang",
-        "Beier Zhu",
-        "Hanwang Zhang"
+        "Haoyang Zeng",
+        "Qichen Li",
+        "Kimia Ramezan",
+        "Shenghan Wen",
+        "Nona Rajabi",
+        "Robert J. Thomas"
       ],
       "authorCount": 8
     },
     {
       "domain": "llm",
-      "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
-      "summary": "Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these tasks, although embedding models built on large language models have since moved the field forward. We introduce SPECTER3, a family of embedding models for scientific papers and patents at 270M (small), 0.6B (base/late) and 4B ",
-      "published": "2026-12-15T00:23:43Z",
-      "updated": "2026-12-15T00:23:43Z",
-      "url": "https://arxiv.org/abs/2612.23488v1",
-      "arxivId": "2612.23488v1",
+      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+      "summary": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU memory and per-step cache reads to $O(1)$ across recent tokens (L0), a fixed recurrent summary (L1), and learned verbatim passages (L2), whil",
+      "published": "2026-12-15T16:35:52Z",
+      "updated": "2026-12-15T16:35:52Z",
+      "url": "https://arxiv.org/abs/2612.24831v1",
+      "arxivId": "2612.24831v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yingming Mao",
+        "Siyuan Feng"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Ancient stone inscription character recognition using machine learning",
+      "summary": "This work evaluates a wide selection of recent machine learning models for character recognition in ancient stone inscriptions. Our comparison includes 27 different machine learning models, including convolutional neural networks and transformer-based models. The study was carried out on a highly challenging real-world dataset comprising images with a wide range of quality and conditions (lighting, perspective, scale",
+      "published": "2026-12-15T15:46:00Z",
+      "updated": "2026-12-15T15:46:00Z",
+      "url": "https://arxiv.org/abs/2612.24718v1",
+      "arxivId": "2612.24718v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Miguel Arana-Catania",
+        "Simona Stoyanova",
+        "Jonathan R. W. Prag"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+      "summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt local",
+      "published": "2026-12-15T15:45:20Z",
+      "updated": "2026-12-15T15:45:20Z",
+      "url": "https://arxiv.org/abs/2612.24715v1",
+      "arxivId": "2612.24715v1",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Abdulazeez Mohammed",
+        "Narin Bilal",
+        "Buse Yaren Kazangirler",
+        "Alimata Olabissi",
+        "Dini Zinatou",
+        "Ammar Mohammed"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "NL2KS: Generating Kripke Structures from Natural Language",
+      "summary": "Model checking can verify a system only against a formal model of it, and besides state explosion a second obstacle comes earlier: writing that model from an informal description is still a manual, error-prone step. We study whether large language models (LLMs) can take over this step, and how to measure it exactly: a model checker cannot tell whether a model is the one a text describes, but bisimulation with a refer",
+      "published": "2026-12-15T15:37:12Z",
+      "updated": "2026-12-15T15:37:12Z",
+      "url": "https://arxiv.org/abs/2612.24695v1",
+      "arxivId": "2612.24695v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Andrea Capone",
+        "Angelo Ciaramella",
+        "Francesco Noviello",
+        "Vadim Malvone",
+        "Aniello Murano"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Transformers Are Wave Transformers: A Hypothesis and Experimental Evidence",
+      "summary": "We hypothesize that Transformers act as wave transformers by modulating, mixing, and selectively transmitting oscillations across token positions. We test three predictions in Qwen3-0.6B-Base without low-bit quantization. First, token roles should predict the amplitude and phase of a task-relevant component of attention scores. On irregularly spaced lookup tables, a sinusoid with 32 frozen coefficients indexed by tok",
+      "published": "2026-12-15T15:36:09Z",
+      "updated": "2026-12-15T15:36:09Z",
+      "url": "https://arxiv.org/abs/2612.24689v1",
+      "arxivId": "2612.24689v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Zhenyu Feng"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+      "summary": "Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct inductive biases in problem decomposition and tool use, yielding complementary task type specific strengths. This orchestration monoculture th",
+      "published": "2026-12-15T15:35:16Z",
+      "updated": "2026-12-15T15:35:16Z",
+      "url": "https://arxiv.org/abs/2612.24687v1",
+      "arxivId": "2612.24687v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zijing Zhang",
+        "Xufang Luo",
+        "Zhiyuan He",
+        "Dongsheng Li",
+        "Yuqing Yang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
+      "summary": "As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive opponent modeling over hidden goals and likely responses. We study this in Colored Trails, a controlled mixed-motive negotiation game with privat",
+      "published": "2026-12-15T15:17:55Z",
+      "updated": "2026-12-15T15:17:55Z",
+      "url": "https://arxiv.org/abs/2612.24649v1",
+      "arxivId": "2612.24649v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.GT"
+      ],
+      "authors": [
+        "Peter van den Bempt",
+        "Dennis Chong Yi Wu",
+        "Harmen de Weerd",
+        "Yftah Ziser"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "SEA: Stateful Execution Environment for Conversational Big Data Analytics",
+      "summary": "Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that encode the inherent structure of the domain. In the case of conversational big data analytics, this structure follows a predictable workflow - ",
+      "published": "2026-12-15T15:11:50Z",
+      "updated": "2026-12-15T15:11:50Z",
+      "url": "https://arxiv.org/abs/2612.24641v1",
+      "arxivId": "2612.24641v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Rohit Kumar",
+        "Ajay Anil Kumar"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "LLMs can discover symbolic features by looking at the weights of trained neural networks",
+      "summary": "Artificial neural networks can learn meaningful scientific concepts when trained on scientific data. However, these concepts are encoded in millions of weights that are unreadable through the eyes of humans. In this work, we investigate whether large language models (LLMs) can retrieve such concepts from the weights of trained networks in the form of human-understandable symbolic features. We use GPT~6.1 sol ultra to",
+      "published": "2026-12-15T15:01:23Z",
+      "updated": "2026-12-15T15:01:23Z",
+      "url": "https://arxiv.org/abs/2612.24624v1",
+      "arxivId": "2612.24624v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.SC"
+      ],
+      "authors": [
+        "Sebastian Johann Wetzel",
+        "Andreas Athenodorou",
+        "Adam Lantos"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Diffeomorphic Neural Maps with Rational Quadratic Spline Couplings",
+      "summary": "Diffeomorphic maps are central to image registration, geometric modeling, and scientific computing. We develop diffeomorphic neural maps on the unit square by composing alternating monotone rational quadratic spline (RQS) couplings. Each layer predicts spline knots and positive slopes from the passive coordinate, and transforms the active coordinate through a rational quadratic spline. This construction guarantees gl",
+      "published": "2026-12-15T14:59:00Z",
+      "updated": "2026-12-15T14:59:00Z",
+      "url": "https://arxiv.org/abs/2612.24616v1",
+      "arxivId": "2612.24616v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "authors": [
+        "Lok Ming Lui",
+        "Zhehao Xu",
+        "Daoping Zhang"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "HistCaliper: A Scholar-Calibrated LLM Framework for Quantitative Historical Analysis via Idea Graph Induction",
+      "summary": "Large language models (LLMs) now support quantitative history through information extraction and data analysis, especially in intellectual history. Yet three limitations hinder their adoption in historical research: existing work (i) operationalizes ideas as lexical forms rather than the broader, more abstract constructs historians study; (ii) stays confined to information extraction or diachronic case studies, leavi",
+      "published": "2026-12-15T14:40:40Z",
+      "updated": "2026-12-15T14:40:40Z",
+      "url": "https://arxiv.org/abs/2612.24578v1",
+      "arxivId": "2612.24578v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Shriya Atmakuri",
-        "Dany Haddad",
-        "Varsha Kishore",
-        "Aryeh Tiktinsky",
-        "Doug Downey",
-        "Sergey Feldman"
+        "Yating Pan",
+        "Qi Su",
+        "Jun Wang"
       ],
-      "authorCount": 7
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition",
+      "summary": "Rotary positional embeddings (RoPE) encode relative positions through rotations, while additive methods such as ALiBi and FoX explicitly control how attention decays with distance. Can we unify both mechanisms through a single transformation on the original head space, without extra dimensions or explicit bias matrices? We introduce \\textbf{\\IwaPE{}}, a positional encoding method based on the Iwasawa decomposition of",
+      "published": "2026-12-15T14:37:33Z",
+      "updated": "2026-12-15T14:37:33Z",
+      "url": "https://arxiv.org/abs/2612.24572v1",
+      "arxivId": "2612.24572v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhongping Ji"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs",
+      "summary": "When a linear probe can tell from a language model's activations whether a story character holds a false belief, it is tempting to conclude that the model represents mental states. Psychology's control for this is the false-photograph task: a photograph taken before a scene changes is outdated just as a false belief is, but involves no mind. We fit a probe to separate false-belief from true-belief stories at the last",
+      "published": "2026-12-15T14:09:56Z",
+      "updated": "2026-12-15T14:09:56Z",
+      "url": "https://arxiv.org/abs/2612.24521v1",
+      "arxivId": "2612.24521v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Kevin X. Wu"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Comparing Neural Network Representations with Bayesian Prior Predictive Distributions",
+      "summary": "How best to compare internal representations of neural networks remains a highly relevant unresolved question, even though numerous similarity measures have been proposed. Here, we extend and extensively evaluate a new measure based on a Bayesian perspective on linear readouts called BayesCompare. BayesCompare compares the prior predictive distributions of linear readouts from the representations using metrics or div",
+      "published": "2026-12-15T14:06:34Z",
+      "updated": "2026-12-15T14:06:34Z",
+      "url": "https://arxiv.org/abs/2612.24517v1",
+      "arxivId": "2612.24517v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Sezan Oral",
+        "Heiko H. Schütt"
+      ],
+      "authorCount": 2
     },
     {
       "domain": "ad",
