@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-19T03:09:52.228Z",
+  "generatedAt": "2026-12-19T03:19:52.356Z",
   "domains": [
     {
       "id": "llm",
       "name": "大模型 (LLM)",
-      "count": 0,
-      "error": "arxiv llm status 429"
+      "count": 15
     },
     {
       "id": "ad",
@@ -19,6 +18,312 @@
     }
   ],
   "items": [
+    {
+      "domain": "llm",
+      "title": "Executable annotations of SAE features",
+      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolea",
+      "published": "2026-12-17T18:56:59Z",
+      "updated": "2026-12-17T18:56:59Z",
+      "url": "https://arxiv.org/abs/2612.29416v1",
+      "arxivId": "2612.29416v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency",
+      "published": "2026-12-17T18:56:48Z",
+      "updated": "2026-12-17T18:56:48Z",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "arxivId": "2612.29415v1",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "authors": [
+        "Jungwon Choi",
+        "Saehoon Kim",
+        "Byungseok Roh",
+        "Juho Lee"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use o",
+      "published": "2026-12-17T18:55:38Z",
+      "updated": "2026-12-17T18:55:38Z",
+      "url": "https://arxiv.org/abs/2612.29410v1",
+      "arxivId": "2612.29410v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Arnav Mantro",
+        "Leslie Barrett"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8",
+      "published": "2026-12-17T18:50:32Z",
+      "updated": "2026-12-17T18:50:32Z",
+      "url": "https://arxiv.org/abs/2612.29390v1",
+      "arxivId": "2612.29390v1",
+      "categories": [
+        "cs.LG",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "authors": [
+        "Akshat Valse",
+        "Mahdi Samani",
+        "Ali Jannesari"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+      "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patt",
+      "published": "2026-12-17T18:47:23Z",
+      "updated": "2026-12-17T18:47:23Z",
+      "url": "https://arxiv.org/abs/2612.29373v1",
+      "arxivId": "2612.29373v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xiyuan Wei",
+        "Siqi Guo",
+        "Fahim Ahmed Zaman",
+        "Yuyi Chen",
+        "Xiaodong Wu",
+        "Kan Liu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "summary": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so prac",
+      "published": "2026-12-17T18:41:32Z",
+      "updated": "2026-12-17T18:41:32Z",
+      "url": "https://arxiv.org/abs/2612.29360v1",
+      "arxivId": "2612.29360v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Geewook Kim",
+        "Sangdoo Yun"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "summary": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased",
+      "published": "2026-12-17T18:34:13Z",
+      "updated": "2026-12-17T18:34:13Z",
+      "url": "https://arxiv.org/abs/2612.29341v1",
+      "arxivId": "2612.29341v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Adam Karvonen",
+        "Johannes Treutlein",
+        "Jan Betley",
+        "Jorio Cocola",
+        "Owain Evans"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with",
+      "published": "2026-12-17T18:27:25Z",
+      "updated": "2026-12-17T18:27:25Z",
+      "url": "https://arxiv.org/abs/2612.29327v1",
+      "arxivId": "2612.29327v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Sambal Shikhar",
+        "Lee Ming Xiang",
+        "Zhaksylyk Kabashev",
+        "Jean Lahoud",
+        "Sandesh Bharadwaj",
+        "Sunil Kumar Sahu"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "llm",
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers ",
+      "published": "2026-12-17T18:25:04Z",
+      "updated": "2026-12-17T18:25:04Z",
+      "url": "https://arxiv.org/abs/2612.29325v1",
+      "arxivId": "2612.29325v1",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Abhimanyu Hans",
+        "Octavian Suciu",
+        "Kassem Fawaz",
+        "Tom Goldstein",
+        "Eugene Bagdasarian",
+        "Adrià Gascón"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "summary": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-condi",
+      "published": "2026-12-17T18:15:51Z",
+      "updated": "2026-12-17T18:15:51Z",
+      "url": "https://arxiv.org/abs/2612.29308v1",
+      "arxivId": "2612.29308v1",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "authors": [
+        "Xavier A Velez",
+        "Audrey Weigle",
+        "Qichen Li",
+        "Zuzana Koscova",
+        "Haoqi Sun",
+        "Shenghan Wen"
+      ],
+      "authorCount": 17
+    },
+    {
+      "domain": "llm",
+      "title": "Logical Distillation of Transformer Encoders",
+      "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and l",
+      "published": "2026-12-17T17:31:52Z",
+      "updated": "2026-12-17T17:31:52Z",
+      "url": "https://arxiv.org/abs/2612.29214v1",
+      "arxivId": "2612.29214v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Matteo Forasassi",
+        "Thomas Gärtner",
+        "Thomas Lukasiewicz",
+        "Sagar Malhotra"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+      "summary": "Understanding which datasets produce models with a desired behavior has direct consequences for robustness, safety, and the compatibility of learning objectives. For any target behavior, the set of datasets that induce that behavior through training is large and diverse, yet poorly understood; practitioners typically know only a few, generated by simple data-mixing procedures. This multiplicity is consequential: diff",
+      "published": "2026-12-17T17:26:53Z",
+      "updated": "2026-12-17T17:26:53Z",
+      "url": "https://arxiv.org/abs/2612.29203v1",
+      "arxivId": "2612.29203v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Alexis Fox",
+        "David Alvarez-Melis"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we intro",
+      "published": "2026-12-17T17:21:22Z",
+      "updated": "2026-12-17T17:21:22Z",
+      "url": "https://arxiv.org/abs/2612.29191v1",
+      "arxivId": "2612.29191v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Jai Bardhan",
+        "Elizaveta Isianova",
+        "Josef Sivic",
+        "Vladimir Petrik"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention",
+      "summary": "Hyper-Connections (HC) expand Transformer residual pathways into multiple streams, offering a scaling dimension beyond model depth and width. Manifold-Constrained Hyper-Connections (mHC) stabilize cross-stream mixing, but mixing alone does not control how much of the carried state is retained: under exact doubly stochastic mixing, the stream-average component is left unattenuated as layers add new outputs. Our measur",
+      "published": "2026-12-17T17:07:25Z",
+      "updated": "2026-12-17T17:07:25Z",
+      "url": "https://arxiv.org/abs/2612.29156v1",
+      "arxivId": "2612.29156v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Junyuan Shang",
+        "Zhuangfei Hu",
+        "Yehan Yang",
+        "Yinqi Yang",
+        "Shuohuan Wang",
+        "Dianhai Yu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "summary": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available at each stage, making it difficult to assess how models reason and adapt to new information. To address this gap, we introduce ClinTRACE, a lo",
+      "published": "2026-12-17T17:04:41Z",
+      "updated": "2026-12-17T17:04:41Z",
+      "url": "https://arxiv.org/abs/2612.29148v1",
+      "arxivId": "2612.29148v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Zhiwen You",
+        "Austin C. Rezigh",
+        "Zihui Yun",
+        "Alec B. Rezigh",
+        "Saman Nematollahi",
+        "Yue Guo"
+      ],
+      "authorCount": 6
+    },
     {
       "domain": "ad",
       "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
@@ -607,5 +912,5 @@
       "authorCount": 6
     }
   ],
-  "total": 28
+  "total": 43
 }
