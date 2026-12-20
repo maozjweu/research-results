@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:47:24.153Z",
+  "generatedAt": "2026-12-20T03:57:23.519Z",
   "domains": [
     {
       "id": "llm",
@@ -14,8 +14,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -635,7 +634,283 @@
         "Jie Sun"
       ],
       "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated wo",
+      "published": "2026-12-17T18:59:45Z",
+      "updated": "2026-12-17T18:59:45Z",
+      "url": "https://arxiv.org/abs/2612.29441v1",
+      "arxivId": "2612.29441v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the",
+      "published": "2026-12-17T18:56:28Z",
+      "updated": "2026-12-17T18:56:28Z",
+      "url": "https://arxiv.org/abs/2612.29411v1",
+      "arxivId": "2612.29411v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "Rohan Tan Bhowmik",
+        "Joey Hejna",
+        "Dorsa Sadigh"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The a",
+      "published": "2026-12-17T18:51:00Z",
+      "updated": "2026-12-17T18:51:00Z",
+      "url": "https://arxiv.org/abs/2612.29393v1",
+      "arxivId": "2612.29393v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Boyang Deng",
+        "Carl Vondrick",
+        "Raja Giryes",
+        "Santhosh Kumar Ramakrishnan",
+        "Kevin Chen",
+        "Gordon Wetzstein"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensivel",
+      "published": "2026-12-17T18:38:59Z",
+      "updated": "2026-12-17T18:38:59Z",
+      "url": "https://arxiv.org/abs/2612.29351v1",
+      "arxivId": "2612.29351v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yan Huang",
+        "Linqing Zhong",
+        "Yang Zhao",
+        "Yingqiao Wang",
+        "Xinyue Zhang",
+        "Yuan Xu"
+      ],
+      "authorCount": 22
+    },
+    {
+      "domain": "emb",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (an",
+      "published": "2026-12-17T18:34:37Z",
+      "updated": "2026-12-17T18:34:37Z",
+      "url": "https://arxiv.org/abs/2612.29342v1",
+      "arxivId": "2612.29342v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Hao Chen",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Daquan Zhou"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "Flow Policy Optimization with Steerable Editing",
+      "summary": "Flow policies model multimodal actions and scale to generalist robot control, but optimizing them with online reinforcement learning remains costly in both interaction data and multi-step generation. Prior methods tilt the flow toward high-value actions or edit its samples, yet an action with low current value is still worth generating if an edit moves it into a high-value region. We introduce Steerable Flow Editing ",
+      "published": "2026-12-17T18:29:03Z",
+      "updated": "2026-12-17T18:29:03Z",
+      "url": "https://arxiv.org/abs/2612.29330v1",
+      "arxivId": "2612.29330v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Wenkai Guo",
+        "Ziwei Wang"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "summary": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as th",
+      "published": "2026-12-17T16:39:39Z",
+      "updated": "2026-12-17T16:39:39Z",
+      "url": "https://arxiv.org/abs/2612.29099v1",
+      "arxivId": "2612.29099v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Baorui Ma",
+        "Qihao Sun",
+        "Jiahui Yang",
+        "Zhiqiang Wang",
+        "Zheyuan Jiang",
+        "Chen Yu"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+      "summary": "Humanoid motion trackers trained in simulation can lose accuracy on real hardware due to dynamics mismatches. We present URA (Universal Real-World Adaptation), which improves existing trackers from minutes of real experience without repeated simulator tuning. Our key idea is to retain dynamics knowledge acquired across humanoid embodiments as a reusable adaptation prior. URA builds on a privilege-free World-Action-Va",
+      "published": "2026-12-17T16:18:22Z",
+      "updated": "2026-12-17T16:18:22Z",
+      "url": "https://arxiv.org/abs/2612.29055v1",
+      "arxivId": "2612.29055v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Haozhe Jia",
+        "Yufan Zhou",
+        "Chunlin Peng",
+        "Youcheng Fan",
+        "Yuan Zhang",
+        "Boyu Yue"
+      ],
+      "authorCount": 13
+    },
+    {
+      "domain": "emb",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embed",
+      "published": "2026-12-17T16:11:43Z",
+      "updated": "2026-12-17T16:11:43Z",
+      "url": "https://arxiv.org/abs/2612.29037v1",
+      "arxivId": "2612.29037v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yuanhao Guo",
+        "Junhao Tan",
+        "Hejun Zhang",
+        "Boxuan Dong",
+        "Bin Xiao",
+        "Junyi Hu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+      "summary": "Force/torque feedback complements vision and helps robots regulate contact in manipulation. Yet varying observation and control settings across studies hinder comparing policy force integration. We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. It unifies visual, force/torque, and action interfaces wi",
+      "published": "2026-12-17T15:51:15Z",
+      "updated": "2026-12-17T15:51:15Z",
+      "url": "https://arxiv.org/abs/2612.28978v1",
+      "arxivId": "2612.28978v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Linqi Han",
+        "Yifu Yuan",
+        "Yaoting Huang",
+        "Shuoheng Zhang",
+        "Xianze Yao",
+        "Jiarui He"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrate",
+      "published": "2026-12-17T15:07:48Z",
+      "updated": "2026-12-17T15:07:48Z",
+      "url": "https://arxiv.org/abs/2612.28879v1",
+      "arxivId": "2612.28879v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Zile Wang",
+        "Runjia Qian",
+        "Guanjie Chen",
+        "Fan Xie"
+      ],
+      "authorCount": 21
+    },
+    {
+      "domain": "emb",
+      "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+      "summary": "Control and manipulation with soft robots remain challenging because their complex deformations are difficult to model, and mechanically transparent proprioceptive sensors are difficult to integrate. To address these challenges, we intro- duce SOFT-VLA, a compact multimodal policy that predicts sequences of pneumatic pressure changes from visual obser- vations, task-specific goals, and previous pressure commands. The",
+      "published": "2026-12-17T13:33:01Z",
+      "updated": "2026-12-17T13:33:01Z",
+      "url": "https://arxiv.org/abs/2612.28667v1",
+      "arxivId": "2612.28667v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Nilay Kushawaha",
+        "Carlo Alessi",
+        "Satvik Sharma",
+        "Lorenzo Natale",
+        "Egidio Falotico",
+        "Fares Abu Dakka"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "summary": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representations face a fundamental trade-off: semantic subtasks provide concise task descriptions but lack explicit object-state and spatial constraints at the subgoal stage, whereas subgoal images capture complete target object configurations but int",
+      "published": "2026-12-17T13:07:21Z",
+      "updated": "2026-12-17T13:07:21Z",
+      "url": "https://arxiv.org/abs/2612.28606v1",
+      "arxivId": "2612.28606v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Shuai Shao",
+        "Yao Li",
+        "Chenxi Li",
+        "Yuxuan Xiao",
+        "WeiKai Shi",
+        "Wuyang Zhang"
+      ],
+      "authorCount": 6
     }
   ],
-  "total": 30
+  "total": 43
 }
