@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:12:12.468Z",
+  "generatedAt": "2026-12-23T02:12:12.555Z",
   "domains": [
     {
       "id": "llm",
@@ -310,6 +310,47 @@
     },
     {
       "domain": "ad",
+      "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
+      "summary": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversaria",
+      "published": "2026-12-21T23:49:33Z",
+      "updated": "2026-12-21T23:49:33Z",
+      "url": "https://arxiv.org/abs/2612.36025v1",
+      "arxivId": "2612.36025v1",
+      "categories": [
+        "cs.RO",
+        "cs.SE"
+      ],
+      "authors": [
+        "Huiwen Yang",
+        "Yu Zhou",
+        "Luciano Baresi",
+        "Taolue Chen"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
+      "summary": "Vision-language-action (VLA) models offer a promising paradigm for autonomous driving, but their high inference latency hinders real-time deployment on edge devices. A 10 Hz planner allows 100 ms per step, yet Alpamayo-R1 takes 172 ms on an H100 GPU even with FlashDrive, a state-of-the-art acceleration pipeline. Existing driving VLAs perform context-agnostic computation, processing all camera views at every step rega",
+      "published": "2026-12-21T19:26:09Z",
+      "updated": "2026-12-21T19:26:09Z",
+      "url": "https://arxiv.org/abs/2612.35707v1",
+      "arxivId": "2612.35707v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Bimal Thapa Magar",
+        "Dawei Chen",
+        "Yingcong Li",
+        "Qingzhao Zhang",
+        "Liangkai Liu"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
       "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
       "summary": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, a",
       "published": "2026-12-21T18:59:01Z",
@@ -571,46 +612,6 @@
         "Peiliang Li",
         "Xiaozhi Chen",
         "Jianping Wang"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments",
-      "summary": "Semantic and instance segmentation of 3D point clouds is fundamental to applications such as autonomous driving, robotics, and Building Information Modeling (BIM). Indoor point clouds in particular remain challenging due to their high density of small objects. Benefiting from deep learning in these scenarios requires alleviating the cost of point cloud acquisition and labeling at a large scale. We present PICS (Proce",
-      "published": "2026-12-18T13:06:29Z",
-      "updated": "2026-12-18T13:06:29Z",
-      "url": "https://arxiv.org/abs/2612.30678v1",
-      "arxivId": "2612.30678v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Maxime Mérizette",
-        "Nicolas Audebert",
-        "Pierre Kervella",
-        "Jérôme Verdun"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More",
-      "summary": "Self-play reinforcement learning has emerged as a viable approach to train performant autonomous driving policies in object-level simulation. Many such policies are trained with full visibility, and even where occlusion is modeled, it remains unclear whether this prepares them for hidden traffic. We present a systematic study of geometric occlusion in self-play driving and analyze whether restricting visibility durin",
-      "published": "2026-12-18T09:20:48Z",
-      "updated": "2026-12-18T09:20:48Z",
-      "url": "https://arxiv.org/abs/2612.30369v1",
-      "arxivId": "2612.30369v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Anna Rothenhaeusler",
-        "Andreas Look",
-        "Faris Janjos",
-        "Markus Mazzola",
-        "Raghu Rajan",
-        "Joschka Boedecker"
       ],
       "authorCount": 6
     },
