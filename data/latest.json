@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:22:12.503Z",
+  "generatedAt": "2026-12-23T03:22:12.563Z",
   "domains": [
     {
       "id": "llm",
@@ -333,6 +333,48 @@
     },
     {
       "domain": "ad",
+      "title": "DARS: Risk-Calibrated Trajectory Switching for Frozen Scorers in End-to-End Autonomous Driving",
+      "summary": "Generation-and-scoring planners execute the best-scored of thousands of candidate trajectories, and their scorers are rarely retrained once released, because retraining needs labels for every candidate. On the NAVSIM benchmark, however, the trajectories chosen by two leading released scorers fall 10.5 points below the best candidate in their own pool on a 100-point driving score. This paper proposes dual-scorer absta",
+      "published": "2026-12-22T07:42:53Z",
+      "updated": "2026-12-22T07:42:53Z",
+      "url": "https://arxiv.org/abs/2612.36469v1",
+      "arxivId": "2612.36469v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinyu Wang",
+        "Bingli Zhang",
+        "Can Xu",
+        "Xiaomin Zhao",
+        "Yafei Wang",
+        "Chongfeng Wei"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
+      "title": "Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching",
+      "summary": "Omnidirectional stereo matching provides full-surround 360-degree depth perception, which is essential for autonomous driving, robotics, and drone navigation. Existing methods mainly rely on spherical sweeping followed by local cost aggregation with 3D CNNs or convolutional GRUs. However, wide-baseline omnidirectional systems suffer from severe occlusions and ambiguities caused by multiple candidate matches, making r",
+      "published": "2026-12-22T04:30:00Z",
+      "updated": "2026-12-22T04:30:00Z",
+      "url": "https://arxiv.org/abs/2612.36254v1",
+      "arxivId": "2612.36254v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuzhou Wang",
+        "Junda Cheng",
+        "Teng Chen",
+        "Yuechuan Pu",
+        "Hanrui Cheng",
+        "Qiqian Xu"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "ad",
       "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
       "summary": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversaria",
       "published": "2026-12-21T23:49:33Z",
@@ -595,48 +637,6 @@
         "Flora D. Salim"
       ],
       "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
-      "summary": "Video-language reasoning requires understanding how visual content evolves over time. Yet such changes may arise from camera motion, target-object dynamics, or both, making their physical source ambiguous. We identify a recurring failure mode in current video-language models (VLMs), termed motion-source misattribution, where observed changes are attributed to the wrong physical source. Our empirical analysis shows th",
-      "published": "2026-12-18T18:16:21Z",
-      "updated": "2026-12-18T18:16:21Z",
-      "url": "https://arxiv.org/abs/2612.31264v1",
-      "arxivId": "2612.31264v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Yao Fu",
-        "Kanglei Zhou",
-        "Ziyi Chang",
-        "Liyuan Wang"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
-      "summary": "World-Action Models (WAMs) built on Diffusion Transformers (DiTs) have become a powerful framework for embodied control, generating actions by denoising action tokens conditioned on visual world states. Across diverse visual conditioning layouts, existing WAMs typically ground action prediction through dense action-to-world attention at every DiT layer. This raises an underexplored question: which visual tokens do no",
-      "published": "2026-12-18T13:08:21Z",
-      "updated": "2026-12-18T13:08:21Z",
-      "url": "https://arxiv.org/abs/2612.30683v1",
-      "arxivId": "2612.30683v1",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Hua Hu",
-        "Zikang Zhou",
-        "Chengtai Cao",
-        "Peiliang Li",
-        "Xiaozhi Chen",
-        "Jianping Wang"
-      ],
-      "authorCount": 6
     },
     {
       "domain": "emb",
