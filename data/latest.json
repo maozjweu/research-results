@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:10:39.865Z",
+  "generatedAt": "2026-12-24T06:30:39.954Z",
   "domains": [
     {
       "id": "llm",
@@ -320,6 +320,45 @@
     },
     {
       "domain": "ad",
+      "title": "CPS-Aware Robustness Evaluation of Camera Perception in Autonomous Driving",
+      "summary": "Camera-based perception in autonomous driving is a cyber-physical interface whose outputs are consumed by downstream planning and control. The relevance of a perception error to these consumers depends on its magnitude, direction, and operating context. Although existing diagnostics characterize errors in specific settings, it remains unclear how consistently defense gains persist across perception tasks, attacks, de",
+      "published": "2026-12-23T17:38:14Z",
+      "updated": "2026-12-23T17:38:14Z",
+      "url": "https://arxiv.org/abs/2612.39590v1",
+      "arxivId": "2612.39590v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Cheng Chen",
+        "Xiangwei Zhou",
+        "Xugui Zhou"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
+      "summary": "Autonomous vehicles (AVs) in mixed traffic face a fundamental tension: risk, flow, and smoothness compete at every timestep, and the right balance depends on context. Most control approaches collapse this tension into a single scalar objective shaped by engineering judgment. This paper takes a different path. We extract behavioral trade-offs from naturalistic AV trajectory data, formalize them as an empirical Pareto ",
+      "published": "2026-12-23T17:15:37Z",
+      "updated": "2026-12-23T17:15:37Z",
+      "url": "https://arxiv.org/abs/2612.39539v1",
+      "arxivId": "2612.39539v1",
+      "categories": [
+        "cs.ET",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Mohammad Elayan",
+        "Yongju Kim",
+        "Soyoung Ahn",
+        "Wissam Kontar"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
       "title": "DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
       "summary": "Bird Eye View (BEV) representations are widely used in autonomous driving for perception and driver assistance. While homography-based surround-view systems improve driving context awareness, they are limited by range and occlusions and suffer from geometric distortions. Learning-based BEV representations address these issues for perception tasks but typically do not generate a coherent visualization for the driver. ",
       "published": "2026-12-23T11:07:44Z",
@@ -584,47 +623,6 @@
         "Chongfeng Wei"
       ],
       "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching",
-      "summary": "Omnidirectional stereo matching provides full-surround 360-degree depth perception, which is essential for autonomous driving, robotics, and drone navigation. Existing methods mainly rely on spherical sweeping followed by local cost aggregation with 3D CNNs or convolutional GRUs. However, wide-baseline omnidirectional systems suffer from severe occlusions and ambiguities caused by multiple candidate matches, making r",
-      "published": "2026-12-22T04:30:00Z",
-      "updated": "2026-12-22T04:30:00Z",
-      "url": "https://arxiv.org/abs/2612.36254v1",
-      "arxivId": "2612.36254v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Yuzhou Wang",
-        "Junda Cheng",
-        "Teng Chen",
-        "Yuechuan Pu",
-        "Hanrui Cheng",
-        "Qiqian Xu"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "ad",
-      "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
-      "summary": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversaria",
-      "published": "2026-12-21T23:49:33Z",
-      "updated": "2026-12-21T23:49:33Z",
-      "url": "https://arxiv.org/abs/2612.36025v1",
-      "arxivId": "2612.36025v1",
-      "categories": [
-        "cs.RO",
-        "cs.SE"
-      ],
-      "authors": [
-        "Huiwen Yang",
-        "Yu Zhou",
-        "Luciano Baresi",
-        "Taolue Chen"
-      ],
-      "authorCount": 4
     },
     {
       "domain": "emb",
