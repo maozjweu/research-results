@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:50:39.717Z",
+  "generatedAt": "2026-12-24T03:00:39.638Z",
   "domains": [
     {
       "id": "llm",
@@ -328,6 +328,46 @@
     },
     {
       "domain": "ad",
+      "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+      "summary": "Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups exampl",
+      "published": "2026-12-23T01:12:58Z",
+      "updated": "2026-12-23T01:12:58Z",
+      "url": "https://arxiv.org/abs/2612.38122v1",
+      "arxivId": "2612.38122v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Anjali Parashar",
+        "Apoorva Sharma",
+        "Heng Yang",
+        "Wenhao Ding",
+        "Zheng Lian",
+        "Chenyu Zhang"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "ad",
+      "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "summary": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value function",
+      "published": "2026-12-22T20:26:46Z",
+      "updated": "2026-12-22T20:26:46Z",
+      "url": "https://arxiv.org/abs/2612.37891v1",
+      "arxivId": "2612.37891v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Ali Salamati",
+        "Swantje Plambeck"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "ad",
       "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
       "summary": "Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of ",
       "published": "2026-12-22T17:39:02Z",
@@ -596,42 +636,6 @@
       "authorCount": 5
     },
     {
-      "domain": "ad",
-      "title": "Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving",
-      "summary": "A generative driving planner can repeatedly propose the same unsafe maneuver. What can a single generation trace tell us about this risk? We show that equivalent representations can reverse the correlation between velocity variation and predictive dispersion. Even a complete trace incurs a minimax error of 29.29% for rank identification in a Gaussian family, where one directional derivative resolves the ambiguity. We",
-      "published": "2026-12-21T06:01:21Z",
-      "updated": "2026-12-21T06:01:21Z",
-      "url": "https://arxiv.org/abs/2612.34088v1",
-      "arxivId": "2612.34088v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Zhiguo Zhao"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "ad",
-      "title": "Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection",
-      "summary": "Multi-agent collaborative perception significantly enhances autonomous driving safety, yet its deployment is hindered by the exorbitant cost of annotating synchronized multi-agent 3D data in the real world. Existing label-efficient approaches typically directly adapt single-agent techniques, failing to fully exploit the inherent synergy across agents. To bridge this gap, we propose BSAT, a novel self-supervised colla",
-      "published": "2026-12-20T14:22:55Z",
-      "updated": "2026-12-20T14:22:55Z",
-      "url": "https://arxiv.org/abs/2612.33297v1",
-      "arxivId": "2612.33297v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Junhao Xu",
-        "Yanan Zhang",
-        "Zhi Cai",
-        "Xinzhu Ma",
-        "Di Huang"
-      ],
-      "authorCount": 5
-    },
-    {
       "domain": "emb",
       "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
       "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, cali",
@@ -651,28 +655,6 @@
         "Haomin Li"
       ],
       "authorCount": 25
-    },
-    {
-      "domain": "emb",
-      "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
-      "summary": "Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups exampl",
-      "published": "2026-12-23T01:12:58Z",
-      "updated": "2026-12-23T01:12:58Z",
-      "url": "https://arxiv.org/abs/2612.38122v1",
-      "arxivId": "2612.38122v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Anjali Parashar",
-        "Apoorva Sharma",
-        "Heng Yang",
-        "Wenhao Ding",
-        "Zheng Lian",
-        "Chenyu Zhang"
-      ],
-      "authorCount": 10
     },
     {
       "domain": "emb",
@@ -946,5 +928,5 @@
       "authorCount": 11
     }
   ],
-  "total": 45
+  "total": 44
 }
