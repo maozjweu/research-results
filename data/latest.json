@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:50:39.748Z",
+  "generatedAt": "2026-12-24T04:10:39.682Z",
   "domains": [
     {
       "id": "llm",
@@ -323,6 +323,132 @@
     },
     {
       "domain": "ad",
+      "title": "DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
+      "summary": "Bird Eye View (BEV) representations are widely used in autonomous driving for perception and driver assistance. While homography-based surround-view systems improve driving context awareness, they are limited by range and occlusions and suffer from geometric distortions. Learning-based BEV representations address these issues for perception tasks but typically do not generate a coherent visualization for the driver. ",
+      "published": "2026-12-23T11:07:44Z",
+      "updated": "2026-12-23T11:07:44Z",
+      "url": "https://arxiv.org/abs/2612.38838v1",
+      "arxivId": "2612.38838v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Rania Benaissa",
+        "Antonyo Musabini",
+        "Rachid Benmokhtar",
+        "Philippe Xu",
+        "Xavier Perrotton"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving",
+      "summary": "Feed-forward 4D Gaussian Splatting (4DGS) enables scalable driving-scene reconstruction, yet synthesizing high-fidelity novel views remains challenging as unconstrained attribute regression and low-dimensional appearance compression often lead to incoherent surface coverage and blurred high-frequency details. We present GoForward, a feed-forward framework that couples geometry-grounded Gaussian prediction with query-",
+      "published": "2026-12-23T09:24:11Z",
+      "updated": "2026-12-23T09:24:11Z",
+      "url": "https://arxiv.org/abs/2612.38685v1",
+      "arxivId": "2612.38685v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Rui Yang",
+        "Peng Sun",
+        "Pei Liu",
+        "Lang Zhang",
+        "Mingyue Feng",
+        "Yaonong Wang"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+      "summary": "Autonomous driving policies are commonly optimized by evaluating the quality of each predicted plan in isolation, despite being executed through continuous replanning. This formulation overlooks a distinct aspect of sequential decision-making: the quality of transitions between consecutive plans. As a result, a planner can produce individually high-quality trajectories while exhibiting unstable behavior over time, re",
+      "published": "2026-12-23T08:23:18Z",
+      "updated": "2026-12-23T08:23:18Z",
+      "url": "https://arxiv.org/abs/2612.38559v1",
+      "arxivId": "2612.38559v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Rongjing Wang",
+        "Ji Song",
+        "Hao Chen",
+        "Yanghui Lin",
+        "Liang Zheng",
+        "Chong Zhao"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+      "summary": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated dri",
+      "published": "2026-12-23T08:22:04Z",
+      "updated": "2026-12-23T08:22:04Z",
+      "url": "https://arxiv.org/abs/2612.38555v1",
+      "arxivId": "2612.38555v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhidong Wang",
+        "Qihang Huang",
+        "Yangang Ren",
+        "Zirui Li",
+        "Zhan Chen",
+        "Han Yu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "ad",
+      "title": "RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception",
+      "summary": "Multi-camera bird's-eye-view (BEV) perception models are commonly trained and evaluated on a fixed camera rig. However, real deployment may involve camera-mounting changes on the same vehicle or transfer to different vehicle platforms. Existing evaluations rely on proxies rather than reproducing such camera-geometry changes. Extrinsic-only perturbation leaves the input images unchanged, whereas cross-domain generaliz",
+      "published": "2026-12-23T07:16:11Z",
+      "updated": "2026-12-23T07:16:11Z",
+      "url": "https://arxiv.org/abs/2612.38470v1",
+      "arxivId": "2612.38470v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Jeongtae Kim",
+        "Giyong Moon",
+        "Chanyoung Lee",
+        "Soonmin Hwang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+      "summary": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across",
+      "published": "2026-12-23T06:00:39Z",
+      "updated": "2026-12-23T06:00:39Z",
+      "url": "https://arxiv.org/abs/2612.38396v1",
+      "arxivId": "2612.38396v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Zhiqi Xia",
+        "Yihuan Wang",
+        "Jinlong Hu",
+        "Yikang Zhou",
+        "Congliang Li",
+        "Junjie Yao"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "ad",
       "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
       "summary": "Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups exampl",
       "published": "2026-12-23T01:12:58Z",
@@ -502,133 +628,6 @@
         "Taolue Chen"
       ],
       "authorCount": 4
-    },
-    {
-      "domain": "ad",
-      "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
-      "summary": "Vision-language-action (VLA) models offer a promising paradigm for autonomous driving, but their high inference latency hinders real-time deployment on edge devices. A 10 Hz planner allows 100 ms per step, yet Alpamayo-R1 takes 172 ms on an H100 GPU even with FlashDrive, a state-of-the-art acceleration pipeline. Existing driving VLAs perform context-agnostic computation, processing all camera views at every step rega",
-      "published": "2026-12-21T19:26:09Z",
-      "updated": "2026-12-21T19:26:09Z",
-      "url": "https://arxiv.org/abs/2612.35707v1",
-      "arxivId": "2612.35707v1",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Bimal Thapa Magar",
-        "Dawei Chen",
-        "Yingcong Li",
-        "Qingzhao Zhang",
-        "Liangkai Liu"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "ad",
-      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
-      "summary": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, a",
-      "published": "2026-12-21T18:59:01Z",
-      "updated": "2026-12-21T18:59:01Z",
-      "url": "https://arxiv.org/abs/2612.35513v1",
-      "arxivId": "2612.35513v1",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Junge Zhang",
-        "Yanqi Jia",
-        "Runze Liao",
-        "Xiangbo Gao",
-        "Zhengzhong Tu",
-        "Jiachen Li"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines",
-      "summary": "Lane detection is a critical but challenging task in autonomous driving, especially in complex scenes. In most of the complicated scenes, only a part of the scene is challenged, and the whole road surface is not involved. We believe that perception of the scene's structure and using information of reliable areas to detect lanes in challenging areas is the key to robust lane detection. This paper proposes a novel lane",
-      "published": "2026-12-21T17:29:15Z",
-      "updated": "2026-12-21T17:29:15Z",
-      "url": "https://arxiv.org/abs/2612.35290v1",
-      "arxivId": "2612.35290v1",
-      "categories": [
-        "cs.CV",
-        "eess.IV"
-      ],
-      "authors": [
-        "Hossein Maghsoumi",
-        "Nasser Masoumi",
-        "Babak Nadjar Araabi"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "ad",
-      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-      "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experim",
-      "published": "2026-12-21T15:36:22Z",
-      "updated": "2026-12-21T15:36:22Z",
-      "url": "https://arxiv.org/abs/2612.35038v1",
-      "arxivId": "2612.35038v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Yuming Fu",
-        "Yiming Luo",
-        "Lirong Zeng",
-        "Feifei Chen",
-        "Jiahao Tang",
-        "Yixuan Ye"
-      ],
-      "authorCount": 13
-    },
-    {
-      "domain": "ad",
-      "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
-      "summary": "End-to-end driving models rely heavily on large datasets but make limited use of their own planning experience. Can they continue to improve without collecting new driving data? AutoRSI is a framework for recursive selfimprovement in end-to-end autonomous driving. Its Future Motion Encoder (FME) maps current observations to a representation of future motion, enabling the planner to retrieve past driving experiences r",
-      "published": "2026-12-21T13:34:25Z",
-      "updated": "2026-12-21T13:34:25Z",
-      "url": "https://arxiv.org/abs/2612.34776v1",
-      "arxivId": "2612.34776v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "authors": [
-        "Jiwei Yang",
-        "Zhengxian Chen",
-        "Pengyi Xiao",
-        "Chaosheng Huang",
-        "Jun Li"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "ad",
-      "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
-      "summary": "Cameras are a primary perception source in autonomous driving (AD), yet their physical limitations can produce degraded images that compromise the robustness of downstream decision-making and planning. This paper studies the robustness of Vision-Language Models (VLMs) to realistic camera degradations in AD. To this end, we propose a novel data collection methodology based on a synchronized double-rig camera system th",
-      "published": "2026-12-21T09:41:37Z",
-      "updated": "2026-12-21T09:41:37Z",
-      "url": "https://arxiv.org/abs/2612.34399v1",
-      "arxivId": "2612.34399v1",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.RO"
-      ],
-      "authors": [
-        "Daniel Feijoo",
-        "Paula Garrido-Mellado",
-        "Marcelo Sanchez",
-        "Alvaro Garcia",
-        "Marcos V. Conde"
-      ],
-      "authorCount": 5
     },
     {
       "domain": "emb",
