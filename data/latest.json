@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:30:39.954Z",
+  "generatedAt": "2026-12-24T06:50:35.734Z",
   "domains": [
     {
       "id": "llm",
@@ -20,303 +20,303 @@
   "items": [
     {
       "domain": "llm",
-      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
-      "summary": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Sear",
-      "published": "2026-12-23T16:07:53Z",
-      "updated": "2026-12-23T16:07:53Z",
-      "url": "https://arxiv.org/abs/2612.39417v1",
-      "arxivId": "2612.39417v1",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, al",
+      "published": "2026-12-23T18:54:28Z",
+      "updated": "2026-12-23T18:54:28Z",
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "arxivId": "2612.39747v1",
       "categories": [
-        "cs.NE",
-        "cs.AI",
+        "cs.CR",
         "cs.LG"
       ],
       "authors": [
-        "Zihao Guo",
-        "Yiding Shi",
-        "Xia Jiang",
-        "Yaoxin Wu",
-        "Jie Gao",
-        "Andrea Araldo"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "llm",
-      "title": "IFICON: Spike-driven in-context operator learning with graded spike-count neurons",
-      "summary": "In-context operator networks (ICON) learn a family of differential-equation solution operators with one transformer that infers each operator from a few input-output examples, without weight updates. This suits spiking hardware, where on-chip training is hard, but existing spiking operator learners learn one operator at a time. We present IFICON, a spike-driven in-context operator network: every backbone synapse rece",
-      "published": "2026-12-23T15:59:34Z",
-      "updated": "2026-12-23T15:59:34Z",
-      "url": "https://arxiv.org/abs/2612.39403v1",
-      "arxivId": "2612.39403v1",
-      "categories": [
-        "cs.NE",
-        "cs.LG"
-      ],
-      "authors": [
-        "Sanjith Thirunavukkarasu",
-        "Eric C. Cyr",
-        "George Em Karniadakis"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
-      "summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing interpretable decision evidence for edge deployment, yet existing deep models typically learn latent representations from facial images, incurring substantial resource overhead and offering limited process-level interpretability. In this paper, we propose M2E, a lightweight MER framework that encode",
-      "published": "2026-12-23T15:42:03Z",
-      "updated": "2026-12-23T15:42:03Z",
-      "url": "https://arxiv.org/abs/2612.39371v1",
-      "arxivId": "2612.39371v1",
-      "categories": [
-        "cs.CV",
-        "cs.HC",
-        "cs.LG"
-      ],
-      "authors": [
-        "Jing He",
-        "Minghui Zhang",
-        "Tingting Li",
-        "Ruiyao Lu",
-        "Junyi Lin",
-        "Shaowen Yao"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "Cluster Structure Predicts and Improves Transfer Across Graphs",
-      "summary": "Graph foundation models (GFMs) must classify the nodes of graphs they were not trained on, from a few labels per class. We show that cluster structure helps them in two places, at test time and in pretraining, and that in both what counts is whether the clusters follow the new graph's classes. At test time, we treat the clusters of the target graph, found without labels, as domains under label shift. We prove that re",
-      "published": "2026-12-23T15:40:20Z",
-      "updated": "2026-12-23T15:40:20Z",
-      "url": "https://arxiv.org/abs/2612.39367v1",
-      "arxivId": "2612.39367v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Ayan Chatterjee"
+        "Kamrul Hasan"
       ],
       "authorCount": 1
     },
     {
       "domain": "llm",
-      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-      "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, ther",
-      "published": "2026-12-23T15:31:48Z",
-      "updated": "2026-12-23T15:31:48Z",
-      "url": "https://arxiv.org/abs/2612.39352v1",
-      "arxivId": "2612.39352v1",
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchroniz",
+      "published": "2026-12-23T18:48:25Z",
+      "updated": "2026-12-23T18:48:25Z",
+      "url": "https://arxiv.org/abs/2612.39729v1",
+      "arxivId": "2612.39729v1",
       "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
+        "cs.DC",
+        "cs.AR",
+        "cs.LG",
+        "cs.OS"
       ],
       "authors": [
-        "Aravind S",
-        "Harsh Kasyap"
+        "Chihan Cui",
+        "Yang Zhou",
+        "Ming Liu"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software",
+      "published": "2026-12-23T18:47:43Z",
+      "updated": "2026-12-23T18:47:43Z",
+      "url": "https://arxiv.org/abs/2612.39727v1",
+      "arxivId": "2612.39727v1",
+      "categories": [
+        "cs.CE",
+        "cs.LG"
+      ],
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Axisymmetry-informed Neural Operators",
+      "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structures. We instantiate th",
+      "published": "2026-12-23T18:46:55Z",
+      "updated": "2026-12-23T18:46:55Z",
+      "url": "https://arxiv.org/abs/2612.39725v1",
+      "arxivId": "2612.39725v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Hao Tang",
+        "Jianwei Chen",
+        "Jiongyu Zhu",
+        "Hao Chen",
+        "Chao Li"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free",
+      "published": "2026-12-23T18:46:32Z",
+      "updated": "2026-12-23T18:46:32Z",
+      "url": "https://arxiv.org/abs/2612.39723v1",
+      "arxivId": "2612.39723v1",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Konstantinos Sarantinos",
+        "Gregory Sarantinos"
       ],
       "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
-      "summary": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. The corpus contains 4,918 sentences, labeled with an LLM-assis",
-      "published": "2026-12-23T15:31:12Z",
-      "updated": "2026-12-23T15:31:12Z",
-      "url": "https://arxiv.org/abs/2612.39351v1",
-      "arxivId": "2612.39351v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Hein Min Thu",
-        "Phoo Phoo Thit",
-        "Pyae Bhone Moe",
-        "Aye Hninn Khine"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
-      "summary": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-token variant of PITT",
-      "published": "2026-12-23T15:17:06Z",
-      "updated": "2026-12-23T15:17:06Z",
-      "url": "https://arxiv.org/abs/2612.39322v1",
-      "arxivId": "2612.39322v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Shuyang Xiang"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "llm",
-      "title": "Evolvable Out-Of-Distribution Detection",
-      "summary": "Out-of-distribution (OOD) detection is crucial for the reliable deployment of machine learning models. Traditional methods typically rely on fixed knowledge acquired during training, which limits their ability to generalize across diverse and unpredictable OOD scenarios encountered in real-world deployment. To address this limitation, we propose a novel framework that enables OOD detectors to continuously evolve and ",
-      "published": "2026-12-23T14:59:28Z",
-      "updated": "2026-12-23T14:59:28Z",
-      "url": "https://arxiv.org/abs/2612.39268v1",
-      "arxivId": "2612.39268v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Haiyun Yao",
-        "Tingting Yu",
-        "Rui Chen",
-        "Hang Zhang",
-        "Tao Luo",
-        "Changqing Zhang"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-      "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often lead",
-      "published": "2026-12-23T14:50:35Z",
-      "updated": "2026-12-23T14:50:35Z",
-      "url": "https://arxiv.org/abs/2612.39241v1",
-      "arxivId": "2612.39241v1",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure during pretraining w",
+      "published": "2026-12-23T18:34:36Z",
+      "updated": "2026-12-23T18:34:36Z",
+      "url": "https://arxiv.org/abs/2612.39699v1",
+      "arxivId": "2612.39699v1",
       "categories": [
         "cs.LG",
         "cs.AI",
-        "cs.PL"
+        "q-bio.NC"
       ],
       "authors": [
-        "Debangshu Banerjee",
-        "Hrishi Sunder",
-        "Changming Xu",
-        "Gagandeep Singh"
+        "Mohammad Hosseini",
+        "Enes Burak Bilgin",
+        "Eray Erturk",
+        "Alireza Habibzadeh",
+        "Alper Ozdemir",
+        "Saba Hashemi"
       ],
-      "authorCount": 4
+      "authorCount": 10
     },
     {
       "domain": "llm",
-      "title": "Does Reasoning Really Make LLMs Safer? A Capability-Dependent Study under Adversarial Inference",
-      "summary": "Explicit reasoning is increasingly promoted as a test-time safety mechanism, on the intuition that a model that \"thinks before answering\" will catch and refuse harmful requests. We show this intuition is wrong as often as it is right: whether structured reasoning helps or hurts depends on model scale within a family and differs across families, and end-to-end metrics hide why. Freezing one structured trace and reusin",
-      "published": "2026-12-23T14:40:42Z",
-      "updated": "2026-12-23T14:40:42Z",
-      "url": "https://arxiv.org/abs/2612.39218v1",
-      "arxivId": "2612.39218v1",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communicatio",
+      "published": "2026-12-23T18:26:43Z",
+      "updated": "2026-12-23T18:26:43Z",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "arxivId": "2612.39676v1",
       "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Po-Hsuan Wen",
-        "Jia-Chi Liou",
-        "Zhi-Yi Chin",
-        "Yu-Kuan Fu",
-        "Chun-Ying Huang",
-        "Ping-Chun Hsieh"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
-      "summary": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other. We show that this criterion can certify a worse decision rule while rejecting a perfectly accurate one. We study a rev",
-      "published": "2026-12-23T14:31:18Z",
-      "updated": "2026-12-23T14:31:18Z",
-      "url": "https://arxiv.org/abs/2612.39205v1",
-      "arxivId": "2612.39205v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "stat.ML"
-      ],
-      "authors": [
-        "Nicholas Chen"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "llm",
-      "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
-      "summary": "Cross-lingual consistency is widely treated as a desirable property in large language models (LLMs), yet many answers objectively differ across languages (e.g., proverbially, a cat has nine lives in English but seven in German). Evaluating models solely for language-invariant answers therefore risks penalizing or overwriting local knowledge with dominant defaults. Unlike benchmarks expecting translated answers or pro",
-      "published": "2026-12-23T14:23:05Z",
-      "updated": "2026-12-23T14:23:05Z",
-      "url": "https://arxiv.org/abs/2612.39187v1",
-      "arxivId": "2612.39187v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Katharina Sommer",
-        "Fabian Karl",
-        "Florian Matthes"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs",
-      "summary": "Multi-modal temporal knowledge graphs (MTKGs) store multi-modal knowledge that evolves over time. MTKGs from different sources are often incomplete, making entity alignment essential for integrating distributed knowledge. However, existing alignment methods assume that the attributes of an entity are static or observed at the same time, whereas in MTKGs the multi-modal information of an entity (e.g., images, text, au",
-      "published": "2026-12-23T14:22:57Z",
-      "updated": "2026-12-23T14:22:57Z",
-      "url": "https://arxiv.org/abs/2612.39186v1",
-      "arxivId": "2612.39186v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Runhao Zhao",
-        "Weixin Zeng",
-        "Ziqian Wang",
-        "Wentao Zhang",
-        "Chong Chen",
-        "Jiuyang Tang"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "llm",
-      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
-      "summary": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense trajectories, and the computational cost of autoregressive action generation. We introduce MARPLE, a unified framework for lear",
-      "published": "2026-12-23T14:13:09Z",
-      "updated": "2026-12-23T14:13:09Z",
-      "url": "https://arxiv.org/abs/2612.39169v1",
-      "arxivId": "2612.39169v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
         "cs.CL",
-        "cs.CV"
+        "cs.MA"
       ],
       "authors": [
-        "Shijie Lian",
-        "Dongnan Gui",
-        "Bin Yu",
-        "Zhaolong Shen",
-        "Xiaopeng Lin",
-        "Zheng Chang"
+        "Zheng Wei Lim",
+        "Ivan Titov"
       ],
-      "authorCount": 17
+      "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "Multilingual LLM Judges Reward Agreement with the Prompt's Language",
-      "summary": "LLM judges label preference data and rank models across languages, and may favor English. Earlier comparisons often let language vary with correctness or content, so they cannot tell English preference from prompt agreement. We separate the two with content-matched responses and a prompt-only intervention in 22 judge configurations and 23 language subsets. Translating only the prompt into English, with both responses",
-      "published": "2026-12-23T13:52:42Z",
-      "updated": "2026-12-23T13:52:42Z",
-      "url": "https://arxiv.org/abs/2612.39126v1",
-      "arxivId": "2612.39126v1",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "summary": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five benchmarks, and a grid of temperature and top-$p$ values. Our analysis reveals a sharp disconnect between accuracy and stabil",
+      "published": "2026-12-23T18:18:18Z",
+      "updated": "2026-12-23T18:18:18Z",
+      "url": "https://arxiv.org/abs/2612.39664v1",
+      "arxivId": "2612.39664v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Leon Swazinna",
+        "Elisabeth Kirsten",
+        "Bruno Demattos Nogueira",
+        "Asja Fischer",
+        "Muhammad Bilal Zafar"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using only their camera poses.",
+      "published": "2026-12-23T18:15:34Z",
+      "updated": "2026-12-23T18:15:34Z",
+      "url": "https://arxiv.org/abs/2612.39658v1",
+      "arxivId": "2612.39658v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IT",
+        "cs.LG"
+      ],
+      "authors": [
+        "Sanjeev Manivannan",
+        "Vinay Chennamolla",
+        "Sharanya Gupta Shathavelli",
+        "Ashish Reddy Tummuri"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "summary": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet been established with TSFMs. We conduct the first large-scale exploration of their internal represen",
+      "published": "2026-12-23T18:01:01Z",
+      "updated": "2026-12-23T18:01:01Z",
+      "url": "https://arxiv.org/abs/2612.39630v1",
+      "arxivId": "2612.39630v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Felix Divo",
+        "Paul Rabich",
+        "Maurice Kraus",
+        "Ruben Härle",
+        "Simon Kohaut",
+        "Patrick Ahrend"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "llm",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-",
+      "published": "2026-12-23T17:59:36Z",
+      "updated": "2026-12-23T17:59:36Z",
+      "url": "https://arxiv.org/abs/2612.39625v1",
+      "arxivId": "2612.39625v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Venus Team",
+        "Weizhi Chen",
+        "Sunhao Dai",
+        "Yong Deng",
+        "Jigang Ding",
+        "Changlong Gao"
+      ],
+      "authorCount": 55
+    },
+    {
+      "domain": "llm",
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "summary": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requires about 2.5 times the FLOPs of supervised fine-tuning (SFT). Moreover, prior studies report substantially different benefits of SDFT: on ",
+      "published": "2026-12-23T17:46:12Z",
+      "updated": "2026-12-23T17:46:12Z",
+      "url": "https://arxiv.org/abs/2612.39602v1",
+      "arxivId": "2612.39602v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Eran Nahum",
+        "Alaa Maalouf"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+      "summary": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of moral evidence. Grounded in Neo-Kohlbergian theory, SIEVE generates arguments from three complementary moral schemas, an",
+      "published": "2026-12-23T17:45:10Z",
+      "updated": "2026-12-23T17:45:10Z",
+      "url": "https://arxiv.org/abs/2612.39601v1",
+      "arxivId": "2612.39601v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "San Kim",
+        "Jihyun Lee",
+        "Yejin Jeon",
+        "Xiaoyuan Yi",
+        "Xing Xie"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts",
+      "published": "2026-12-23T17:41:03Z",
+      "updated": "2026-12-23T17:41:03Z",
+      "url": "https://arxiv.org/abs/2612.39594v1",
+      "arxivId": "2612.39594v1",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti",
+        "Zichao Yue"
+      ],
+      "authorCount": 20
+    },
+    {
+      "domain": "llm",
+      "title": "Positional Inference for Stronger Attacks on Language Models",
+      "summary": "Optimization-based adversarial attacks on large language models (LLMs) perform coordinate descent over a fixed set of token positions. While seminal works focus exclusively on suffix-based attacks, recent studies suggest that inserting tokens into alternate positions (prefix and infix) can achieve higher attack success rates (ASR). Although methods that move beyond suffixes often improve ASR, their position selection",
+      "published": "2026-12-23T17:38:46Z",
+      "updated": "2026-12-23T17:38:46Z",
+      "url": "https://arxiv.org/abs/2612.39591v1",
+      "arxivId": "2612.39591v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Hyunjung Byun",
-        "Minkyoung Kim",
-        "Yoonhyuk Choi",
-        "Beakcheol Jang"
+        "Chia Wei Fong",
+        "Matthew Wicker"
       ],
-      "authorCount": 4
+      "authorCount": 2
     },
     {
       "domain": "ad",
@@ -712,6 +712,30 @@
     },
     {
       "domain": "emb",
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "summary": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense trajectories, and the computational cost of autoregressive action generation. We introduce MARPLE, a unified framework for lear",
+      "published": "2026-12-23T14:13:09Z",
+      "updated": "2026-12-23T14:13:09Z",
+      "url": "https://arxiv.org/abs/2612.39169v1",
+      "arxivId": "2612.39169v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Shijie Lian",
+        "Dongnan Gui",
+        "Bin Yu",
+        "Zhaolong Shen",
+        "Xiaopeng Lin",
+        "Zheng Chang"
+      ],
+      "authorCount": 17
+    },
+    {
+      "domain": "emb",
       "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
       "summary": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances. Docking manipulation is a representative and challenging task. This paper introduces MARLIN-VLA to address this challenge through two complementary mechanisms. A simulated event-like motion map injects temporal motion cues from causal RGB inputs. Intermediate h",
       "published": "2026-12-23T13:04:55Z",
@@ -926,5 +950,5 @@
       "authorCount": 8
     }
   ],
-  "total": 44
+  "total": 45
 }
