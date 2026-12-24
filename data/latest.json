@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:20:39.755Z",
+  "generatedAt": "2026-12-24T03:50:39.748Z",
   "domains": [
     {
       "id": "llm",
@@ -632,6 +632,261 @@
     },
     {
       "domain": "emb",
+      "title": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+      "summary": "Using an object requires a functional grasp, in which a functional finger operates the functional part, such as the trigger of a drill, while the supporting fingers hold the object. Cross-embodiment grasp synthesis generates stable grasps for different dexterous hands but does not consider how the object is used, whereas functional grasping methods rely on hand-specific training or retargeting, limiting their adaptat",
+      "published": "2026-12-23T10:45:24Z",
+      "updated": "2026-12-23T10:45:24Z",
+      "url": "https://arxiv.org/abs/2612.38805v1",
+      "arxivId": "2612.38805v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xiangyu Zhang",
+        "Aiguo Song",
+        "Linhu Wei",
+        "Xinyi Li",
+        "Xianyi Zhu",
+        "Zhiyuan Wu"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation",
+      "summary": "Existing robot manipulation benchmarks primarily measure performance through success on predefined tasks, making it difficult to assess whether policies follow specific user requirements, particularly when multiple or conditional requirements are involved. We introduce IFRoboEval, a framework for evaluating fine-grained instruction following in robot manipulation. It organizes common user requirements into four categ",
+      "published": "2026-12-23T10:17:44Z",
+      "updated": "2026-12-23T10:17:44Z",
+      "url": "https://arxiv.org/abs/2612.38776v1",
+      "arxivId": "2612.38776v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinzhu Dong",
+        "Xin Zhou",
+        "Zhaoyang Shi",
+        "Siting Li",
+        "Wuxuan Gong",
+        "Miao Jin"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+      "summary": "A robot that grasps a moving object must act on where the object will be when the gripper arrives, not where the camera last saw it. A recent latent world model for vision-language-action (VLA) policies forecasts the visual tokens that a frozen policy consumes and stops forecasting further ahead when the variance across sampled forecasts crosses a threshold. This variance weights every token equally, whereas the poli",
+      "published": "2026-12-23T09:26:02Z",
+      "updated": "2026-12-23T09:26:02Z",
+      "url": "https://arxiv.org/abs/2612.38688v1",
+      "arxivId": "2612.38688v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Rafael Miguel Andrade Costa",
+        "Isidora Paz Valenzuela Mella",
+        "Arnav Prithvi Chatterjee",
+        "Beatriz Leonor Figueiredo Matos",
+        "Jason Scott",
+        "Lukas Matthias Reinhardt"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "summary": "Reinforcement learning (RL) over generalist robot policies is a promising path to advance robotic manipulation, but it is bottlenecked by low sample efficiency: the RL learner must discover how to correct its own suboptimal behaviors through costly uninformed exploration. Meanwhile, modern foundation models can provide rich priors over both successful behaviors and counterfactual actions, supplying exactly the knowle",
+      "published": "2026-12-23T09:20:16Z",
+      "updated": "2026-12-23T09:20:16Z",
+      "url": "https://arxiv.org/abs/2612.38679v1",
+      "arxivId": "2612.38679v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Weijun Dong",
+        "Carl Qi",
+        "Mingyuan Zhang",
+        "Manikantan Nambi",
+        "Lillian J. Ratliff",
+        "Jeroen Vanbaar"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "What Makes a Good Harness for Robot-Use Agents?",
+      "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its",
+      "published": "2026-12-23T09:14:38Z",
+      "updated": "2026-12-23T09:14:38Z",
+      "url": "https://arxiv.org/abs/2612.38661v1",
+      "arxivId": "2612.38661v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Hengyi Liu",
+        "Jiawei Gu",
+        "Linjie Li",
+        "Benlin Liu",
+        "Kangrui Wang",
+        "Yiming Liu"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+      "summary": "Generalist robot policies transfer skills across environments, but effective deployment requires site-specific knowledge, such as where things are kept, that can only be acquired by physically exploring the site. Exploration before any task is given is typically task-agnostic and aims at coverage, which spends a limited budget on knowledge no future decision will use. We propose to condition this pre-task exploration",
+      "published": "2026-12-23T09:08:45Z",
+      "updated": "2026-12-23T09:08:45Z",
+      "url": "https://arxiv.org/abs/2612.38641v1",
+      "arxivId": "2612.38641v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Jadelynn Dao",
+        "Milan Ganai",
+        "Yasmina Abukhadra",
+        "Mozhgan Nasr Azadani",
+        "Clark Barrett",
+        "Jiajun Wu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+      "summary": "Interactive 3D scenes serve as the foundational infrastructure for embodied AI, digital twins, and immersive metaverses. Existing methods still fail to directly reconstruct interactive scenes with part-level articulated structures for fine-grained physical interactions. The primary challenges lie in integrating fine-grained, interactable object modeling with holistic scene layouts, and in recovering detailed interact",
+      "published": "2026-12-23T08:39:06Z",
+      "updated": "2026-12-23T08:39:06Z",
+      "url": "https://arxiv.org/abs/2612.38588v1",
+      "arxivId": "2612.38588v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xiaocong Zeng",
+        "Zehuan Huang",
+        "Yiran Qin",
+        "Yihang Jiao",
+        "Yuzhi Zhang",
+        "Guangcong Wang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+      "summary": "With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group. Improving such a policy through reinforcement learning requires a way to use its rotational flow as the reference for critic-guided updates. Direct application of Euclidean Q-adjoint matching poses two difficulties. Its Gaussian sampling rule depends on the probability path used during train",
+      "published": "2026-12-23T08:33:44Z",
+      "updated": "2026-12-23T08:33:44Z",
+      "url": "https://arxiv.org/abs/2612.38580v1",
+      "arxivId": "2612.38580v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Wuhao Wang",
+        "Aoxiang Liu",
+        "Zhiyong Chen"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice qu",
+      "published": "2026-12-23T06:59:03Z",
+      "updated": "2026-12-23T06:59:03Z",
+      "url": "https://arxiv.org/abs/2612.38446v1",
+      "arxivId": "2612.38446v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Tianshan Zhang",
+        "Arsh Chawla",
+        "Akira Zhao",
+        "Yue Yang",
+        "Hao Tang",
+        "Zeyu Zhang"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+      "summary": "Vision-language-action models bring about inference delays that can leave commands based on earlier observations, which leads to a temporal mismatch with the current robot state. We present NUDGE, an efficient per-step action corrector that adjusts delayed VLA commands using current robot state, visual feedback, and recent action history, without any language or VLA hidden features. Rather than predicting an arbitrar",
+      "published": "2026-12-23T06:49:05Z",
+      "updated": "2026-12-23T06:49:05Z",
+      "url": "https://arxiv.org/abs/2612.38437v1",
+      "arxivId": "2612.38437v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Youngjin Hong",
+        "Tian Xie",
+        "Mingen Li",
+        "Hantao Ye",
+        "Ross Worobel",
+        "Houjian Yu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation",
+      "summary": "World-action models jointly predict future actions and visual outcomes, but noise-initialized generation can require costly iterative refinement. While some policies initialize generation from semantically informative priors, they predict actions alone without jointly forecasting visual outcomes. We present HIVE (History-Initialized Visuomotor Evolution), a flow-matching framework that uses historical actions and obs",
+      "published": "2026-12-23T05:29:05Z",
+      "updated": "2026-12-23T05:29:05Z",
+      "url": "https://arxiv.org/abs/2612.38369v1",
+      "arxivId": "2612.38369v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Boyang Cai",
+        "Shihang Weng",
+        "Qiwei Liang",
+        "Zhengtu Liang",
+        "Xiangyu Chen",
+        "Wenjie Zhang"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "emb",
+      "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+      "summary": "Just as in human social life, most smooth motions along an urban sidewalk are continuous and permissible, while safe conduct hinges on excluding discrete inadmissible actions. Learning those boundaries from demonstrations demands broad coverage of rare encounters, whereas online language agents handle unfamiliar scenes only by consuming inference time while traffic keeps moving. We present Code of Conduct (CoCo), a C",
+      "published": "2026-12-23T05:06:10Z",
+      "updated": "2026-12-23T05:06:10Z",
+      "url": "https://arxiv.org/abs/2612.38342v1",
+      "arxivId": "2612.38342v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Alan Liang",
+        "Mengyang Li",
+        "Shengmin Song",
+        "Youquan Liu",
+        "Minghao Wang",
+        "Yu Yang"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
       "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
       "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, cali",
       "published": "2026-12-23T02:03:42Z",
@@ -670,255 +925,6 @@
         "Lihong Jin",
         "Muhammad Fadhil Ginting",
         "Andrzej Reinke"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "emb",
-      "title": "Ordered Action Transport for Generative Robot Policies",
-      "summary": "Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. However, existing positional encodings represent action-token relations primarily by their positions in ",
-      "published": "2026-12-22T18:58:10Z",
-      "updated": "2026-12-22T18:58:10Z",
-      "url": "https://arxiv.org/abs/2612.37738v1",
-      "arxivId": "2612.37738v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Guanting Ye",
-        "Wenhao Yu",
-        "Fangchuan Wang",
-        "Jiahao Li",
-        "Haohan Geng",
-        "Sai Li"
-      ],
-      "authorCount": 12
-    },
-    {
-      "domain": "emb",
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-      "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial ego",
-      "published": "2026-12-22T18:58:03Z",
-      "updated": "2026-12-22T18:58:03Z",
-      "url": "https://arxiv.org/abs/2612.37736v1",
-      "arxivId": "2612.37736v1",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "authors": [
-        "Robin Courant",
-        "Vicky Kalogeiton",
-        "Iasonas Kokkinos"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "Frontier Models are Strong Closed-Loop Drivers",
-      "summary": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific fine-tuning or architectural modifications. Using a natural-la",
-      "published": "2026-12-22T18:39:32Z",
-      "updated": "2026-12-22T18:39:32Z",
-      "url": "https://arxiv.org/abs/2612.37685v1",
-      "arxivId": "2612.37685v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Liangyu Zhong",
-        "Joachim Sicking",
-        "Yi Wang",
-        "Fabian Hueger",
-        "Hanno Gottschalk"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "emb",
-      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
-      "summary": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose PipeKV, a progressive KV refresh framework for robotic policies built on a decoupled architecture comprising a conditional backbone and an action expert, where conditioning informati",
-      "published": "2026-12-22T18:25:03Z",
-      "updated": "2026-12-22T18:25:03Z",
-      "url": "https://arxiv.org/abs/2612.37657v1",
-      "arxivId": "2612.37657v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Di Wu",
-        "Xiaohui Wang",
-        "Rongtian Shen",
-        "Lihao Shang",
-        "Zhiwei Feng"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "emb",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-G",
-      "published": "2026-12-22T18:05:51Z",
-      "updated": "2026-12-22T18:05:51Z",
-      "url": "https://arxiv.org/abs/2612.37610v1",
-      "arxivId": "2612.37610v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Geyi Fan",
-        "Yuji Wang",
-        "Yi Su",
-        "Tong Zhang",
-        "Shilin Ma",
-        "Mu Lin"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
-      "summary": "While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time. BoTBench comprise",
-      "published": "2026-12-22T18:00:12Z",
-      "updated": "2026-12-22T18:00:12Z",
-      "url": "https://arxiv.org/abs/2612.37604v1",
-      "arxivId": "2612.37604v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Bowen Li",
-        "Ziyong Ma",
-        "Yifan Lin",
-        "Jonathan Li",
-        "Zihan Wang",
-        "Carlton Cort"
-      ],
-      "authorCount": 19
-    },
-    {
-      "domain": "emb",
-      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-      "summary": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard mo",
-      "published": "2026-12-22T17:32:13Z",
-      "updated": "2026-12-22T17:32:13Z",
-      "url": "https://arxiv.org/abs/2612.37544v1",
-      "arxivId": "2612.37544v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Ciem Cornelissen",
-        "David Vander Mijnsbrugge",
-        "Pieter Simoens"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
-      "summary": "Vision--language--action (VLA) policies predict robot actions from visual feedback and language instructions. On common bimanual robot platforms, task-relevant regions often occupy few pixels in the distant head-camera view. As the arms move, these regions can also become occluded or fall outside the wrist cameras' fields of view. We propose PER, a bimanual VLA framework that integrates active perception and manipula",
-      "published": "2026-12-22T17:24:20Z",
-      "updated": "2026-12-22T17:24:20Z",
-      "url": "https://arxiv.org/abs/2612.37531v1",
-      "arxivId": "2612.37531v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Wenjiang Xu",
-        "Yanan Hao",
-        "Pengfei Yi",
-        "Yingjie Ma",
-        "Wanting Li"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "emb",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, p",
-      "published": "2026-12-22T17:21:49Z",
-      "updated": "2026-12-22T17:21:49Z",
-      "url": "https://arxiv.org/abs/2612.37522v1",
-      "arxivId": "2612.37522v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Douyu Wu",
-        "Yinghua Hong",
-        "Gengxiong Zhuang",
-        "Zhixu Yue",
-        "Zhiyuan Zhu",
-        "Hong-Wei Ding"
-      ],
-      "authorCount": 16
-    },
-    {
-      "domain": "emb",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centri",
-      "published": "2026-12-22T17:18:34Z",
-      "updated": "2026-12-22T17:18:34Z",
-      "url": "https://arxiv.org/abs/2612.37516v1",
-      "arxivId": "2612.37516v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Xingwu Zhang",
-        "Jingyi Zhang",
-        "Yuxi Wei",
-        "Fan Feng",
-        "Duanyang Du",
-        "Changxu Wei"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "emb",
-      "title": "Roll-JEPA: Compressing the World Without Losing Control",
-      "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variation",
-      "published": "2026-12-22T16:38:50Z",
-      "updated": "2026-12-22T16:38:50Z",
-      "url": "https://arxiv.org/abs/2612.37438v1",
-      "arxivId": "2612.37438v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Fan Yang",
-        "Yuting Su",
-        "Yuncheng You",
-        "Zesen Gan",
-        "Fugui Fan",
-        "Ningyuan Zhao"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
-      "summary": "Despite substantial progress in dexterous grasping, existing approaches remain largely task-specific, requiring extensive engineering across tasks, environments, and robot embodiments. We present AgenDexGrasp, a unified framework for general-purpose dexterous grasping that enables autonomous skill acquisition, reuse, and transfer. Built on a shared infrastructure for perception, control, simulation, and verification,",
-      "published": "2026-12-22T15:44:06Z",
-      "updated": "2026-12-22T15:44:06Z",
-      "url": "https://arxiv.org/abs/2612.37328v1",
-      "arxivId": "2612.37328v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Xin Fei",
-        "Yuhong Chen",
-        "Jiawei Li",
-        "Yijie Liao",
-        "Jiajin Wu",
-        "Zhuowei Liang"
       ],
       "authorCount": 11
     }
