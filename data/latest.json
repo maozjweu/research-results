@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:50:39.815Z",
+  "generatedAt": "2026-12-24T05:10:39.865Z",
   "domains": [
     {
       "id": "llm",
@@ -14,8 +14,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -626,7 +625,308 @@
         "Taolue Chen"
       ],
       "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platfo",
+      "published": "2026-12-23T18:52:51Z",
+      "updated": "2026-12-23T18:52:51Z",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "arxivId": "2612.39739v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin",
+        "Yuwei Niu"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting furth",
+      "published": "2026-12-23T15:31:58Z",
+      "updated": "2026-12-23T15:31:58Z",
+      "url": "https://arxiv.org/abs/2612.39353v1",
+      "arxivId": "2612.39353v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang",
+        "Xiaoya Lu",
+        "Xuhao Hu",
+        "Bo Zhang"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "summary": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for manipulation remains unclear. We study a compact LeWM variant pretrained on robot demonstrations. Across four adaptation settings, neither a c",
+      "published": "2026-12-23T15:19:15Z",
+      "updated": "2026-12-23T15:19:15Z",
+      "url": "https://arxiv.org/abs/2612.39328v1",
+      "arxivId": "2612.39328v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Kunyi Tang",
+        "Shupei Gong",
+        "Haojie Zhang",
+        "Jing Wang",
+        "Shuailong Mou",
+        "Jun Wu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
+      "summary": "Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation. In-context robot learning from a single human video offers a promising approach, but inadequate human-robot correspondences and redundant demonstration context limit its effectiveness. To address these challenges, we propose Dynamic In-Context Grounding (DIG),",
+      "published": "2026-12-23T14:47:33Z",
+      "updated": "2026-12-23T14:47:33Z",
+      "url": "https://arxiv.org/abs/2612.39232v1",
+      "arxivId": "2612.39232v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qi Shao",
+        "Guangyan Chen",
+        "Pengyu Shen",
+        "Zichen Zhou",
+        "Xiaofan Li",
+        "Mingyu Zhang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+      "summary": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances. Docking manipulation is a representative and challenging task. This paper introduces MARLIN-VLA to address this challenge through two complementary mechanisms. A simulated event-like motion map injects temporal motion cues from causal RGB inputs. Intermediate h",
+      "published": "2026-12-23T13:04:55Z",
+      "updated": "2026-12-23T13:04:55Z",
+      "url": "https://arxiv.org/abs/2612.39048v1",
+      "arxivId": "2612.39048v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qiulin Ding",
+        "Yue Jin",
+        "Aoming Liang",
+        "Wenkang Ji",
+        "Dashuai Chen",
+        "Qi Liu"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+      "summary": "Embodied agents powered by foundation models have become a mainstream paradigm for generalizable robotic manipulation. However, long-horizon manipulation accumulates redundant multimodal context, causing prohibitive token costs, high latency, and degraded task performance. Existing context management methods for LLM agents rely on compression to preserve broad history for open-ended future requests. In contrast, embo",
+      "published": "2026-12-23T12:56:57Z",
+      "updated": "2026-12-23T12:56:57Z",
+      "url": "https://arxiv.org/abs/2612.39037v1",
+      "arxivId": "2612.39037v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jiaji Rao",
+        "Shengbang Liu",
+        "Yixian Zhang",
+        "Xinyu Shi",
+        "Chang Ge",
+        "Yuyang Yan"
+      ],
+      "authorCount": 19
+    },
+    {
+      "domain": "emb",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify off",
+      "published": "2026-12-23T11:42:28Z",
+      "updated": "2026-12-23T11:42:28Z",
+      "url": "https://arxiv.org/abs/2612.38897v1",
+      "arxivId": "2612.38897v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li",
+        "Kaicheng Yang"
+      ],
+      "authorCount": 36
+    },
+    {
+      "domain": "emb",
+      "title": "CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability",
+      "summary": "Using an object requires a functional grasp, in which a functional finger operates the functional part, such as the trigger of a drill, while the supporting fingers hold the object. Cross-embodiment grasp synthesis generates stable grasps for different dexterous hands but does not consider how the object is used, whereas functional grasping methods rely on hand-specific training or retargeting, limiting their adaptat",
+      "published": "2026-12-23T10:45:24Z",
+      "updated": "2026-12-23T10:45:24Z",
+      "url": "https://arxiv.org/abs/2612.38805v1",
+      "arxivId": "2612.38805v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xiangyu Zhang",
+        "Aiguo Song",
+        "Linhu Wei",
+        "Xinyi Li",
+        "Xianyi Zhu",
+        "Zhiyuan Wu"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation",
+      "summary": "Existing robot manipulation benchmarks primarily measure performance through success on predefined tasks, making it difficult to assess whether policies follow specific user requirements, particularly when multiple or conditional requirements are involved. We introduce IFRoboEval, a framework for evaluating fine-grained instruction following in robot manipulation. It organizes common user requirements into four categ",
+      "published": "2026-12-23T10:17:44Z",
+      "updated": "2026-12-23T10:17:44Z",
+      "url": "https://arxiv.org/abs/2612.38776v1",
+      "arxivId": "2612.38776v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinzhu Dong",
+        "Xin Zhou",
+        "Zhaoyang Shi",
+        "Siting Li",
+        "Wuxuan Gong",
+        "Miao Jin"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+      "summary": "A robot that grasps a moving object must act on where the object will be when the gripper arrives, not where the camera last saw it. A recent latent world model for vision-language-action (VLA) policies forecasts the visual tokens that a frozen policy consumes and stops forecasting further ahead when the variance across sampled forecasts crosses a threshold. This variance weights every token equally, whereas the poli",
+      "published": "2026-12-23T09:26:02Z",
+      "updated": "2026-12-23T09:26:02Z",
+      "url": "https://arxiv.org/abs/2612.38688v1",
+      "arxivId": "2612.38688v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Rafael Miguel Andrade Costa",
+        "Isidora Paz Valenzuela Mella",
+        "Arnav Prithvi Chatterjee",
+        "Beatriz Leonor Figueiredo Matos",
+        "Jason Scott",
+        "Lukas Matthias Reinhardt"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "summary": "Reinforcement learning (RL) over generalist robot policies is a promising path to advance robotic manipulation, but it is bottlenecked by low sample efficiency: the RL learner must discover how to correct its own suboptimal behaviors through costly uninformed exploration. Meanwhile, modern foundation models can provide rich priors over both successful behaviors and counterfactual actions, supplying exactly the knowle",
+      "published": "2026-12-23T09:20:16Z",
+      "updated": "2026-12-23T09:20:16Z",
+      "url": "https://arxiv.org/abs/2612.38679v1",
+      "arxivId": "2612.38679v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Weijun Dong",
+        "Carl Qi",
+        "Mingyuan Zhang",
+        "Manikantan Nambi",
+        "Lillian J. Ratliff",
+        "Jeroen Vanbaar"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "What Makes a Good Harness for Robot-Use Agents?",
+      "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its",
+      "published": "2026-12-23T09:14:38Z",
+      "updated": "2026-12-23T09:14:38Z",
+      "url": "https://arxiv.org/abs/2612.38661v1",
+      "arxivId": "2612.38661v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Hengyi Liu",
+        "Jiawei Gu",
+        "Linjie Li",
+        "Benlin Liu",
+        "Kangrui Wang",
+        "Yiming Liu"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+      "summary": "Generalist robot policies transfer skills across environments, but effective deployment requires site-specific knowledge, such as where things are kept, that can only be acquired by physically exploring the site. Exploration before any task is given is typically task-agnostic and aims at coverage, which spends a limited budget on knowledge no future decision will use. We propose to condition this pre-task exploration",
+      "published": "2026-12-23T09:08:45Z",
+      "updated": "2026-12-23T09:08:45Z",
+      "url": "https://arxiv.org/abs/2612.38641v1",
+      "arxivId": "2612.38641v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Jadelynn Dao",
+        "Milan Ganai",
+        "Yasmina Abukhadra",
+        "Mozhgan Nasr Azadani",
+        "Clark Barrett",
+        "Jiajun Wu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+      "summary": "Interactive 3D scenes serve as the foundational infrastructure for embodied AI, digital twins, and immersive metaverses. Existing methods still fail to directly reconstruct interactive scenes with part-level articulated structures for fine-grained physical interactions. The primary challenges lie in integrating fine-grained, interactable object modeling with holistic scene layouts, and in recovering detailed interact",
+      "published": "2026-12-23T08:39:06Z",
+      "updated": "2026-12-23T08:39:06Z",
+      "url": "https://arxiv.org/abs/2612.38588v1",
+      "arxivId": "2612.38588v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xiaocong Zeng",
+        "Zehuan Huang",
+        "Yiran Qin",
+        "Yihang Jiao",
+        "Yuzhi Zhang",
+        "Guangcong Wang"
+      ],
+      "authorCount": 8
     }
   ],
-  "total": 30
+  "total": 44
 }
