@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:10:34.241Z",
+  "generatedAt": "2026-12-25T05:40:34.351Z",
   "domains": [
     {
       "id": "llm",
@@ -633,6 +633,51 @@
     },
     {
       "domain": "emb",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-match",
+      "published": "2026-12-24T18:59:52Z",
+      "updated": "2026-12-24T18:59:52Z",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "arxivId": "2612.41454v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo",
+        "Junyi Hu"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We ",
+      "published": "2026-12-24T18:58:11Z",
+      "updated": "2026-12-24T18:58:11Z",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "arxivId": "2612.41437v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin"
+      ],
+      "authorCount": 31
+    },
+    {
+      "domain": "emb",
       "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
       "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related m",
       "published": "2026-12-24T17:11:27Z",
@@ -881,48 +926,6 @@
         "Yaqing Xu"
       ],
       "authorCount": 7
-    },
-    {
-      "domain": "emb",
-      "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
-      "summary": "Humanoid manipulation data remains scarce, while demonstrations from human hands, hand-held grippers, and other robots are far more abundant. Reusing these sources for humanoids requires a whole-body controller that executes sparse 6D keypoint trajectories with millimeter-level precision and coordinated body support. Existing imitation-based whole-body trackers, often lacking global position feedback, drift by severa",
-      "published": "2026-12-24T09:28:19Z",
-      "updated": "2026-12-24T09:28:19Z",
-      "url": "https://arxiv.org/abs/2612.40660v1",
-      "arxivId": "2612.40660v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Jingze Zhang",
-        "Ziyu Meng",
-        "Dianyi Yang",
-        "Min Yang",
-        "Haoyu Shao",
-        "Xianhao Wang"
-      ],
-      "authorCount": 10
-    },
-    {
-      "domain": "emb",
-      "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
-      "summary": "Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive action models (spanning vision-language-action, world action, and visuomotor policies), which execute compliant contact fluently yet drift across tight clearances and sequential stages. We extend the Auriga harness into a f",
-      "published": "2026-12-24T08:52:35Z",
-      "updated": "2026-12-24T08:52:35Z",
-      "url": "https://arxiv.org/abs/2612.40608v1",
-      "arxivId": "2612.40608v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Chengcheng Wang",
-        "Yuheng Shi",
-        "Jinjing Zhao",
-        "Yutong Wang",
-        "Siyu Xu",
-        "Chenghao Xia"
-      ],
-      "authorCount": 17
     }
   ],
   "total": 44
