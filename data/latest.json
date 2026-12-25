@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:00:34.006Z",
+  "generatedAt": "2026-12-25T02:10:34.124Z",
   "domains": [
     {
       "id": "llm",
@@ -14,8 +14,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -624,7 +623,321 @@
         "Chongfeng Wei"
       ],
       "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+      "summary": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple fu",
+      "published": "2026-12-24T04:13:54Z",
+      "updated": "2026-12-24T04:13:54Z",
+      "url": "https://arxiv.org/abs/2612.40282v1",
+      "arxivId": "2612.40282v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Xin Li",
+        "Changmook Kang"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
+      "summary": "Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasingly solve unfamiliar problems, and open-source communities give them access to algorithms, models, and software across disciplines. Together, these advances offer another path toward general-purpose robotics. This paper introduces Open-Ended Capabi",
+      "published": "2026-12-24T03:32:17Z",
+      "updated": "2026-12-24T03:32:17Z",
+      "url": "https://arxiv.org/abs/2612.40243v1",
+      "arxivId": "2612.40243v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xingrong Diao",
+        "Hui Cheng"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+      "summary": "World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states. However, view-indexed video and depth predictors expend multi-billion-parameter backbones on photometric appearance or tie geometric density to camera frustums, whereas Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates, leaving vacated free-spac",
+      "published": "2026-12-24T02:23:56Z",
+      "updated": "2026-12-24T02:23:56Z",
+      "url": "https://arxiv.org/abs/2612.40194v1",
+      "arxivId": "2612.40194v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Tianyi Yan",
+        "Zijun Wang",
+        "Dubing Chen",
+        "Jiasen Zheng",
+        "Xingtai Gui",
+        "Huan Zheng"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Mobility General Intelligence: A Conceptual Exploration",
+      "summary": "Mobility AI, exemplified by autonomous vehicles and drones, has made substantial progress and is increasingly deployed in the physical world, while the prevailing approach remains to train each model on large datasets collected for its particular embodiment and operating tasks. These diverse forms of mobility draw on largely shared knowledge of space, dynamics, interaction, and trajectory generation, yet individual m",
+      "published": "2026-12-24T01:19:48Z",
+      "updated": "2026-12-24T01:19:48Z",
+      "url": "https://arxiv.org/abs/2612.40144v1",
+      "arxivId": "2612.40144v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xingyi He",
+        "Zhijie Qiao",
+        "Xujie Song",
+        "Zhong Cao",
+        "Henry X. Liu"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+      "summary": "Simulation offers scalable demonstrations for precision insertion, but vision-language-action (VLA) policies fine-tuned on them face two sim-to-real gaps, namely an appearance gap and an in-hand offset that long parts amplify until insertion fails. An intuitive fix rotates the gripper to align the part with the socket. However, it fails even in simulation, since the rotated gripper is out-of-distribution. Grasp rando",
+      "published": "2026-12-23T21:39:52Z",
+      "updated": "2026-12-23T21:39:52Z",
+      "url": "https://arxiv.org/abs/2612.40013v1",
+      "arxivId": "2612.40013v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Kai Pei",
+        "Jiaqi Shan",
+        "Boyu Yang",
+        "Chencheng Wu",
+        "Siqi Zhang",
+        "Jiakang Wang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+      "summary": "Robot policies are often improved through hill climbing, an iterative process of collecting new demonstration data, updating the policy, and evaluating it. Each hill-climbing step typically has a limited collection budget, and some demonstrations cost substantially more to obtain than others. Collecting data uniformly across available demonstration sources can be inefficient. Sources may differ in task type, demonstr",
+      "published": "2026-12-23T21:30:02Z",
+      "updated": "2026-12-23T21:30:02Z",
+      "url": "https://arxiv.org/abs/2612.39999v1",
+      "arxivId": "2612.39999v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xinyuan Liu",
+        "Ransalu Senanayake"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "O2RFlow: Object-to-Robot Flow for Embodiment-Agnostic One-Shot Imitation from Human Video",
+      "summary": "One-shot imitation aims to teach a robot a task from a single human video. Existing methods either learn a robot-specific mapping to imitate the demonstration or assume the object moves rigidly with the hand. We address both issues in two steps. A flow transfer pipeline extracts the object motion from a human demonstration and transfers it to a new scene with different objects, locations, and distractors. Unlike prio",
+      "published": "2026-12-23T21:16:20Z",
+      "updated": "2026-12-23T21:16:20Z",
+      "url": "https://arxiv.org/abs/2612.39984v1",
+      "arxivId": "2612.39984v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Pavan Mantripragada",
+        "Tszyu Mickey Lin",
+        "Sehaj Singh",
+        "Cornelia Fermüller",
+        "Yiannis Aloimonos"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a singl",
+      "published": "2026-12-23T19:12:18Z",
+      "updated": "2026-12-23T19:12:18Z",
+      "url": "https://arxiv.org/abs/2612.39846v1",
+      "arxivId": "2612.39846v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Xinyu Lian",
+        "Qiao Yu",
+        "Junjie Liu"
+      ],
+      "authorCount": 19
+    },
+    {
+      "domain": "emb",
+      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+      "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover ",
+      "published": "2026-12-23T19:00:03Z",
+      "updated": "2026-12-23T19:00:03Z",
+      "url": "https://arxiv.org/abs/2612.39800v1",
+      "arxivId": "2612.39800v1",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "authors": [
+        "Xinyu Lian",
+        "Jian Mao",
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Manwen Liao"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platfo",
+      "published": "2026-12-23T18:52:51Z",
+      "updated": "2026-12-23T18:52:51Z",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "arxivId": "2612.39739v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Sihan Xu",
+        "Zilin Wang",
+        "Hui Shen",
+        "Zhengjie Xu",
+        "Weiyang Jin",
+        "Yuwei Niu"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting furth",
+      "published": "2026-12-23T15:31:58Z",
+      "updated": "2026-12-23T15:31:58Z",
+      "url": "https://arxiv.org/abs/2612.39353v1",
+      "arxivId": "2612.39353v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Jingyi Yang",
+        "Xiaoya Lu",
+        "Xuhao Hu",
+        "Bo Zhang"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "summary": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for manipulation remains unclear. We study a compact LeWM variant pretrained on robot demonstrations. Across four adaptation settings, neither a c",
+      "published": "2026-12-23T15:19:15Z",
+      "updated": "2026-12-23T15:19:15Z",
+      "url": "https://arxiv.org/abs/2612.39328v1",
+      "arxivId": "2612.39328v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Kunyi Tang",
+        "Shupei Gong",
+        "Haojie Zhang",
+        "Jing Wang",
+        "Shuailong Mou",
+        "Jun Wu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
+      "summary": "Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation. In-context robot learning from a single human video offers a promising approach, but inadequate human-robot correspondences and redundant demonstration context limit its effectiveness. To address these challenges, we propose Dynamic In-Context Grounding (DIG),",
+      "published": "2026-12-23T14:47:33Z",
+      "updated": "2026-12-23T14:47:33Z",
+      "url": "https://arxiv.org/abs/2612.39232v1",
+      "arxivId": "2612.39232v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qi Shao",
+        "Guangyan Chen",
+        "Pengyu Shen",
+        "Zichen Zhou",
+        "Xiaofan Li",
+        "Mingyu Zhang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "summary": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense trajectories, and the computational cost of autoregressive action generation. We introduce MARPLE, a unified framework for lear",
+      "published": "2026-12-23T14:13:09Z",
+      "updated": "2026-12-23T14:13:09Z",
+      "url": "https://arxiv.org/abs/2612.39169v1",
+      "arxivId": "2612.39169v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Shijie Lian",
+        "Dongnan Gui",
+        "Bin Yu",
+        "Zhaolong Shen",
+        "Xiaopeng Lin",
+        "Zheng Chang"
+      ],
+      "authorCount": 17
+    },
+    {
+      "domain": "emb",
+      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+      "summary": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances. Docking manipulation is a representative and challenging task. This paper introduces MARLIN-VLA to address this challenge through two complementary mechanisms. A simulated event-like motion map injects temporal motion cues from causal RGB inputs. Intermediate h",
+      "published": "2026-12-23T13:04:55Z",
+      "updated": "2026-12-23T13:04:55Z",
+      "url": "https://arxiv.org/abs/2612.39048v1",
+      "arxivId": "2612.39048v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qiulin Ding",
+        "Yue Jin",
+        "Aoming Liang",
+        "Wenkang Ji",
+        "Dashuai Chen",
+        "Qi Liu"
+      ],
+      "authorCount": 11
     }
   ],
-  "total": 30
+  "total": 45
 }
