@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:20:34.251Z",
+  "generatedAt": "2026-12-25T03:50:34.221Z",
   "domains": [
     {
       "id": "llm",
@@ -20,306 +20,349 @@
   "items": [
     {
       "domain": "llm",
-      "title": "Improving Attacks on Agents with Adversarial Decision Support",
-      "summary": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create prompt injections; for example, a target agent may be vulnerable to",
-      "published": "2026-12-24T04:10:04Z",
-      "updated": "2026-12-24T04:10:04Z",
-      "url": "https://arxiv.org/abs/2612.40277v1",
-      "arxivId": "2612.40277v1",
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three ba",
+      "published": "2026-12-24T11:23:54Z",
+      "updated": "2026-12-24T11:23:54Z",
+      "url": "https://arxiv.org/abs/2612.40806v1",
+      "arxivId": "2612.40806v1",
       "categories": [
         "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Roman Belaire",
-        "Ramayya Krishnan"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-      "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four ",
-      "published": "2026-12-24T04:09:08Z",
-      "updated": "2026-12-24T04:09:08Z",
-      "url": "https://arxiv.org/abs/2612.40275v1",
-      "arxivId": "2612.40275v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Huanran Chen",
-        "Kaiyue Wen",
-        "Haodong Wen",
-        "Ke Shen",
-        "Kaifeng Lyu",
-        "Jun Zhu"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
-      "summary": "Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest. The same fraction of exact blocks can produce very different errors across heads and across generation requests. We introduce \\textbf{Astra-Attn} (Adaptive Sparsity Through Routing and Allocation), a training-free method that uses the final dense warm-up step to estimate how each head's projected error change",
-      "published": "2026-12-24T02:54:59Z",
-      "updated": "2026-12-24T02:54:59Z",
-      "url": "https://arxiv.org/abs/2612.40216v1",
-      "arxivId": "2612.40216v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Wenqi Zeng",
-        "Haotian Ma",
-        "YuAng Chen"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
-      "summary": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored. FinDecide covers 12 datasets, eight of which were developed by KakaoBank's Financial Tech Lab, across 21 experimental settings. The evaluation spans both financial AI appli",
-      "published": "2026-12-24T02:45:25Z",
-      "updated": "2026-12-24T02:45:25Z",
-      "url": "https://arxiv.org/abs/2612.40210v1",
-      "arxivId": "2612.40210v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "authors": [
-        "Mirae Kim",
-        "Seonghun Jeong",
-        "Youngjun Kwak",
-        "Youngjun Jo",
-        "Hyunchul Ahn",
-        "Seulgi Choi"
-      ],
-      "authorCount": 18
-    },
-    {
-      "domain": "llm",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and a",
-      "published": "2026-12-24T02:43:14Z",
-      "updated": "2026-12-24T02:43:14Z",
-      "url": "https://arxiv.org/abs/2612.40208v1",
-      "arxivId": "2612.40208v1",
-      "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Taolin Zhang",
-        "Hanyu Wang",
-        "Weizhi Du",
-        "Tingyuan Hu",
-        "Jiuheng Wan",
-        "Jian Liao"
+        "Guilong Li",
+        "Qionghua Liao",
+        "Yihong Tang",
+        "Junlin He",
+        "Binyu Yang",
+        "Chunyu Wei"
       ],
       "authorCount": 9
     },
     {
       "domain": "llm",
-      "title": "Enhancing LLM Factuality for Structured Data",
-      "summary": "Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/proprietary domains, structured data is a key method to inject knowledge into LLMs. Improving the factuality of contemporary LLMs in these scenarios remains an open challe",
-      "published": "2026-12-24T02:33:26Z",
-      "updated": "2026-12-24T02:33:26Z",
-      "url": "https://arxiv.org/abs/2612.40200v1",
-      "arxivId": "2612.40200v1",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space $O(N)$ latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space $\\mathcal{U}$ from anchor tuples via analytic phase cores, symmetric graft",
+      "published": "2026-12-24T10:51:34Z",
+      "updated": "2026-12-24T10:51:34Z",
+      "url": "https://arxiv.org/abs/2612.40750v1",
+      "arxivId": "2612.40750v1",
       "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Kellen Tan Cheng",
-        "Anna Lisa Gentile",
-        "Chad DeLuca"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Adaptive Macro Learning",
-      "summary": "Interactive learning for long-horizon tasks, such as LLM-based agentic tasks, recommender systems, and dialogue systems is crucial for real world deployment. In many of these systems, the primary objective of interest is available after a long horizon (e.g., episode outcome of a web shopping agent, outcome after multi-turn interaction in a recommender system) but optimizing for this macro outcome is difficult due to ",
-      "published": "2026-12-24T01:27:25Z",
-      "updated": "2026-12-24T01:27:25Z",
-      "url": "https://arxiv.org/abs/2612.40148v1",
-      "arxivId": "2612.40148v1",
-      "categories": [
+        "cs.CV",
         "cs.LG"
       ],
       "authors": [
-        "Richa Rastogi",
-        "Thorsten Joachims"
+        "Zihao He",
+        "Songhua Liu"
       ],
       "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
-      "summary": "Failures are counted by mode from codes on field reports, and a fine-tuned classifier seldom assigns the codes of rare failure modes. A large language model (LLM) given the code list can name rare codes without training reports, but also places them on many other reports. We propose an agreement rule: a rare code is placed only when it is the highest-ranked rare code within the classifier's top five and an LLM that a",
-      "published": "2026-12-24T00:56:26Z",
-      "updated": "2026-12-24T00:56:26Z",
-      "url": "https://arxiv.org/abs/2612.40128v1",
-      "arxivId": "2612.40128v1",
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "summary": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ",
+      "published": "2026-12-24T10:10:16Z",
+      "updated": "2026-12-24T10:10:16Z",
+      "url": "https://arxiv.org/abs/2612.40712v1",
+      "arxivId": "2612.40712v1",
       "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Jongkwan Choi"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "llm",
-      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
-      "summary": "Production RAG teams that already operate a text-search engine are reluctant to add a graph database just to get GraphRAG-style gains. We ask whether LLM-extracted (S,R,O) triplets can instead be stored as a second index in the same standard text-search engine and retrieved by the same hybrid pipeline (BM25 + dense + reranker) used for text, with no graph store or traversal algorithm. In an offline feasibility study ",
-      "published": "2026-12-24T00:50:41Z",
-      "updated": "2026-12-24T00:50:41Z",
-      "url": "https://arxiv.org/abs/2612.40121v1",
-      "arxivId": "2612.40121v1",
-      "categories": [
-        "cs.CL",
-        "cs.IR"
-      ],
-      "authors": [
-        "Yeongji Noh",
-        "Mintae Kim",
-        "Youngsub Han",
-        "Byoung-Ki Jeon",
-        "Sangyeob Lee"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out",
-      "published": "2026-12-24T00:08:05Z",
-      "updated": "2026-12-24T00:08:05Z",
-      "url": "https://arxiv.org/abs/2612.40097v1",
-      "arxivId": "2612.40097v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.MA"
-      ],
-      "authors": [
-        "Yiheng Sun",
-        "Huifei Wang",
-        "Yancheng Zhu",
-        "Zhenyu Li",
-        "Zebin Zhao",
-        "Yifan Yuan"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
-      "summary": "Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks. The largest corpora already exceed a million hours. Before such video can be used for training, every frame must be labeled with the poses of the wearer's head and hands. Existing labeling pipelines obtain the head pose by running visual Simultaneous Localization and ",
-      "published": "2026-12-23T23:59:00Z",
-      "updated": "2026-12-23T23:59:00Z",
-      "url": "https://arxiv.org/abs/2612.40092v1",
-      "arxivId": "2612.40092v1",
-      "categories": [
-        "cs.RO",
         "cs.CV",
+        "cs.CL",
         "cs.LG"
       ],
       "authors": [
-        "Runyu Lu",
-        "Shenggui Li",
-        "Ang Chen",
-        "Mosharaf Chowdhury"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
-      "summary": "Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We present Predictive Sparse Attention (PSA), a post-training method that predicts which keys to fetch before the query is available. PSA uses the",
-      "published": "2026-12-23T23:10:58Z",
-      "updated": "2026-12-23T23:10:58Z",
-      "url": "https://arxiv.org/abs/2612.40067v1",
-      "arxivId": "2612.40067v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Mitchell Fream",
-        "Sun A Cho",
-        "Nathan Beckmann",
-        "Brandon Lucia"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
-      "summary": "Serving cost is a major factor in deploying large language models, and serving one cheaply requires choosing a cloud instance, a serving framework, a numerical precision, a degree of tensor parallelism, and many engine settings. In our measurements, the first four choices change cost by up to 4x, while tuning engine settings on a fixed stack usually changes it by only a few percent. These choices interact, and the sp",
-      "published": "2026-12-23T23:10:50Z",
-      "updated": "2026-12-23T23:10:50Z",
-      "url": "https://arxiv.org/abs/2612.40066v1",
-      "arxivId": "2612.40066v1",
-      "categories": [
-        "cs.DC",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Vishwanath Kumaraswamy",
-        "Rohit Saboo",
-        "Fatemeh Mansoori",
-        "Bharat Bojja",
-        "Deepak Gowda",
-        "Aditya Aggarwal"
-      ],
-      "authorCount": 31
-    },
-    {
-      "domain": "llm",
-      "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
-      "summary": "In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on em",
-      "published": "2026-12-23T22:30:33Z",
-      "updated": "2026-12-23T22:30:33Z",
-      "url": "https://arxiv.org/abs/2612.40043v1",
-      "arxivId": "2612.40043v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "authors": [
-        "Renat Sergazinov",
-        "Georgii Bulgakov",
-        "Artem Babenko"
+        "Wujie Sun",
+        "Can Wang",
+        "Defang Chen"
       ],
       "authorCount": 3
     },
     {
       "domain": "llm",
-      "title": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
-      "summary": "Language models (LMs) are widely explored to assign and interpret the medical codes that underlie clinical documentation, billing, and research, but remain limited by inaccurate or imprecise coding. We investigate these failures and show that LMs' apparent familiarity with coding reflects structural shortcuts drawn from broad disease categories rather than knowledge of the lower-level subdivisions where clinical deta",
-      "published": "2026-12-23T21:55:01Z",
-      "updated": "2026-12-23T21:55:01Z",
-      "url": "https://arxiv.org/abs/2612.40022v1",
-      "arxivId": "2612.40022v1",
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure ",
+      "published": "2026-12-24T10:05:36Z",
+      "updated": "2026-12-24T10:05:36Z",
+      "url": "https://arxiv.org/abs/2612.40708v1",
+      "arxivId": "2612.40708v1",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yu Wang",
+        "Xiaofei Zhou",
+        "Han Yan",
+        "Baicheng Chen",
+        "Zhiyuan Zeng",
+        "Wei Xu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "llm",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills",
+      "published": "2026-12-24T10:04:44Z",
+      "updated": "2026-12-24T10:04:44Z",
+      "url": "https://arxiv.org/abs/2612.40707v1",
+      "arxivId": "2612.40707v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Yixuan Tang",
+        "Yi Yang"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "summary": "Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algorithms, such as EAGLE-3 and DFlash, require target hidden states for every token and therefore a forward pass through a model with billions to trillions of parameters. For a frontier target such as Kimi-K3, a common data recipe contains about 300K samples of up to 64K tokens. Offline g",
+      "published": "2026-12-24T09:41:19Z",
+      "updated": "2026-12-24T09:41:19Z",
+      "url": "https://arxiv.org/abs/2612.40677v1",
+      "arxivId": "2612.40677v1",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yubo Wang",
+        "Yinghui Liu",
+        "Qingyang Wu",
+        "Doğaç Eldenk",
+        "Yineng Zhang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+      "summary": "Structural knowledge refers to relational patterns that capture an underlying organization beyond the specific entities and contexts in which those relations occur. While recent studies have examined cognitive biases and reasoning behaviors in large language models (LLMs), whether LLMs can infer such structures from natural language and transfer them across contexts remains unclear. We introduce INSTILL, a framework ",
+      "published": "2026-12-24T09:36:21Z",
+      "updated": "2026-12-24T09:36:21Z",
+      "url": "https://arxiv.org/abs/2612.40670v1",
+      "arxivId": "2612.40670v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Minsung Hwang",
+        "Heehyeon Kim",
+        "Kyeongryul Lee",
+        "Joyce Jiyoung Whang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-",
+      "published": "2026-12-24T09:04:12Z",
+      "updated": "2026-12-24T09:04:12Z",
+      "url": "https://arxiv.org/abs/2612.40628v1",
+      "arxivId": "2612.40628v1",
       "categories": [
         "cs.CL",
         "cs.AI",
         "cs.LG"
       ],
       "authors": [
-        "Kevin H. Guo",
-        "Chao Yan",
-        "Zhijun Yin",
-        "Bradley Malin"
+        "Scott Fleming",
+        "Arjun Beniwal",
+        "Shreyas Bhave",
+        "Minh Phan",
+        "Nam Le",
+        "Carson Lam"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+      "summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH). First, we diagnose a multi-group AdamW recovery bug where frozen weig",
+      "published": "2026-12-24T08:53:08Z",
+      "updated": "2026-12-24T08:53:08Z",
+      "url": "https://arxiv.org/abs/2612.40610v1",
+      "arxivId": "2612.40610v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Hao Wang",
+        "Jiayi Ding"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+      "summary": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, making their choices sensitive to textual edits. Existing attacks either apply fixed editing rules that ignore the target model or run iterative selection trials for every tool description. We present Ask2Attack, a framework that instead elicits a target model's self-reported preferences to guide neutra",
+      "published": "2026-12-24T08:32:45Z",
+      "updated": "2026-12-24T08:32:45Z",
+      "url": "https://arxiv.org/abs/2612.40575v1",
+      "arxivId": "2612.40575v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "authors": [
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Xuyang Liu",
+        "Tian Qiu",
+        "Weixian Deng",
+        "Zirui Li"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+      "summary": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval. Such a summary can pass on only what it keeps, yet current benchmarks do not show what a summary leaves out. We present AVLecSumm, in which 1,038 questions on 395 English and Korean lectures must be answered from a model's summa",
+      "published": "2026-12-24T08:32:41Z",
+      "updated": "2026-12-24T08:32:41Z",
+      "url": "https://arxiv.org/abs/2612.40574v1",
+      "arxivId": "2612.40574v1",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hyeonwoo Jung",
+        "Hyunwook Yoon",
+        "Sanghee Park",
+        "Jinbae Im",
+        "Geewook Kim"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+      "summary": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a Qwen writing agent receives. Across twelve emissions reports, identifying the faulty entries and giving repair advice fixed",
+      "published": "2026-12-24T07:48:44Z",
+      "updated": "2026-12-24T07:48:44Z",
+      "url": "https://arxiv.org/abs/2612.40515v1",
+      "arxivId": "2612.40515v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xing Zhang",
+        "Guanghui Wang",
+        "Yanwei Cui",
+        "Ziyuan Li",
+        "Wei Qiu",
+        "Bing Zhu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Blink's Awakening: A Recipe for Fast Static Embedding Models",
+      "summary": "Static embedding models represent a text as the mean of its token vectors. With no attention or feed-forward layers, they are orders of magnitude faster than transformer encoders while retaining strong retrieval and similarity performance. We present three static models: blink-8M (English, 7.7M parameters), blink-multilingual-64M (100+ languages, 64.0M parameters), and blink-code-16M (code retrieval, 16.0M parameters",
+      "published": "2026-12-24T07:41:17Z",
+      "updated": "2026-12-24T07:41:17Z",
+      "url": "https://arxiv.org/abs/2612.40504v1",
+      "arxivId": "2612.40504v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Stéphan Tulkens",
+        "Thomas van Dongen"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back",
+      "published": "2026-12-24T07:40:39Z",
+      "updated": "2026-12-24T07:40:39Z",
+      "url": "https://arxiv.org/abs/2612.40502v1",
+      "arxivId": "2612.40502v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "authors": [
+        "Lucian Bicsi"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Beyond Predictive Confidence: First-Hit Attention Paths for Answer Error Detection",
+      "summary": "Large language models (LLMs) can generate highly confident yet unsupported answers in passage-grounded question answering. Detecting such errors remains challenging because predictive confidence alone provides little indication of whether an answer is grounded in the supplied passage. Existing single-generation detectors typically rely on surface probabilities, global internal statistics, or final-layer attention, ov",
+      "published": "2026-12-24T07:28:54Z",
+      "updated": "2026-12-24T07:28:54Z",
+      "url": "https://arxiv.org/abs/2612.40479v1",
+      "arxivId": "2612.40479v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xiaoyan Lu",
+        "Jianwei Niu",
+        "Xinyu Zhang",
+        "Shasha Mo"
       ],
       "authorCount": 4
+    },
+    {
+      "domain": "ad",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction unde",
+      "published": "2026-12-24T11:18:07Z",
+      "updated": "2026-12-24T11:18:07Z",
+      "url": "https://arxiv.org/abs/2612.40796v1",
+      "arxivId": "2612.40796v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Zikang Zhou",
+        "Chantong Wang",
+        "Hongxin Chen",
+        "Liang Zhong",
+        "Yangxin Wu",
+        "Yiming Wan"
+      ],
+      "authorCount": 24
+    },
+    {
+      "domain": "ad",
+      "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+      "summary": "World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from ",
+      "published": "2026-12-24T09:20:11Z",
+      "updated": "2026-12-24T09:20:11Z",
+      "url": "https://arxiv.org/abs/2612.40652v1",
+      "arxivId": "2612.40652v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Jipu Li",
+        "Shan Tian",
+        "Marco Diana",
+        "Ye Li",
+        "Helai Huang",
+        "Zhongbin Luo"
+      ],
+      "authorCount": 6
     },
     {
       "domain": "ad",
@@ -529,9 +572,9 @@
       "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
       "summary": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across",
       "published": "2026-12-23T06:00:39Z",
-      "updated": "2026-12-23T06:00:39Z",
-      "url": "https://arxiv.org/abs/2612.38396v1",
-      "arxivId": "2612.38396v1",
+      "updated": "2026-12-24T08:07:32Z",
+      "url": "https://arxiv.org/abs/2612.38396v2",
+      "arxivId": "2612.38396v2",
       "categories": [
         "cs.CV"
       ],
@@ -584,70 +627,6 @@
         "Swantje Plambeck"
       ],
       "authorCount": 2
-    },
-    {
-      "domain": "ad",
-      "title": "CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication",
-      "summary": "Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of ",
-      "published": "2026-12-22T17:39:02Z",
-      "updated": "2026-12-22T17:39:02Z",
-      "url": "https://arxiv.org/abs/2612.37560v1",
-      "arxivId": "2612.37560v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Bo Wu",
-        "Dylan Wong",
-        "Jerry Li",
-        "Jiachen Li",
-        "Hang Qiu"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "ad",
-      "title": "Multimodal Unstructured Drive (MUDrive)",
-      "summary": "Research in autonomous driving has largely focused on structured, on-road environments in densely populated urban areas, leaving off-road autonomy comparatively underexplored despite its importance for applications such as search and rescue, agriculture, and defense. Progress in developing solutions for off-road autonomy is heavily constrained by the high cost, safety risks, and limited coverage of real-world off-roa",
-      "published": "2026-12-22T16:43:53Z",
-      "updated": "2026-12-22T16:43:53Z",
-      "url": "https://arxiv.org/abs/2612.37446v1",
-      "arxivId": "2612.37446v1",
-      "categories": [
-        "cs.RO",
-        "cs.DB"
-      ],
-      "authors": [
-        "Tim Ross",
-        "Julia Boone",
-        "Yagiz Doner",
-        "Fatemeh Afghah"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "emb",
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction unde",
-      "published": "2026-12-24T11:18:07Z",
-      "updated": "2026-12-24T11:18:07Z",
-      "url": "https://arxiv.org/abs/2612.40796v1",
-      "arxivId": "2612.40796v1",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Zikang Zhou",
-        "Chantong Wang",
-        "Hongxin Chen",
-        "Liang Zhong",
-        "Yangxin Wu",
-        "Yiming Wan"
-      ],
-      "authorCount": 24
     },
     {
       "domain": "emb",
@@ -940,5 +919,5 @@
       "authorCount": 5
     }
   ],
-  "total": 45
+  "total": 44
 }
