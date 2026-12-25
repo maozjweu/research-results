@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:50:34.221Z",
+  "generatedAt": "2026-12-25T04:40:34.282Z",
   "domains": [
     {
       "id": "llm",
@@ -630,6 +630,195 @@
     },
     {
       "domain": "emb",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related m",
+      "published": "2026-12-24T17:11:27Z",
+      "updated": "2026-12-24T17:11:27Z",
+      "url": "https://arxiv.org/abs/2612.41273v1",
+      "arxivId": "2612.41273v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Jiho Choi",
+        "Vijay Kumar BG",
+        "Sparsh Garg",
+        "Hyunjung Shim",
+        "Manmohan Chandraker",
+        "Abhishek Aich"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+      "summary": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies. However, existing post-training methods primarily optimize individual manipulation tasks and struggle to extend to multi-task settings. A promising direction is On-Policy Distillation (OPD),",
+      "published": "2026-12-24T15:30:43Z",
+      "updated": "2026-12-24T15:30:43Z",
+      "url": "https://arxiv.org/abs/2612.41128v1",
+      "arxivId": "2612.41128v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yifan Chang",
+        "Jiangnan Shao",
+        "Xiaofeng Wang",
+        "Guosheng Zhao",
+        "Xinyu Zhou",
+        "Hengtao Li"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "emb",
+      "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+      "summary": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to ",
+      "published": "2026-12-24T14:47:46Z",
+      "updated": "2026-12-24T14:47:46Z",
+      "url": "https://arxiv.org/abs/2612.41074v1",
+      "arxivId": "2612.41074v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Bohao Liao",
+        "Boyu Deng",
+        "Qipeng Song",
+        "Jin Cao",
+        "Jieling Wang",
+        "Jingchao Wang"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+      "summary": "In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well edits transfer across tasks and which skills the robot retains. We study a program that edits one visual projection in a vision-language-action policy. It uses the projection's original output on a clean image as the targ",
+      "published": "2026-12-24T14:15:06Z",
+      "updated": "2026-12-24T14:15:06Z",
+      "url": "https://arxiv.org/abs/2612.41035v1",
+      "arxivId": "2612.41035v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Hankyeol Kim",
+        "Jinwoo Park",
+        "Woojun Lee",
+        "Jaeik Park",
+        "Pilsung Kang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "summary": "We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA. Given a goal, the model decides what to measure and how to move the robot, then uses the result of each motion to revise its plan. To study which capabilities emerge from simulated experience alone, we fine-tune the base model directly on 2,083 succes",
+      "published": "2026-12-24T13:37:56Z",
+      "updated": "2026-12-24T13:37:56Z",
+      "url": "https://arxiv.org/abs/2612.40976v1",
+      "arxivId": "2612.40976v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yifei Zhang",
+        "Zezheng Huai",
+        "Jinhao Wu",
+        "Yitong Chen",
+        "Yubang Wang",
+        "Yang Wang"
+      ],
+      "authorCount": 26
+    },
+    {
+      "domain": "emb",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and ",
+      "published": "2026-12-24T13:25:18Z",
+      "updated": "2026-12-24T13:25:18Z",
+      "url": "https://arxiv.org/abs/2612.40964v1",
+      "arxivId": "2612.40964v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Ye Fang",
+        "Shuai Yang",
+        "Xin Ma",
+        "Yixuan Li",
+        "Dongzhou Cheng",
+        "Gengxiong Zhuang"
+      ],
+      "authorCount": 28
+    },
+    {
+      "domain": "emb",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metri",
+      "published": "2026-12-24T13:13:48Z",
+      "updated": "2026-12-24T13:13:48Z",
+      "url": "https://arxiv.org/abs/2612.40954v1",
+      "arxivId": "2612.40954v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yichong Zhang",
+        "Jiayi Qian",
+        "Yanxiang Zhu",
+        "Zizhuo Wang",
+        "Jason Jabbour",
+        "Zishen Wan"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "summary": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data. Real-world data collection is costly, while existing synthetic data generation approaches often struggle to simultaneously achieve environment diversity, visual realism, scalability, and efficiency. We intro",
+      "published": "2026-12-24T13:06:26Z",
+      "updated": "2026-12-24T13:06:26Z",
+      "url": "https://arxiv.org/abs/2612.40948v1",
+      "arxivId": "2612.40948v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Wenzhi He",
+        "Yang Li"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+      "summary": "World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries. Existing methods provide limited supervision of how real dynamics evolve and insuff",
+      "published": "2026-12-24T11:44:31Z",
+      "updated": "2026-12-24T11:44:31Z",
+      "url": "https://arxiv.org/abs/2612.40834v1",
+      "arxivId": "2612.40834v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yuquan Xue",
+        "Chuanrui Zhang",
+        "Zhiliang Zhu",
+        "Zhirui Fang",
+        "Jinwei Liu",
+        "Baorui Ma"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
       "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
       "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw mul",
       "published": "2026-12-24T11:10:34Z",
@@ -731,192 +920,6 @@
         "Chenghao Xia"
       ],
       "authorCount": 17
-    },
-    {
-      "domain": "emb",
-      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-      "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we pr",
-      "published": "2026-12-24T08:50:32Z",
-      "updated": "2026-12-24T08:50:32Z",
-      "url": "https://arxiv.org/abs/2612.40603v1",
-      "arxivId": "2612.40603v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Yingji Zhong",
-        "Xiaoji Zheng",
-        "Xiaoyang Guo",
-        "Xiaoyu Yue",
-        "Jiawang Bai",
-        "Jiacheng Wei"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
-      "summary": "Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available. In particular, a generalist VLA may recognize task-relevant objects and reuse familiar motor skills while still failing to infer the precise three-dimensional configurations required for successful",
-      "published": "2026-12-24T08:42:33Z",
-      "updated": "2026-12-24T08:42:33Z",
-      "url": "https://arxiv.org/abs/2612.40587v1",
-      "arxivId": "2612.40587v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Zhian Su",
-        "Wei Yu",
-        "Yicheng Ma",
-        "Xidan Zhang",
-        "Weijie Kong",
-        "Huixu Dong"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "emb",
-      "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
-      "summary": "Physics-based retargeting turns human demonstrations into physically feasible robot interactions, enabling scalable data generation for dexterous manipulation. To address the high-dimensional, nonconvex optimization problem of contact-rich hand-object interactions, existing methods have introduced increasingly complex training mechanisms, such as dynamics curricula and various forms of contact supervision, that resha",
-      "published": "2026-12-24T08:39:12Z",
-      "updated": "2026-12-24T08:39:12Z",
-      "url": "https://arxiv.org/abs/2612.40583v1",
-      "arxivId": "2612.40583v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Mingrui Yu",
-        "Yufei Jia",
-        "Hao-Fang Cheng",
-        "Changhao Wang",
-        "Yongpeng Jiang",
-        "Shuqi Zhao"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-      "summary": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces a",
-      "published": "2026-12-24T08:22:09Z",
-      "updated": "2026-12-24T08:22:09Z",
-      "url": "https://arxiv.org/abs/2612.40565v1",
-      "arxivId": "2612.40565v1",
-      "categories": [
-        "cs.AI",
-        "cs.MA",
-        "cs.RO"
-      ],
-      "authors": [
-        "Li Wang",
-        "Yi Gao",
-        "Yasin Yazicioglu"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
-      "summary": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides only indirect guidance on how tactile features should modify the policy's predictions. We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals. SuTaR reu",
-      "published": "2026-12-24T08:15:59Z",
-      "updated": "2026-12-24T08:15:59Z",
-      "url": "https://arxiv.org/abs/2612.40558v1",
-      "arxivId": "2612.40558v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Bo Yin",
-        "Jingyun Chang",
-        "Yifan Chen",
-        "Kaiyou Song"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "emb",
-      "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
-      "summary": "Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on hu",
-      "published": "2026-12-24T07:50:21Z",
-      "updated": "2026-12-24T07:50:21Z",
-      "url": "https://arxiv.org/abs/2612.40520v1",
-      "arxivId": "2612.40520v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Junsung Park",
-        "Jaehwi Song",
-        "Byeongguk Jeon",
-        "Suchae Jeong",
-        "Sungdong Kim",
-        "Minjoon Seo"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
-      "summary": "Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples ",
-      "published": "2026-12-24T07:11:29Z",
-      "updated": "2026-12-24T07:11:29Z",
-      "url": "https://arxiv.org/abs/2612.40455v1",
-      "arxivId": "2612.40455v1",
-      "categories": [
-        "cs.RO",
-        "eess.SY"
-      ],
-      "authors": [
-        "Liding Zhang",
-        "Jiawen Hu",
-        "Teng Sun",
-        "Fan Wu",
-        "Zhenshan Bing",
-        "Jian Huang"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
-      "summary": "Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or experimental utility, and lifecycle validity. By distinguishing benchmark",
-      "published": "2026-12-24T06:01:59Z",
-      "updated": "2026-12-24T06:01:59Z",
-      "url": "https://arxiv.org/abs/2612.40391v1",
-      "arxivId": "2612.40391v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "authors": [
-        "Yaowei Guo",
-        "Wen Jun Lee",
-        "Ziyang Zhang",
-        "Raye Chen-Hua Yeow"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "emb",
-      "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
-      "summary": "Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, ",
-      "published": "2026-12-24T05:19:15Z",
-      "updated": "2026-12-24T05:19:15Z",
-      "url": "https://arxiv.org/abs/2612.40330v1",
-      "arxivId": "2612.40330v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Chang Liu",
-        "Sibo Tian",
-        "Jiuzhou Lei",
-        "Xiao Liang",
-        "Minghui Zheng"
-      ],
-      "authorCount": 5
     }
   ],
   "total": 44
