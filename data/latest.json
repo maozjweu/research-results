@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-25T05:00:36.062Z",
+  "generatedAt": "2026-12-25T05:10:34.241Z",
   "domains": [
     {
       "id": "llm",
       "name": "大模型 (LLM)",
-      "count": 0,
-      "error": "arxiv llm status 429"
+      "count": 15
     },
     {
       "id": "ad",
@@ -19,6 +18,307 @@
     }
   ],
   "items": [
+    {
+      "domain": "llm",
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three ba",
+      "published": "2026-12-24T11:23:54Z",
+      "updated": "2026-12-24T11:23:54Z",
+      "url": "https://arxiv.org/abs/2612.40806v1",
+      "arxivId": "2612.40806v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Guilong Li",
+        "Qionghua Liao",
+        "Yihong Tang",
+        "Junlin He",
+        "Binyu Yang",
+        "Chunyu Wei"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+      "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space $O(N)$ latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space $\\mathcal{U}$ from anchor tuples via analytic phase cores, symmetric graft",
+      "published": "2026-12-24T10:51:34Z",
+      "updated": "2026-12-24T10:51:34Z",
+      "url": "https://arxiv.org/abs/2612.40750v1",
+      "arxivId": "2612.40750v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zihao He",
+        "Songhua Liu"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Beyond Ranking: How Score Spacing Shapes Visual Token Pruning",
+      "summary": "Visual token pruning increasingly balances query relevance against visual diversity. We show that changing only the spacing between relevance scores can alter which tokens are retained and even reverse which selection rule performs better, despite leaving the ranking unchanged. We analyze two representative selection rules, determinantal point processes (DPP) and maximal marginal relevance (MMR). DPP relies on score ",
+      "published": "2026-12-24T10:10:16Z",
+      "updated": "2026-12-24T10:10:16Z",
+      "url": "https://arxiv.org/abs/2612.40712v1",
+      "arxivId": "2612.40712v1",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Wujie Sun",
+        "Can Wang",
+        "Defang Chen"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure ",
+      "published": "2026-12-24T10:05:36Z",
+      "updated": "2026-12-24T10:05:36Z",
+      "url": "https://arxiv.org/abs/2612.40708v1",
+      "arxivId": "2612.40708v1",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yu Wang",
+        "Xiaofei Zhou",
+        "Han Yan",
+        "Baicheng Chen",
+        "Zhiyuan Zeng",
+        "Wei Xu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "llm",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills",
+      "published": "2026-12-24T10:04:44Z",
+      "updated": "2026-12-24T10:04:44Z",
+      "url": "https://arxiv.org/abs/2612.40707v1",
+      "arxivId": "2612.40707v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Yixuan Tang",
+        "Yi Yang"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "summary": "Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algorithms, such as EAGLE-3 and DFlash, require target hidden states for every token and therefore a forward pass through a model with billions to trillions of parameters. For a frontier target such as Kimi-K3, a common data recipe contains about 300K samples of up to 64K tokens. Offline g",
+      "published": "2026-12-24T09:41:19Z",
+      "updated": "2026-12-24T09:41:19Z",
+      "url": "https://arxiv.org/abs/2612.40677v1",
+      "arxivId": "2612.40677v1",
+      "categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yubo Wang",
+        "Yinghui Liu",
+        "Qingyang Wu",
+        "Doğaç Eldenk",
+        "Yineng Zhang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
+      "summary": "Structural knowledge refers to relational patterns that capture an underlying organization beyond the specific entities and contexts in which those relations occur. While recent studies have examined cognitive biases and reasoning behaviors in large language models (LLMs), whether LLMs can infer such structures from natural language and transfer them across contexts remains unclear. We introduce INSTILL, a framework ",
+      "published": "2026-12-24T09:36:21Z",
+      "updated": "2026-12-24T09:36:21Z",
+      "url": "https://arxiv.org/abs/2612.40670v1",
+      "arxivId": "2612.40670v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Minsung Hwang",
+        "Heehyeon Kim",
+        "Kyeongryul Lee",
+        "Joyce Jiyoung Whang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-",
+      "published": "2026-12-24T09:04:12Z",
+      "updated": "2026-12-24T09:04:12Z",
+      "url": "https://arxiv.org/abs/2612.40628v1",
+      "arxivId": "2612.40628v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Scott Fleming",
+        "Arjun Beniwal",
+        "Shreyas Bhave",
+        "Minh Phan",
+        "Nam Le",
+        "Carson Lam"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+      "summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, yet frozen weights can hide optimizer-state corruption and equally wide masks can incur very different backward costs. We deconstruct selective post-training atop stock DeepSpeed ZeRO-2 and vLLM via a controlled harness (FREELUNCH). First, we diagnose a multi-group AdamW recovery bug where frozen weig",
+      "published": "2026-12-24T08:53:08Z",
+      "updated": "2026-12-24T08:53:08Z",
+      "url": "https://arxiv.org/abs/2612.40610v1",
+      "arxivId": "2612.40610v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Hao Wang",
+        "Jiayi Ding"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+      "summary": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, making their choices sensitive to textual edits. Existing attacks either apply fixed editing rules that ignore the target model or run iterative selection trials for every tool description. We present Ask2Attack, a framework that instead elicits a target model's self-reported preferences to guide neutra",
+      "published": "2026-12-24T08:32:45Z",
+      "updated": "2026-12-24T08:32:45Z",
+      "url": "https://arxiv.org/abs/2612.40575v1",
+      "arxivId": "2612.40575v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "authors": [
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Xuyang Liu",
+        "Tian Qiu",
+        "Weixian Deng",
+        "Zirui Li"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen",
+      "summary": "Video large language models (Video-LLMs) are often used to summarize long lectures, so that people can get the content without watching them and systems can index it for search and retrieval. Such a summary can pass on only what it keeps, yet current benchmarks do not show what a summary leaves out. We present AVLecSumm, in which 1,038 questions on 395 English and Korean lectures must be answered from a model's summa",
+      "published": "2026-12-24T08:32:41Z",
+      "updated": "2026-12-24T08:32:41Z",
+      "url": "https://arxiv.org/abs/2612.40574v1",
+      "arxivId": "2612.40574v1",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hyeonwoo Jung",
+        "Hyunwook Yoon",
+        "Sanghee Park",
+        "Jinbae Im",
+        "Geewook Kim"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+      "summary": "When a verifier finds a numerical error in a report, it can flag the faulty claim, supply a value calculated from the sources, or do both. We use Double Ratchet to build reusable checks from errors in development drafts. On new reports, we hold the draft and sources fixed and vary the feedback a Qwen writing agent receives. Across twelve emissions reports, identifying the faulty entries and giving repair advice fixed",
+      "published": "2026-12-24T07:48:44Z",
+      "updated": "2026-12-24T07:48:44Z",
+      "url": "https://arxiv.org/abs/2612.40515v1",
+      "arxivId": "2612.40515v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xing Zhang",
+        "Guanghui Wang",
+        "Yanwei Cui",
+        "Ziyuan Li",
+        "Wei Qiu",
+        "Bing Zhu"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Blink's Awakening: A Recipe for Fast Static Embedding Models",
+      "summary": "Static embedding models represent a text as the mean of its token vectors. With no attention or feed-forward layers, they are orders of magnitude faster than transformer encoders while retaining strong retrieval and similarity performance. We present three static models: blink-8M (English, 7.7M parameters), blink-multilingual-64M (100+ languages, 64.0M parameters), and blink-code-16M (code retrieval, 16.0M parameters",
+      "published": "2026-12-24T07:41:17Z",
+      "updated": "2026-12-24T07:41:17Z",
+      "url": "https://arxiv.org/abs/2612.40504v1",
+      "arxivId": "2612.40504v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Stéphan Tulkens",
+        "Thomas van Dongen"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back",
+      "published": "2026-12-24T07:40:39Z",
+      "updated": "2026-12-24T07:40:39Z",
+      "url": "https://arxiv.org/abs/2612.40502v1",
+      "arxivId": "2612.40502v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "authors": [
+        "Lucian Bicsi"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Beyond Predictive Confidence: First-Hit Attention Paths for Answer Error Detection",
+      "summary": "Large language models (LLMs) can generate highly confident yet unsupported answers in passage-grounded question answering. Detecting such errors remains challenging because predictive confidence alone provides little indication of whether an answer is grounded in the supplied passage. Existing single-generation detectors typically rely on surface probabilities, global internal statistics, or final-layer attention, ov",
+      "published": "2026-12-24T07:28:54Z",
+      "updated": "2026-12-24T07:28:54Z",
+      "url": "https://arxiv.org/abs/2612.40479v1",
+      "arxivId": "2612.40479v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xiaoyan Lu",
+        "Jianwei Niu",
+        "Xinyu Zhang",
+        "Shasha Mo"
+      ],
+      "authorCount": 4
+    },
     {
       "domain": "ad",
       "title": "Applications of world models in autonomous driving",
@@ -625,5 +925,5 @@
       "authorCount": 17
     }
   ],
-  "total": 29
+  "total": 44
 }
