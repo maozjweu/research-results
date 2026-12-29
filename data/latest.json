@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:22:46.906Z",
+  "generatedAt": "2026-12-29T07:12:46.812Z",
   "domains": [
     {
       "id": "llm",
@@ -20,305 +20,362 @@
   "items": [
     {
       "domain": "llm",
-      "title": "Unifying seismic measurements reveals computational plasticity in a large language model",
-      "summary": "A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features with contextual representations learned by a pretrained large language model. Across seven core measurements on five data",
-      "published": "2026-12-28T03:02:40Z",
-      "updated": "2026-12-28T03:02:40Z",
-      "url": "https://arxiv.org/abs/2612.44155v1",
-      "arxivId": "2612.44155v1",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) pro",
+      "published": "2026-12-28T11:33:29Z",
+      "updated": "2026-12-28T11:33:29Z",
+      "url": "https://arxiv.org/abs/2612.44685v1",
+      "arxivId": "2612.44685v1",
       "categories": [
-        "cs.AI",
         "cs.LG"
       ],
       "authors": [
-        "Zicheng Gai",
-        "Jiahao Zhao",
-        "Jingyi Wang",
-        "Jiale Tang",
-        "Nan Xu",
-        "Daniel Dajun Zeng"
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng"
       ],
-      "authorCount": 6
+      "authorCount": 31
     },
     {
       "domain": "llm",
-      "title": "IncluESD: Towards Inclusive Emotional Support Dialogue Systems",
-      "summary": "Emotional support dialogue systems need to understand not only individuals' emotional experiences but also whether cultural factors shape their concerns and support needs. However, cultural relevance is not always evident from dialogue: overlooking relevant cultural factors may lead to inadequate support, while making unsupported cultural assumptions may result in inappropriate responses.To address this challenge, we",
-      "published": "2026-12-28T02:53:25Z",
-      "updated": "2026-12-28T02:53:25Z",
-      "url": "https://arxiv.org/abs/2612.44147v1",
-      "arxivId": "2612.44147v1",
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight sy",
+      "published": "2026-12-28T11:27:08Z",
+      "updated": "2026-12-28T11:27:08Z",
+      "url": "https://arxiv.org/abs/2612.44674v1",
+      "arxivId": "2612.44674v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Georgios Syllas",
+        "Kosmas Kritsis",
+        "Georgios Paraskevopoulos",
+        "Vassilis Katsouros"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+      "summary": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile loss by 2.75% without",
+      "published": "2026-12-28T11:05:53Z",
+      "updated": "2026-12-28T11:05:53Z",
+      "url": "https://arxiv.org/abs/2612.44650v1",
+      "arxivId": "2612.44650v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Li Zhou",
-        "Junling Wu",
-        "Lutong Yu",
-        "Siyu Chen",
-        "Wenqiang Lei",
-        "Haizhou Li"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "Generative Multi-Objective Inverse Design of Thin-Walled Structures",
-      "summary": "Generative modeling offers considerable promise for inverse design, but its application to engineering structures, particularly simultaneous control of multiple design objectives, remains insufficiently explored in the literature. Within this context, rigorous and systematic comparisons among generative and deterministic modeling approaches are also limited. In this work, we propose a generative multi-objective inver",
-      "published": "2026-12-28T01:42:58Z",
-      "updated": "2026-12-28T01:42:58Z",
-      "url": "https://arxiv.org/abs/2612.44093v1",
-      "arxivId": "2612.44093v1",
-      "categories": [
-        "cs.LG",
-        "cs.CE"
-      ],
-      "authors": [
-        "Yijing Zhou",
-        "Jasmin Jelovica"
+        "Lilian Xu",
+        "Bertrand Hassani"
       ],
       "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
-      "summary": "Large language models (LLMs) have shown strong performance in single-table reasoning but struggle to generalize to multi-table scenarios due to schema heterogeneity, long input contexts, and the lack of structural awareness. We introduce StrucTab-R1, a schema-centric reasoning framework that decouples relational reasoning from raw data exposure. Our approach encodes relational databases as heterogeneous schema graphs",
-      "published": "2026-12-28T01:24:36Z",
-      "updated": "2026-12-28T01:24:36Z",
-      "url": "https://arxiv.org/abs/2612.44086v1",
-      "arxivId": "2612.44086v1",
+      "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+      "summary": "We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicte",
+      "published": "2026-12-28T11:02:20Z",
+      "updated": "2026-12-28T11:02:20Z",
+      "url": "https://arxiv.org/abs/2612.44648v1",
+      "arxivId": "2612.44648v1",
       "categories": [
+        "cs.MA",
         "cs.LG"
       ],
       "authors": [
-        "Jialin Chen",
-        "Brandon A. Mayer",
-        "Mikhail Galkin",
-        "Sami Abu-El-Haija",
-        "Rex Ying",
-        "Bryan Perozzi"
+        "Hadi Fares",
+        "Ammar Mohanna"
       ],
-      "authorCount": 6
+      "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
-      "summary": "How much does access to scientific software improve an agent's answers, and how much can the agent infer from the options alone? We introduce Executable MCQ, a framework that uses the same program to compute a reference answer and generate alternatives. By executing a modified program, we can trace a wrong option to a specific implementation decision, such as switching a mesh diagonal. We supplement these values with",
-      "published": "2026-12-27T23:39:28Z",
-      "updated": "2026-12-27T23:39:28Z",
-      "url": "https://arxiv.org/abs/2612.44029v1",
-      "arxivId": "2612.44029v1",
+      "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+      "summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes cal",
+      "published": "2026-12-28T10:07:07Z",
+      "updated": "2026-12-28T10:07:07Z",
+      "url": "https://arxiv.org/abs/2612.44586v1",
+      "arxivId": "2612.44586v1",
       "categories": [
-        "cs.AI",
+        "cs.LG",
         "cs.CL"
       ],
       "authors": [
-        "Ruoxi Zhao",
-        "Shivanshu Tripathi",
-        "Kishor Kumar Bhaumik",
-        "Joshua Pinckard",
-        "Maziar Raissi"
+        "Haiyang Xiao",
+        "Weiqing Li",
+        "Guohua Liu",
+        "Yuewei Zhang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
+      "summary": "In reinforcement learning for language models, a sampler and a trainer can agree on the probability of every token in a response yet produce different policy gradients. We show how this discrepancy arises when the same output gradient propagates through different intermediate states. We introduce sparse activation replay with straight-through estimation (Sparse A-STE), which lets the trainer reuse selected sampler st",
+      "published": "2026-12-28T10:04:07Z",
+      "updated": "2026-12-28T10:04:07Z",
+      "url": "https://arxiv.org/abs/2612.44577v1",
+      "arxivId": "2612.44577v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yan Bai",
+        "Lingrui Mei",
+        "Simiao Zhang"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
+      "summary": "The easiest series to forecast should be those that are almost completely determined by their past. We show that the neural forecasters we tested fail on exactly these series: on simulated autoregressive series of this kind, the avoidable error is larger than the noise itself in 50-95% of the forecasts of 18 public foundation models and in 24% of the forecasts of transformers that we trained on autoregressive process",
+      "published": "2026-12-28T09:31:18Z",
+      "updated": "2026-12-28T09:31:18Z",
+      "url": "https://arxiv.org/abs/2612.44540v1",
+      "arxivId": "2612.44540v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "authors": [
+        "Yusuf Talha Başak",
+        "Yusuf Faruk Güldemir",
+        "Yousef Alkhanafseh",
+        "Ahmad Burak Ercan"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+      "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking refiners do little for downstream use, while those that target downstream use depend on external queri",
+      "published": "2026-12-28T09:27:25Z",
+      "updated": "2026-12-28T09:27:25Z",
+      "url": "https://arxiv.org/abs/2612.44536v1",
+      "arxivId": "2612.44536v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yang Wei",
+        "Haoyu Huang",
+        "Yisen Gao",
+        "Jiaxin Bai",
+        "Yangqiu Song"
       ],
       "authorCount": 5
     },
     {
       "domain": "llm",
-      "title": "QwenQPU: A Large Language Model with an Internal Quantum Processing Unit",
-      "summary": "We used weight-space programming to build QwenQPU, a language model with a classical quantum circuit simulator encoded in the weights of four standard Qwen layers. Without gradient training, these layers store complex amplitudes in recurrent memory, apply gates and compute event probabilities over successive forward calls. On 48 supplied circuits, the same checkpoint solved 4 tasks with access to the simulator disabl",
-      "published": "2026-12-27T23:10:49Z",
-      "updated": "2026-12-27T23:10:49Z",
-      "url": "https://arxiv.org/abs/2612.44012v1",
-      "arxivId": "2612.44012v1",
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three prompting methods. We ran",
+      "published": "2026-12-28T09:18:17Z",
+      "updated": "2026-12-28T09:18:17Z",
+      "url": "https://arxiv.org/abs/2612.44534v1",
+      "arxivId": "2612.44534v1",
       "categories": [
-        "quant-ph",
-        "cs.LG"
-      ],
-      "authors": [
-        "Xi Zhao",
-        "Jianhong Lv",
-        "Xuejun Zhang",
-        "Qisen Wu",
-        "Xiangxu Mu",
-        "Jingbo Wang"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "llm",
-      "title": "Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone",
-      "summary": "Memory is becoming a core capability of LLM agents: it enables LLM agents to record and recall past events and conversation details across many sessions that may span days, months, or years. Training models to manage such memory well remains a central challenge. Existing methods train with downstream question-answer (QA) pairs, which are typically annotated by humans or generated by a stronger teacher model, making t",
-      "published": "2026-12-27T22:26:31Z",
-      "updated": "2026-12-27T22:26:31Z",
-      "url": "https://arxiv.org/abs/2612.43997v1",
-      "arxivId": "2612.43997v1",
-      "categories": [
-        "cs.CL",
         "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Ahmed Bahloul",
-        "Sikuan Yan",
-        "Yilun Liu",
-        "Zhengxi Lu",
-        "Yuqicheng Zhu",
-        "Boliang Liu"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "llm",
-      "title": "Agentic Glossing with Intuition and Lookup at the Field Matters 2027 Shared Task",
-      "summary": "To produce interlinear glossed text, a standard format in language documentation, linguists typically use both intuition for the language and lookups in existing documentation. Automatic glossing models, however, mostly rely on only one of these two sources of information. For the Field Matters 2027 shared task, we built an open-weight LLM agent that does both through tool use: it searches the training corpus with st",
-      "published": "2026-12-27T21:22:45Z",
-      "updated": "2026-12-27T21:22:45Z",
-      "url": "https://arxiv.org/abs/2612.43975v1",
-      "arxivId": "2612.43975v1",
-      "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Morris Alper",
-        "Samopriya Basu"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention",
-      "summary": "Pre-training large language models (LLMs) remains computationally demanding, posing significant barriers to research groups with limited access to large-scale computing infrastructure. In this report, we present YuLan-Hybrid, a 34B-parameter Mixture-of-Experts (MoE) language model with 2B activated parameters per token, developed under constrained computational resources. YuLan-Hybrid integrates linear and sparse att",
-      "published": "2026-12-27T20:20:23Z",
-      "updated": "2026-12-27T20:20:23Z",
-      "url": "https://arxiv.org/abs/2612.43935v1",
-      "arxivId": "2612.43935v1",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "YuLan Hybrid Team"
+        "Hamed Razavi"
       ],
       "authorCount": 1
     },
     {
       "domain": "llm",
-      "title": "Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models",
-      "summary": "How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean loss of three reference candidates. We tested what selectors could recover without query labels across four TabPFN and TabICL backbones. Before inference, a geo",
-      "published": "2026-12-27T13:37:24Z",
-      "updated": "2026-12-27T13:37:24Z",
-      "url": "https://arxiv.org/abs/2612.43553v1",
-      "arxivId": "2612.43553v1",
+      "title": "FAME: Factorized Astronomical Multimodal Embeddings",
+      "summary": "Stellar astrophysics observes the same stars through instruments with vastly different noise, resolution and coverage, and some key properties, like stellar age, are measured by none of them alone. We present FAME, a foundation model for stellar astrophysics that combines seven modalities from six large-scale surveys via pretrained modality-specific encoders and a small alignment module. Its latent space is factorize",
+      "published": "2026-12-28T09:07:55Z",
+      "updated": "2026-12-28T09:07:55Z",
+      "url": "https://arxiv.org/abs/2612.44525v1",
+      "arxivId": "2612.44525v1",
       "categories": [
-        "cs.LG"
+        "cs.LG",
+        "astro-ph.IM"
       ],
       "authors": [
-        "Hongyi Wu"
+        "Ilay Kamai",
+        "Hagai B. Perets",
+        "Alex M. Bronstein"
       ],
-      "authorCount": 1
+      "authorCount": 3
     },
     {
       "domain": "llm",
-      "title": "CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning",
-      "summary": "Table reasoning is a core capability of large language models. Tables in real-world applications come from many sources, so the same table can take many surface forms: it can be serialized in different ways, and its rows and columns reordered without changing its content. We refer to these surface forms as table renderings. However, prior studies find that models perform differently across renderings of the same tabl",
-      "published": "2026-12-27T13:37:12Z",
-      "updated": "2026-12-27T13:37:12Z",
-      "url": "https://arxiv.org/abs/2612.43552v1",
-      "arxivId": "2612.43552v1",
+      "title": "Retrieval as a Local Gradient Step for Language Models",
+      "summary": "Large language models lack knowledge of text written after their pretraining cutoff. Continued pretraining (CPT) learns the new text but degrades unrelated domains, while retrieval keeps the weights frozen but can hurt text that the datastore does not cover. Building on the duality between one gradient step on a linear layer and a key-value lookup over the training tokens, we show that local lookups gain 3-5x more th",
+      "published": "2026-12-28T09:05:06Z",
+      "updated": "2026-12-28T09:05:06Z",
+      "url": "https://arxiv.org/abs/2612.44519v1",
+      "arxivId": "2612.44519v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Shenghao Ye",
-        "Wang Luo",
-        "Yue Yu",
-        "Yu Guo",
-        "Shuangwu Chen",
-        "Xiaobin Tan"
+        "Jiaxin Bai",
+        "Hongjun Xu",
+        "Jiaxuan Xiong",
+        "Haoyu Huang",
+        "Yisen Gao",
+        "Yufei Li"
       ],
-      "authorCount": 7
+      "authorCount": 14
     },
     {
       "domain": "llm",
-      "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
-      "summary": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging offers a retraining-free alternative to synthesize a unified generalist from diverse experts, existing methods rely on fixed merging rules that are ill-suited to p",
-      "published": "2026-12-27T13:36:24Z",
-      "updated": "2026-12-27T13:36:24Z",
-      "url": "https://arxiv.org/abs/2612.43551v1",
-      "arxivId": "2612.43551v1",
+      "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+      "summary": "On-device large language model (LLM) inference enables low-latency and privacy-preserving computation but faces challenges from limited memory capacity and bandwidth. While quantization can fit a model into limited memory, it degrades accuracy at low bit widths. To recover the loss, existing compensation methods keep residuals alongside the quantized weights or fetch them from the host memory of a discrete-GPU system",
+      "published": "2026-12-28T08:56:12Z",
+      "updated": "2026-12-28T08:56:12Z",
+      "url": "https://arxiv.org/abs/2612.44512v1",
+      "arxivId": "2612.44512v1",
       "categories": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG"
+        "cs.LG",
+        "cs.AR"
       ],
       "authors": [
-        "Zikang Yu",
-        "Jiahai Wang",
-        "Jinbiao Chen",
-        "Zhanhong Fang",
-        "Junyi Luo",
-        "Yi Chen"
+        "Seong Hoon Seo",
+        "Donghyun Lee",
+        "Geonha Lee",
+        "Hojoon Kim",
+        "Yeonhong Park",
+        "Jae W. Lee"
       ],
       "authorCount": 6
     },
     {
       "domain": "llm",
-      "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
-      "summary": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to directly generate CO solutions. GRPO derives advantages from rewards normalized within each sampled group, and these advantages largely determine whether sampled sol",
-      "published": "2026-12-27T13:26:43Z",
-      "updated": "2026-12-27T13:26:43Z",
-      "url": "https://arxiv.org/abs/2612.43545v1",
-      "arxivId": "2612.43545v1",
+      "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+      "summary": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions ",
+      "published": "2026-12-28T08:53:46Z",
+      "updated": "2026-12-28T08:53:46Z",
+      "url": "https://arxiv.org/abs/2612.44511v1",
+      "arxivId": "2612.44511v1",
       "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Jingcheng Xie",
+        "Xiaoyu Liu",
+        "Hongzhan Chen",
+        "Yaozong Shen",
+        "Linjie Mu",
+        "Haosheng Zou"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
+      "summary": "Classifier-Free Guidance (CFG) is standard in Diffusion Transformers, yet running conditional and unconditional passes doubles compute. Prior alternatives rely on guided teachers, modified losses, or multi-block adapters. We show that one linear layer can eliminate CFG on a frozen backbone under its original denoising mean squared error (MSE) loss. Even when unguided samples appear blurry, pre-trained models encode s",
+      "published": "2026-12-28T08:52:30Z",
+      "updated": "2026-12-28T08:52:30Z",
+      "url": "https://arxiv.org/abs/2612.44509v1",
+      "arxivId": "2612.44509v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Bocheng Li",
+        "Linli Xu"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
+      "summary": "The rapid development of large language models (LLMs) has raised widespread concerns about their potential misuse, making reliable discrimination between AI-generated and human-written text a pressing challenge. Existing methods output only a classification label, lacking user-friendly explanations and failing to leverage the reasoning capabilities of LLMs. LLM-as-a-Judge approaches deliver promising results, but the",
+      "published": "2026-12-28T08:46:38Z",
+      "updated": "2026-12-28T08:46:38Z",
+      "url": "https://arxiv.org/abs/2612.44501v1",
+      "arxivId": "2612.44501v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Kailin Huang",
+        "Junxi Wu",
+        "Bin Chen",
+        "Hao Wu",
+        "Shu-Tao Xia"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
+      "summary": "Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point query asking where th",
+      "published": "2026-12-28T11:07:47Z",
+      "updated": "2026-12-28T11:07:47Z",
+      "url": "https://arxiv.org/abs/2612.44652v1",
+      "arxivId": "2612.44652v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Hai Yang",
+        "Anqing Jiang",
+        "Wenliang Su",
+        "Yang Chen",
+        "Huiting Wang",
+        "Shuo Wang"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "ad",
+      "title": "3DPoV: Improving 3D understanding via Patch Ordering on Videos",
+      "summary": "Visual foundation models have achieved remarkable progress in scale and versatility, yet understanding the 3D world remains a fundamental challenge. While 2D images contain cues about 3D structure that humans readily interpret, deep models often fail to exploit them, underperforming on tasks such as multiview semantic consistency--crucial for applications including robotics and autonomous driving. We propose a self-s",
+      "published": "2026-12-27T16:03:46Z",
+      "updated": "2026-12-27T16:03:46Z",
+      "url": "https://arxiv.org/abs/2612.43730v1",
+      "arxivId": "2612.43730v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ioana Simion",
+        "Mohammadreza Salehi",
+        "Shashanka Venkataramanan",
+        "Cees G. M. Snoek",
+        "Yuki M Asano"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
+      "title": "DAP-R2: Autoregressive Driving Policies via Reinforcement Learning and Test-Time Reflection",
+      "summary": "Autoregressive modeling has emerged as a scalable paradigm for autonomous driving planning; however, supervised token prediction alone induces a misalignment between open-loop imitation and closed-loop objectives. Revisiting autoregression from a policy learning perspective, we propose DAP-R2, an autoregressive driving policy aligned with safety-critical closed-loop objectives via reinforcement learning and test-time",
+      "published": "2026-12-27T05:11:06Z",
+      "updated": "2026-12-27T05:11:06Z",
+      "url": "https://arxiv.org/abs/2612.43249v1",
+      "arxivId": "2612.43249v1",
+      "categories": [
+        "cs.LG",
         "cs.AI",
-        "cs.CL",
-        "cs.LG"
+        "cs.RO"
       ],
       "authors": [
-        "Zikang Yu",
-        "Jinbiao Chen",
-        "Jiahai Wang",
-        "Jianpeng Zhou"
+        "Bin Zhang",
+        "Ruixun Liu",
+        "Bowen Ye",
+        "Hang Zhao"
       ],
       "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "LEAP: LLM-Empowered Adaptive Portfolio Discovery for Instance-Aware MILP Configuration",
-      "summary": "We study instance-aware solver configuration for mixed-integer linear programs (MILPs). Modern MILP solvers expose numerous tunable parameters, and different instances within the same problem family can benefit from different configurations. Portfolio-based approaches exploit this variation by discovering a set of complementary configurations in advance and selecting an appropriate configuration from this portfolio f",
-      "published": "2026-12-27T12:32:16Z",
-      "updated": "2026-12-27T12:32:16Z",
-      "url": "https://arxiv.org/abs/2612.43510v1",
-      "arxivId": "2612.43510v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Ruohong Liu",
-        "Xuan He",
-        "Yuxin Pan",
-        "Jack Umenberger"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
-      "summary": "Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our matched audit compares t",
-      "published": "2026-12-27T12:24:29Z",
-      "updated": "2026-12-27T12:24:29Z",
-      "url": "https://arxiv.org/abs/2612.43503v1",
-      "arxivId": "2612.43503v1",
-      "categories": [
-        "cs.CL",
-        "cs.SD",
-        "eess.AS"
-      ],
-      "authors": [
-        "Hyunjung Byun",
-        "Gun Il Kim",
-        "Beakcheol Jang"
-      ],
-      "authorCount": 3
     },
     {
       "domain": "ad",
@@ -534,6 +591,27 @@
     },
     {
       "domain": "ad",
+      "title": "ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models",
+      "summary": "Video-generation-based world-action models (WAMs) extend pretrained video generators to autonomous driving by jointly predicting future scenes and ego trajectories. However, inaccurate imagined futures can mislead trajectory generation, while repeated rajectory samples for the same scene vary substantially in driving quality. We propose ReSightDrive, an end-to-end driving system integrating an efficient world-action ",
+      "published": "2026-12-24T13:15:02Z",
+      "updated": "2026-12-24T13:15:02Z",
+      "url": "https://arxiv.org/abs/2612.43213v1",
+      "arxivId": "2612.43213v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuhao Su",
+        "Boyang Jia",
+        "Wanjun Du",
+        "Jiawei Pan",
+        "Yang Li",
+        "Shunli Zhang"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "ad",
       "title": "Applications of world models in autonomous driving",
       "summary": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving ",
       "published": "2026-12-24T12:18:03Z",
@@ -552,94 +630,6 @@
         "Wenfeng Guo"
       ],
       "authorCount": 13
-    },
-    {
-      "domain": "ad",
-      "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
-      "summary": "Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept additional software.",
-      "published": "2026-12-24T12:12:54Z",
-      "updated": "2026-12-24T12:12:54Z",
-      "url": "https://arxiv.org/abs/2612.40874v1",
-      "arxivId": "2612.40874v1",
-      "categories": [
-        "cs.AI",
-        "cond-mat.mtrl-sci"
-      ],
-      "authors": [
-        "Masatoshi Hanai",
-        "Ryo Ishikawa",
-        "Taichi Kusumi",
-        "Yuta Suzuki",
-        "Masaki Adachi",
-        "Toshihiro Hanawa"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "ad",
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction unde",
-      "published": "2026-12-24T11:18:07Z",
-      "updated": "2026-12-25T07:23:28Z",
-      "url": "https://arxiv.org/abs/2612.40796v2",
-      "arxivId": "2612.40796v2",
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Zikang Zhou",
-        "Chantong Wang",
-        "Hongxin Chen",
-        "Liang Zhong",
-        "Yangxin Wu",
-        "Ruixiang Sun"
-      ],
-      "authorCount": 24
-    },
-    {
-      "domain": "ad",
-      "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
-      "summary": "World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from ",
-      "published": "2026-12-24T09:20:11Z",
-      "updated": "2026-12-24T09:20:11Z",
-      "url": "https://arxiv.org/abs/2612.40652v1",
-      "arxivId": "2612.40652v1",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Jipu Li",
-        "Shan Tian",
-        "Marco Diana",
-        "Ye Li",
-        "Helai Huang",
-        "Zhongbin Luo"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
-      "summary": "Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propose a selective distillation framework that transfers knowledge from pretrained detection and mapping models to a camera-",
-      "published": "2026-12-24T04:26:51Z",
-      "updated": "2026-12-24T04:26:51Z",
-      "url": "https://arxiv.org/abs/2612.40291v1",
-      "arxivId": "2612.40291v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Yongjae Cho",
-        "Byounggun Park",
-        "Kyungmin Kim",
-        "Chanyoung Lee",
-        "Minwoo Jung",
-        "Jinhee Na"
-      ],
-      "authorCount": 8
     },
     {
       "domain": "emb",
