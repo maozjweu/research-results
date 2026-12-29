@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:02:46.819Z",
+  "generatedAt": "2026-12-29T06:22:46.906Z",
   "domains": [
     {
       "id": "llm",
@@ -14,8 +14,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -641,7 +640,321 @@
         "Jinhee Na"
       ],
       "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+      "summary": "Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scal",
+      "published": "2026-12-28T01:29:01Z",
+      "updated": "2026-12-28T01:29:01Z",
+      "url": "https://arxiv.org/abs/2612.44088v1",
+      "arxivId": "2612.44088v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Pengyu Mo",
+        "Po-Yun Cheng",
+        "Chao-Chin Cheng",
+        "Yu-Wei Lin",
+        "Junying Wang",
+        "Evans Han"
+      ],
+      "authorCount": 13
+    },
+    {
+      "domain": "emb",
+      "title": "SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation",
+      "summary": "Scaling bimanual robotic manipulation requires large-scale action trajectories, yet collecting such data is costly. Existing simulation pipelines rely on labor-intensive asset annotation lacking manipulation semantics, while LLM-generated task programs frequently fail during physical execution, incurring substantial iterative simulation-debugging overhead. To address these issues, we present SimFoundry, a closed-loop",
+      "published": "2026-12-28T01:14:50Z",
+      "updated": "2026-12-28T01:14:50Z",
+      "url": "https://arxiv.org/abs/2612.44077v1",
+      "arxivId": "2612.44077v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Wei Liu",
+        "Jiaqi Cheng",
+        "Zhaoren Zhou",
+        "Shangze Li",
+        "Chuancheng Shi"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
+      "summary": "Instruction following in embodied navigation requires connecting linguistic intent with visual observations and executable actions through spatial grounding and temporal context. As the robot moves, new observations provide spatial evidence to refine earlier interpretations while preserving spatial references defined relative to the initial observation. This requires revising earlier spatial interpretations rather th",
+      "published": "2026-12-27T23:27:49Z",
+      "updated": "2026-12-27T23:27:49Z",
+      "url": "https://arxiv.org/abs/2612.44021v1",
+      "arxivId": "2612.44021v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Amirreza Payandeh",
+        "Alexandyr T Card",
+        "Anuj Pokhrel",
+        "Mohammad Safwan Mondal",
+        "Soren Pirk",
+        "Xuesu Xiao"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "Whole-Body Safety in Multiagent Manipulation via Reciprocal Barrier Allocation and Graph Neural Networks",
+      "summary": "Multiple robotic manipulators, each treated as an agent, operating in a confined and non-convex workspace typically face the following coupled safety problem: Maintaining separation depends on how neighboring agents move, while whole-body containment depends on the full geometry of each arm. Centralized coordination can handle these interactions but requires global information and shared computation, whereas our meth",
+      "published": "2026-12-27T23:19:33Z",
+      "updated": "2026-12-27T23:19:33Z",
+      "url": "https://arxiv.org/abs/2612.44017v1",
+      "arxivId": "2612.44017v1",
+      "categories": [
+        "cs.RO",
+        "cs.MA",
+        "eess.SY"
+      ],
+      "authors": [
+        "Phuc Truong Hung Nguyen",
+        "Minh Duc Pham",
+        "Phuc Truong Loc Nguyen",
+        "Truong Thanh Hung Nguyen",
+        "Hoang-Loc Cao",
+        "Khang Vo Thanh Nguyen"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "ISPO: Correcting Policy-Induced Value Lag in PPO via Importance-Sampled Policy Shifts",
+      "summary": "On-policy actor-critic RL, represented by PPO, trains the critic on rollouts from the policy it just replaced. After each actor update, the true value function moves while the critic still fits the previous one, leaving a policy-induced value lag. Our analysis shows that even a small policy update can induce substantial value lag, which can affect the advantage estimates used in subsequent actor updates. The lag is b",
+      "published": "2026-12-27T18:57:09Z",
+      "updated": "2026-12-27T18:57:09Z",
+      "url": "https://arxiv.org/abs/2612.43877v1",
+      "arxivId": "2612.43877v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Yichen Luo",
+        "Dongxiao Hu",
+        "Sichao Liu",
+        "Ming Xiao",
+        "Zhibo Pang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "RIVE: Can Image Editors Learn to Act Across Worlds?",
+      "summary": "Image editors can depict how a scene would look after a requested manipulation. Can robots draw on this pretrained knowledge to achieve the same change through continuous actions? We introduce RIVE (Repurposing Image Editors for Visual Embodiment), a framework for multitask control. Its Edit-to-Action (E2A) architecture treats an instruction as a request to edit the current scene. Language specifies the desired relat",
+      "published": "2026-12-27T16:23:06Z",
+      "updated": "2026-12-27T16:23:06Z",
+      "url": "https://arxiv.org/abs/2612.43755v1",
+      "arxivId": "2612.43755v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Pengfei Wei",
+        "Yangen Zhang"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-",
+      "published": "2026-12-27T16:21:49Z",
+      "updated": "2026-12-27T16:21:49Z",
+      "url": "https://arxiv.org/abs/2612.43752v1",
+      "arxivId": "2612.43752v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuzhuo Chen",
+        "Xinyu Wang",
+        "Huafeng Shi",
+        "Haoqin Hong",
+        "Jiahang Tu",
+        "Yucheng Wang"
+      ],
+      "authorCount": 12
+    },
+    {
+      "domain": "emb",
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on",
+      "published": "2026-12-27T14:31:21Z",
+      "updated": "2026-12-27T14:31:21Z",
+      "url": "https://arxiv.org/abs/2612.43639v1",
+      "arxivId": "2612.43639v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Dongyoon Hwang",
+        "Dongjin Kim",
+        "Byungkun Lee",
+        "Kyungmin Lee",
+        "Dohyun Lee",
+        "Hojoon Lee"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+      "summary": "Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet discrepancies between simulated and real force feedback hinder transfer. We present FARVLA, a Real2Sim2Real framework that trains a gated residual policy entire",
+      "published": "2026-12-27T13:15:58Z",
+      "updated": "2026-12-27T13:15:58Z",
+      "url": "https://arxiv.org/abs/2612.43532v1",
+      "arxivId": "2612.43532v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jiawei Gu",
+        "Yao Li",
+        "Shikun Lyu",
+        "Yuxuan Xiao",
+        "Yanyong Zhang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+      "summary": "Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware architecture could remain effective as these workloads evolve? In this paper, we characterize six VLAs and nine WAMs on two generations of mobile SoCs, Nvidia Jets",
+      "published": "2026-12-27T09:56:14Z",
+      "updated": "2026-12-27T09:56:14Z",
+      "url": "https://arxiv.org/abs/2612.43411v1",
+      "arxivId": "2612.43411v1",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zeyu Guo",
+        "He Zhu",
+        "Yihang Fu",
+        "Yilai Chen",
+        "Hao Lou",
+        "Zihan Liu"
+      ],
+      "authorCount": 16
+    },
+    {
+      "domain": "emb",
+      "title": "Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance",
+      "summary": "Interactive disambiguation enables assistive robots to resolve ambiguous user instructions by querying the human before acting. Existing policies, however, rely on an ideal-answerer assumption: any attribute separating visual candidates can be resolved by the user on demand. Under truthful yet partial feedback (e.g., \"green or yellow; I cannot tell which\"), visual discriminability no longer implies human answerabilit",
+      "published": "2026-12-27T08:15:21Z",
+      "updated": "2026-12-27T08:15:21Z",
+      "url": "https://arxiv.org/abs/2612.43354v1",
+      "arxivId": "2612.43354v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yiwei Liu",
+        "Luwei Yang",
+        "Dongliang Zheng"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+      "summary": "Agents are rapidly acquiring capabilities towards embodied, real-world tasks where they must act in real-time, leveraging past experience towards use in unfamiliar environments. Video games provide a challenging, human-curated suite of environments. Current gaming benchmarks use popular games, which makes the amount of overlap with frontier models' training data unclear. We introduce Generalist Gaming Agents (GG Agen",
+      "published": "2026-12-27T06:33:44Z",
+      "updated": "2026-12-27T06:33:44Z",
+      "url": "https://arxiv.org/abs/2612.43281v1",
+      "arxivId": "2612.43281v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Benedikt Schink",
+        "Matin Urdu",
+        "Arian Urdu",
+        "Wayne Chi",
+        "Stephanie Milani",
+        "Chengshuai Shi"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Value Sim-to-Real: Simulation Values for Efficient Real-World RL",
+      "summary": "Real-world reinforcement learning (RL) is a promising approach for advancing robotic manipulation, but how to obtain informative and robust reward signals remains a central challenge. Recent works have explored reward models trained on real robotic data to enable efficient real-world RL. However, this formulation can be expensive and infeasible due to the high-dimensional state space and its dependence on high-qualit",
+      "published": "2026-12-27T06:32:23Z",
+      "updated": "2026-12-27T06:32:23Z",
+      "url": "https://arxiv.org/abs/2612.43279v1",
+      "arxivId": "2612.43279v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Weijun Dong",
+        "Yilin Wang",
+        "Jiawei Fu",
+        "Yuchen Zhou",
+        "Henrik I. Christensen",
+        "Zhao-Heng Yin"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+      "summary": "LLM agents such as Codex and OpenCode live in the world of software. We extend them into the physical world by giving them a body. An off-the-shelf command-line (CLI) agent can then operate a full humanoid robot: it walks, squats, and uses both hands to finish household tasks, with no robot training and no task-specific code. What makes this possible is Agent2Body, an operating platform between the agent and a whole-",
+      "published": "2026-12-27T01:00:42Z",
+      "updated": "2026-12-27T01:00:42Z",
+      "url": "https://arxiv.org/abs/2612.43096v1",
+      "arxivId": "2612.43096v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yan Gong",
+        "Zheng Chu",
+        "Hari Mohan Pandey",
+        "Jingrui Hou"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+      "summary": "Pre-trained multimodal foundation models excel at visual reasoning and coding, making executable code a natural hardware-agnostic interface for robot control. Yet general pre-training involves no physical robot interaction. Models are rarely trained to map visual observations into closed-loop 3D action trajectories or adapt to execution feedback, leaving a wide distribution gap before physical manipulation. Existing ",
+      "published": "2026-12-26T20:16:44Z",
+      "updated": "2026-12-26T20:16:44Z",
+      "url": "https://arxiv.org/abs/2612.43021v1",
+      "arxivId": "2612.43021v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hengyu Shi",
+        "Cuijie Xu",
+        "Yaqing Sheng",
+        "Junhao Su",
+        "Tianyang Han",
+        "Zheyan Wu"
+      ],
+      "authorCount": 13
     }
   ],
-  "total": 30
+  "total": 45
 }
