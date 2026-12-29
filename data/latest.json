@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:32:47.030Z",
+  "generatedAt": "2026-12-29T09:52:46.971Z",
   "domains": [
     {
       "id": "llm",
@@ -634,6 +634,85 @@
     },
     {
       "domain": "emb",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a mu",
+      "published": "2026-12-28T18:59:09Z",
+      "updated": "2026-12-28T18:59:09Z",
+      "url": "https://arxiv.org/abs/2612.45387v1",
+      "arxivId": "2612.45387v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung",
+        "Sheng-Yu Huang",
+        "Chi-Pin Huang"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade under spatial perturbations. Frontier-model agents incur high API costs and latency. Compact vision-language model (VLM) a",
+      "published": "2026-12-28T18:57:20Z",
+      "updated": "2026-12-28T18:57:20Z",
+      "url": "https://arxiv.org/abs/2612.45377v1",
+      "arxivId": "2612.45377v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Chongyu Fan",
+        "Gaowen Liu",
+        "Ramana Rao Kompella",
+        "Sijia Liu"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation",
+      "summary": "Learning manipulation policies that generalize across objects and environments requires diverse interaction data at scale. Real-world data collection is costly due to the substantial robot time, skilled labor, and repeated scene setup involved. Simulation offers a scalable alternative through the reuse and reconfiguration of virtual environments, but effective policy transfer depends on how well these environments ca",
+      "published": "2026-12-28T18:29:30Z",
+      "updated": "2026-12-28T18:29:30Z",
+      "url": "https://arxiv.org/abs/2612.45318v1",
+      "arxivId": "2612.45318v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yumin Liu",
+        "Zeyu Shen",
+        "Zhiming Sun",
+        "Luyang Tang",
+        "Zijian Wang",
+        "Xu Yan"
+      ],
+      "authorCount": 35
+    },
+    {
+      "domain": "emb",
+      "title": "$η_0$-RL Towards General Embodied Intelligence",
+      "summary": "Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied capability extends a general model alongside its broad intelligence",
+      "published": "2026-12-28T18:29:10Z",
+      "updated": "2026-12-28T18:29:10Z",
+      "url": "https://arxiv.org/abs/2612.45317v1",
+      "arxivId": "2612.45317v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "OpenETA Team"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "emb",
       "title": "Consciousness in the Light of a Theory of Brain Function",
       "summary": "This conceptual article argues that consistency is a central principle of brain function and a bridge between neural activity and consciousness. Drawing on the Cooperative Net Architecture, it describes how mutually supportive neural patterns can stabilize representations, link sensory information across modalities, and connect perception with action and behavioral goals. It proposes that consistency helps explain th",
       "published": "2026-12-28T16:48:39Z",
@@ -855,89 +934,6 @@
         "Gen Li"
       ],
       "authorCount": 34
-    },
-    {
-      "domain": "emb",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inef",
-      "published": "2026-12-28T10:45:10Z",
-      "updated": "2026-12-28T10:45:10Z",
-      "url": "https://arxiv.org/abs/2612.44628v1",
-      "arxivId": "2612.44628v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Jianlei Chang",
-        "Weiyu Guo",
-        "Xiangyu Xu"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
-      "summary": "A robot can finish a task by pushing past a hand. It can also turn on a stove without touching the hand resting on the burner. We introduce RoboNCAP, a simulation protocol that adapts three ideas from automotive safety assessment to manipulation: standardized encounters, paired controls and a rating limited by the weakest area. We ask whether a robot brakes for a hand, resumes work after the hand leaves, and avoids h",
-      "published": "2026-12-28T10:14:20Z",
-      "updated": "2026-12-28T10:14:20Z",
-      "url": "https://arxiv.org/abs/2612.44596v1",
-      "arxivId": "2612.44596v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Hai Yang",
-        "Anqing Jiang",
-        "Wenliang Su",
-        "Han Wang",
-        "Shuo Wang",
-        "Yang Chen"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "emb",
-      "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
-      "summary": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suffer serial decoding bottlenecks, whereas fixed-depth parallel policies spend uniform compute regardless of ambiguity. We present GameLoop, a 1B recurrent VLA controller pairing a weight-shared Loop Transformer with a sche",
-      "published": "2026-12-28T10:13:13Z",
-      "updated": "2026-12-28T10:13:13Z",
-      "url": "https://arxiv.org/abs/2612.44595v1",
-      "arxivId": "2612.44595v1",
-      "categories": [
-        "cs.AI"
-      ],
-      "authors": [
-        "Jiacheng Sui",
-        "Zhongxu Sun",
-        "Zhicheng Liu",
-        "Wenlin Liu",
-        "Ting-Bing Xu",
-        "Huilin Deng"
-      ],
-      "authorCount": 12
-    },
-    {
-      "domain": "emb",
-      "title": "CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
-      "summary": "Human-in-the-Loop Reinforcement Learning (HiL-RL) offers a practical route for adapting Vision-Language-Action (VLA) models through real-world interaction guided by human interventions. Yet effectively leveraging these interventions remains challenging, their corrective signals must first support informative value learning and then be translated into effective updates of the VLA's multi-step flow policy. To address t",
-      "published": "2026-12-28T08:23:53Z",
-      "updated": "2026-12-28T08:23:53Z",
-      "url": "https://arxiv.org/abs/2612.44465v1",
-      "arxivId": "2612.44465v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Guojin Zhong",
-        "Weiyao Zhang",
-        "Xingyao Lin",
-        "Tianyi Lu",
-        "Shengqi Xu",
-        "Ziyi Ye"
-      ],
-      "authorCount": 8
     }
   ],
   "total": 45
