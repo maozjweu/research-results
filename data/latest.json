@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:42:46.995Z",
+  "generatedAt": "2026-12-29T09:32:47.030Z",
   "domains": [
     {
       "id": "llm",
@@ -18,6 +18,230 @@
     }
   ],
   "items": [
+    {
+      "domain": "llm",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can ",
+      "published": "2026-12-28T18:56:44Z",
+      "updated": "2026-12-28T18:56:44Z",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "arxivId": "2612.45376v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Ely Sheikh"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the ",
+      "published": "2026-12-28T18:56:11Z",
+      "updated": "2026-12-28T18:56:11Z",
+      "url": "https://arxiv.org/abs/2612.45373v1",
+      "arxivId": "2612.45373v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yilun Hua",
+        "Yoav Artzi"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawing with the painted surface requires precise alignment, which ",
+      "published": "2026-12-28T18:47:21Z",
+      "updated": "2026-12-28T18:47:21Z",
+      "url": "https://arxiv.org/abs/2612.45350v1",
+      "arxivId": "2612.45350v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Alex Saraev",
+        "John K. Delaney",
+        "Martin C. Fischer",
+        "Shira Faigenbaum-Golovin"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursi",
+      "published": "2026-12-28T18:46:47Z",
+      "updated": "2026-12-28T18:46:47Z",
+      "url": "https://arxiv.org/abs/2612.45349v1",
+      "arxivId": "2612.45349v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Li Weigang",
+        "Felipe Ofugi Hara",
+        "Ana Sofia Schweizer Silvestre",
+        "Jaqueline Vasconcelos Braga",
+        "Claudio Reis Rodrigues",
+        "Wellington Jonathan de Souza Rodrigues"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection ",
+      "published": "2026-12-28T18:43:22Z",
+      "updated": "2026-12-28T18:43:22Z",
+      "url": "https://arxiv.org/abs/2612.45342v1",
+      "arxivId": "2612.45342v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Suyu Zhang",
+        "Pengtao Ma",
+        "Jinlin Yu",
+        "Junhao Feng",
+        "Yakun Hu",
+        "Wanru Zhang"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "llm",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning O",
+      "published": "2026-12-28T18:35:53Z",
+      "updated": "2026-12-28T18:35:53Z",
+      "url": "https://arxiv.org/abs/2612.45335v1",
+      "arxivId": "2612.45335v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Maxwell Nickell",
+        "Zhi Tu",
+        "Jimson Huang",
+        "Tianyi Zhang"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks upstream compatibility. We present FastRSI, a removable closed",
+      "published": "2026-12-28T18:20:44Z",
+      "updated": "2026-12-28T18:20:44Z",
+      "url": "https://arxiv.org/abs/2612.45300v1",
+      "arxivId": "2612.45300v1",
+      "categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.OS",
+        "cs.PF"
+      ],
+      "authors": [
+        "Yifei Wu",
+        "Luping Wang",
+        "Jiyu Luo",
+        "Weigao Chen",
+        "Haoran Geng",
+        "Wenchao Wu"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "llm",
+      "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+      "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilization, where the model uses the retrieved memories to respond, has received far less attention. We show that having the ri",
+      "published": "2026-12-28T18:14:40Z",
+      "updated": "2026-12-28T18:14:40Z",
+      "url": "https://arxiv.org/abs/2612.45291v1",
+      "arxivId": "2612.45291v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Ivaxi Sheth",
+        "Padmanabh Pande",
+        "Diana Maria Avram",
+        "Hugo D Lopes",
+        "Mugurel-Ionut Andreica"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Extracting a Bit More from Microscaling Formats",
+      "summary": "LLM serving can benefit from low-precision data formats that reduce memory requirements and accelerate computation, but reducing precision can degrade model quality. To maintain model quality while capturing these benefits, we introduce MXpand(4,6), a weight format that expands the choice of codewords while preserving compact storage and native low-precision execution. The design capitalizes on two opportunities: the",
+      "published": "2026-12-28T18:04:44Z",
+      "updated": "2026-12-28T18:04:44Z",
+      "url": "https://arxiv.org/abs/2612.45276v1",
+      "arxivId": "2612.45276v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Ian Colbert",
+        "Ryan Swann",
+        "Vage Egiazarian",
+        "Erik Schultheis",
+        "Alireza Khodamoradi",
+        "Nicholas J. Fraser"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+      "summary": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a Sinhala corpus using a compute-aware sizing heuristic. We compare it, under a matched protocol, with SinLlama, a continually pretrained Llama-3-8B adaptation for Sinhala, on the three text-classificat",
+      "published": "2026-12-28T17:58:45Z",
+      "updated": "2026-12-28T17:58:45Z",
+      "url": "https://arxiv.org/abs/2612.45263v1",
+      "arxivId": "2612.45263v1",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "authors": [
+        "Chamara Vishwajith",
+        "Kalupahana Liyanage Kushan Sudheera",
+        "Dineth Jayakody"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+      "summary": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods unstable or computati",
+      "published": "2026-12-28T17:47:34Z",
+      "updated": "2026-12-28T17:47:34Z",
+      "url": "https://arxiv.org/abs/2612.45238v1",
+      "arxivId": "2612.45238v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yijia Fan",
+        "Jing Yang",
+        "Mingyu Liu",
+        "Kaitong Cai",
+        "Jian Wang",
+        "Keze Wang"
+      ],
+      "authorCount": 7
+    },
     {
       "domain": "llm",
       "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
@@ -93,229 +317,6 @@
         "Aitor Soroa"
       ],
       "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
-      "summary": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only o",
-      "published": "2026-12-28T15:37:26Z",
-      "updated": "2026-12-28T15:37:26Z",
-      "url": "https://arxiv.org/abs/2612.45023v1",
-      "arxivId": "2612.45023v1",
-      "categories": [
-        "cs.CR",
-        "cs.LG"
-      ],
-      "authors": [
-        "Shi Tang",
-        "Zirui Chen",
-        "Jiaqi Zheng",
-        "Xiaoyang Dong"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-      "summary": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the program's performanc",
-      "published": "2026-12-28T15:23:02Z",
-      "updated": "2026-12-28T15:23:02Z",
-      "url": "https://arxiv.org/abs/2612.45002v1",
-      "arxivId": "2612.45002v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Daisuke Kikuta"
-      ],
-      "authorCount": 1
-    },
-    {
-      "domain": "llm",
-      "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
-      "summary": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match t",
-      "published": "2026-12-28T15:02:17Z",
-      "updated": "2026-12-28T15:02:17Z",
-      "url": "https://arxiv.org/abs/2612.44975v1",
-      "arxivId": "2612.44975v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "stat.AP",
-        "stat.ML"
-      ],
-      "authors": [
-        "Yu-Shiou Willy Lin",
-        "Kaizheng Wang",
-        "Yaqi Duan",
-        "Garud Iyengar"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
-      "summary": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its",
-      "published": "2026-12-28T14:39:20Z",
-      "updated": "2026-12-28T14:39:20Z",
-      "url": "https://arxiv.org/abs/2612.44934v1",
-      "arxivId": "2612.44934v1",
-      "categories": [
-        "cs.LG",
-        "cs.CV",
-        "physics.med-ph"
-      ],
-      "authors": [
-        "Giuseppe Antonio Motisi",
-        "Gianmarco Tiddia",
-        "Francesca Lizzi",
-        "Francesca Mainas",
-        "Sara Calderoni",
-        "Alessandra Retico"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
-      "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes",
-      "published": "2026-12-28T14:28:35Z",
-      "updated": "2026-12-28T14:28:35Z",
-      "url": "https://arxiv.org/abs/2612.44916v1",
-      "arxivId": "2612.44916v1",
-      "categories": [
-        "cs.OS",
-        "cs.CL",
-        "cs.DC",
-        "cs.LG"
-      ],
-      "authors": [
-        "Arya Raeesi",
-        "Isak Olav Sjøberg",
-        "Einar Nævdal"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
-      "summary": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key quantizer that represents each key as two sign vectors plus packed scalar gains in fixed randomized-DCT bases (2.125 bits/element at head dimen",
-      "published": "2026-12-28T14:27:55Z",
-      "updated": "2026-12-28T14:27:55Z",
-      "url": "https://arxiv.org/abs/2612.44913v1",
-      "arxivId": "2612.44913v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Talgat Daulbaev",
-        "Ivan Oseledets"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "Implicit Thompson Sampling via Imagined Rewards",
-      "summary": "Thompson sampling (TS) is an efficient algorithm for addressing the exploration-exploitation trade-off in sequential decision-making. However, its application to modern auto-regressive predictive models (e.g., LLMs and TabPFN) is limited, since it requires sampling from the posterior of an \\emph{explicit} Bayesian model. To address this challenge, we propose Imagined Reward Thompson Sampling (IRTS) as a family of TS-",
-      "published": "2026-12-28T14:25:07Z",
-      "updated": "2026-12-28T14:25:07Z",
-      "url": "https://arxiv.org/abs/2612.44909v1",
-      "arxivId": "2612.44909v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Filippo Valdettaro",
-        "I. Shavindra Jayasekera",
-        "Kelly W. Zhang",
-        "A. Aldo Faisal",
-        "Yingzhen Li"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
-      "summary": "Modern learning systems are often trained in controlled or simulated environments but deployed under shifting real-world conditions, creating a persistent training--deployment gap. Online Test-Time Adaptation (OTTA) addresses this gap by updating models from unlabeled target data, yet existing methods mainly focus on how to adapt while largely fixing where updates occur. We introduce Sparse Delta Learning (SDL), whic",
-      "published": "2026-12-28T14:14:03Z",
-      "updated": "2026-12-28T14:14:03Z",
-      "url": "https://arxiv.org/abs/2612.44892v1",
-      "arxivId": "2612.44892v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Yachen Gao",
-        "Kengyi Wang",
-        "Wenxiao Wu",
-        "Yanwei Fu",
-        "Xinwei Sun"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
-      "summary": "Adaptive test-time scaling allocates extra compute only under large language model (LLM) uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus. ",
-      "published": "2026-12-28T14:07:20Z",
-      "updated": "2026-12-28T14:07:20Z",
-      "url": "https://arxiv.org/abs/2612.44885v1",
-      "arxivId": "2612.44885v1",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Jiahao Yuan",
-        "Ziyang Wang",
-        "Chunhang Zheng",
-        "Jinyang Wu",
-        "Siyu Yan",
-        "Xinglin Wang"
-      ],
-      "authorCount": 10
-    },
-    {
-      "domain": "llm",
-      "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
-      "summary": "Organizational contexts for large language model agents span heterogeneous sources, intricate role and access structures, and multi-domain tasks, yet existing long-context methods treat context as flat token sequences and overlook how organizational and task structure shape performance and cost. To study this systematically, we build OrgGrid, a controlled benchmark covering 84 organizational worlds, 2,688 tasks, and ",
-      "published": "2026-12-28T14:01:24Z",
-      "updated": "2026-12-28T14:01:24Z",
-      "url": "https://arxiv.org/abs/2612.44876v1",
-      "arxivId": "2612.44876v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "authors": [
-        "Yuzhou Chen",
-        "Yifan Zhu",
-        "Yan Wang",
-        "Yu Mi",
-        "Xuekun Zhang",
-        "Runze Jiang"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "llm",
-      "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
-      "summary": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly reproducible. To addre",
-      "published": "2026-12-28T13:54:41Z",
-      "updated": "2026-12-28T13:54:41Z",
-      "url": "https://arxiv.org/abs/2612.44868v1",
-      "arxivId": "2612.44868v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Mikhail Seleznyov",
-        "Gleb Knyshev",
-        "Elena Tutubalina"
-      ],
-      "authorCount": 3
     },
     {
       "domain": "ad",
