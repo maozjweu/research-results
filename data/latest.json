@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:32:46.909Z",
+  "generatedAt": "2026-12-29T08:22:46.907Z",
   "domains": [
     {
       "id": "llm",
@@ -20,298 +20,363 @@
   "items": [
     {
       "domain": "llm",
-      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-      "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) pro",
-      "published": "2026-12-28T11:33:29Z",
-      "updated": "2026-12-28T11:33:29Z",
-      "url": "https://arxiv.org/abs/2612.44685v1",
-      "arxivId": "2612.44685v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Jiarun Liu",
-        "Yutang Ge",
-        "Xueqing Chen",
-        "Changhao Nai",
-        "Boxiao Wang",
-        "Zhaoran Feng"
-      ],
-      "authorCount": 31
-    },
-    {
-      "domain": "llm",
-      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-      "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and Greek-English code-switching. We evaluate eight open-weight sy",
-      "published": "2026-12-28T11:27:08Z",
-      "updated": "2026-12-28T11:27:08Z",
-      "url": "https://arxiv.org/abs/2612.44674v1",
-      "arxivId": "2612.44674v1",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Georgios Syllas",
-        "Kosmas Kritsis",
-        "Georgios Paraskevopoulos",
-        "Vassilis Katsouros"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
-      "summary": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile loss by 2.75% without",
-      "published": "2026-12-28T11:05:53Z",
-      "updated": "2026-12-28T11:05:53Z",
-      "url": "https://arxiv.org/abs/2612.44650v1",
-      "arxivId": "2612.44650v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Lilian Xu",
-        "Bertrand Hassani"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
-      "summary": "We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival without changing predicte",
-      "published": "2026-12-28T11:02:20Z",
-      "updated": "2026-12-28T11:02:20Z",
-      "url": "https://arxiv.org/abs/2612.44648v1",
-      "arxivId": "2612.44648v1",
-      "categories": [
-        "cs.MA",
-        "cs.LG"
-      ],
-      "authors": [
-        "Hadi Fares",
-        "Ammar Mohanna"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
-      "summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely on static datasets, which may fail to capture the model's most quantization-sensitive features. In this work, we propose Quantization-guided Relative Prompt Evolution (QRPE), a training-free framework that synthesizes cal",
-      "published": "2026-12-28T10:07:07Z",
-      "updated": "2026-12-28T10:07:07Z",
-      "url": "https://arxiv.org/abs/2612.44586v1",
-      "arxivId": "2612.44586v1",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Haiyang Xiao",
-        "Weiqing Li",
-        "Guohua Liu",
-        "Yuewei Zhang"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
-      "summary": "In reinforcement learning for language models, a sampler and a trainer can agree on the probability of every token in a response yet produce different policy gradients. We show how this discrepancy arises when the same output gradient propagates through different intermediate states. We introduce sparse activation replay with straight-through estimation (Sparse A-STE), which lets the trainer reuse selected sampler st",
-      "published": "2026-12-28T10:04:07Z",
-      "updated": "2026-12-28T10:04:07Z",
-      "url": "https://arxiv.org/abs/2612.44577v1",
-      "arxivId": "2612.44577v1",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Yan Bai",
-        "Lingrui Mei",
-        "Simiao Zhang"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Limited Relative Precision in Time Series Foundation Models: A Diagnosis on Nearly Deterministic Series",
-      "summary": "The easiest series to forecast should be those that are almost completely determined by their past. We show that the neural forecasters we tested fail on exactly these series: on simulated autoregressive series of this kind, the avoidable error is larger than the noise itself in 50-95% of the forecasts of 18 public foundation models and in 24% of the forecasts of transformers that we trained on autoregressive process",
-      "published": "2026-12-28T09:31:18Z",
-      "updated": "2026-12-28T09:31:18Z",
-      "url": "https://arxiv.org/abs/2612.44540v1",
-      "arxivId": "2612.44540v1",
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "authors": [
-        "Yusuf Talha Başak",
-        "Yusuf Faruk Güldemir",
-        "Yousef Alkhanafseh",
-        "Ahmad Burak Ercan"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
-      "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking refiners do little for downstream use, while those that target downstream use depend on external queri",
-      "published": "2026-12-28T09:27:25Z",
-      "updated": "2026-12-28T09:27:25Z",
-      "url": "https://arxiv.org/abs/2612.44536v1",
-      "arxivId": "2612.44536v1",
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (85.0%), followed by ",
+      "published": "2026-12-28T17:36:06Z",
+      "updated": "2026-12-28T17:36:06Z",
+      "url": "https://arxiv.org/abs/2612.45210v1",
+      "arxivId": "2612.45210v1",
       "categories": [
         "cs.CL",
-        "cs.AI"
+        "cs.LG"
       ],
       "authors": [
-        "Yang Wei",
-        "Haoyu Huang",
-        "Yisen Gao",
-        "Jiaxin Bai",
-        "Yangqiu Song"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
-      "summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three prompting methods. We ran",
-      "published": "2026-12-28T09:18:17Z",
-      "updated": "2026-12-28T09:18:17Z",
-      "url": "https://arxiv.org/abs/2612.44534v1",
-      "arxivId": "2612.44534v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Hamed Razavi"
+        "Raviraj Joshi"
       ],
       "authorCount": 1
     },
     {
       "domain": "llm",
-      "title": "FAME: Factorized Astronomical Multimodal Embeddings",
-      "summary": "Stellar astrophysics observes the same stars through instruments with vastly different noise, resolution and coverage, and some key properties, like stellar age, are measured by none of them alone. We present FAME, a foundation model for stellar astrophysics that combines seven modalities from six large-scale surveys via pretrained modality-specific encoders and a small alignment module. Its latent space is factorize",
-      "published": "2026-12-28T09:07:55Z",
-      "updated": "2026-12-28T09:07:55Z",
-      "url": "https://arxiv.org/abs/2612.44525v1",
-      "arxivId": "2612.44525v1",
+      "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
+      "summary": "Isolated sign language recognition (ISLR) maps a single-sign video to a closed-vocabulary gloss. Strong RGB recognisers rely on web corpora of hundreds to thousands of hours, motivating skeleton inputs. We show that far less pretraining suffices for an RGB-only model with a carefully designed loss. Our baseline, VISOR (VIdeo ISOlated-sign Recogniser), is a Hiera-B video transformer fine-tuned from Kinetics-400; Super",
+      "published": "2026-12-28T16:54:25Z",
+      "updated": "2026-12-28T16:54:25Z",
+      "url": "https://arxiv.org/abs/2612.45140v1",
+      "arxivId": "2612.45140v1",
       "categories": [
-        "cs.LG",
-        "astro-ph.IM"
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
       ],
       "authors": [
-        "Ilay Kamai",
-        "Hagai B. Perets",
-        "Alex M. Bronstein"
+        "Wiktor Barańczyk",
+        "Paweł Kapusta",
+        "Piotr Duch"
       ],
       "authorCount": 3
     },
     {
       "domain": "llm",
-      "title": "Retrieval as a Local Gradient Step for Language Models",
-      "summary": "Large language models lack knowledge of text written after their pretraining cutoff. Continued pretraining (CPT) learns the new text but degrades unrelated domains, while retrieval keeps the weights frozen but can hurt text that the datastore does not cover. Building on the duality between one gradient step on a linear layer and a key-value lookup over the training tokens, we show that local lookups gain 3-5x more th",
-      "published": "2026-12-28T09:05:06Z",
-      "updated": "2026-12-28T09:05:06Z",
-      "url": "https://arxiv.org/abs/2612.44519v1",
-      "arxivId": "2612.44519v1",
+      "title": "Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders",
+      "summary": "In automated English essay scoring, quadratic weighted kappa (QWK) with human scores remains the de facto standard for large language model (LLM) graders. However, QWK on unmodified essays does not reveal whether irrelevant text can inflate scores. Building on prior two-sided behavioral testing, we introduce the Construct Validity Margin (CVM), which compares score inflation from irrelevant edits against score drops ",
+      "published": "2026-12-28T16:18:22Z",
+      "updated": "2026-12-28T16:18:22Z",
+      "url": "https://arxiv.org/abs/2612.45094v1",
+      "arxivId": "2612.45094v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Jiaxin Bai",
-        "Hongjun Xu",
-        "Jiaxuan Xiong",
-        "Haoyu Huang",
-        "Yisen Gao",
-        "Yufei Li"
+        "Yaoshuo Wu",
+        "Haiqin Yang",
+        "Zhong Ming"
       ],
-      "authorCount": 14
+      "authorCount": 3
     },
     {
       "domain": "llm",
-      "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
-      "summary": "On-device large language model (LLM) inference enables low-latency and privacy-preserving computation but faces challenges from limited memory capacity and bandwidth. While quantization can fit a model into limited memory, it degrades accuracy at low bit widths. To recover the loss, existing compensation methods keep residuals alongside the quantized weights or fetch them from the host memory of a discrete-GPU system",
-      "published": "2026-12-28T08:56:12Z",
-      "updated": "2026-12-28T08:56:12Z",
-      "url": "https://arxiv.org/abs/2612.44512v1",
-      "arxivId": "2612.44512v1",
-      "categories": [
-        "cs.LG",
-        "cs.AR"
-      ],
-      "authors": [
-        "Seong Hoon Seo",
-        "Donghyun Lee",
-        "Geonha Lee",
-        "Hojoon Kim",
-        "Yeonhong Park",
-        "Jae W. Lee"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "RespExBench: From User Behavior to Response Experience Evaluation",
-      "summary": "Evaluations of large language models primarily measure correctness and task completion, with limited coverage of how users experience their responses. In everyday deployment, however, response experience directly shapes reading efficiency, user trust, and long-term retention. We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions ",
-      "published": "2026-12-28T08:53:46Z",
-      "updated": "2026-12-28T08:53:46Z",
-      "url": "https://arxiv.org/abs/2612.44511v1",
-      "arxivId": "2612.44511v1",
+      "title": "Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods",
+      "summary": "Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge. Previous work has either studied merging alone or restricted itself to parameter-efficient training of small models evaluated only on benchmarks. Inste",
+      "published": "2026-12-28T15:44:00Z",
+      "updated": "2026-12-28T15:44:00Z",
+      "url": "https://arxiv.org/abs/2612.45034v1",
+      "arxivId": "2612.45034v1",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Jingcheng Xie",
-        "Xiaoyu Liu",
-        "Hongzhan Chen",
-        "Yaozong Shen",
-        "Linjie Mu",
-        "Haosheng Zou"
+        "Oscar Sainz",
+        "Julen Etxaniz",
+        "Joseba Fernandez de Landa",
+        "Lukas Arana",
+        "Ekhi Azurmendi",
+        "Aitor Soroa"
       ],
-      "authorCount": 9
+      "authorCount": 7
     },
     {
       "domain": "llm",
-      "title": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
-      "summary": "Classifier-Free Guidance (CFG) is standard in Diffusion Transformers, yet running conditional and unconditional passes doubles compute. Prior alternatives rely on guided teachers, modified losses, or multi-block adapters. We show that one linear layer can eliminate CFG on a frozen backbone under its original denoising mean squared error (MSE) loss. Even when unguided samples appear blurry, pre-trained models encode s",
-      "published": "2026-12-28T08:52:30Z",
-      "updated": "2026-12-28T08:52:30Z",
-      "url": "https://arxiv.org/abs/2612.44509v1",
-      "arxivId": "2612.44509v1",
+      "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+      "summary": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only o",
+      "published": "2026-12-28T15:37:26Z",
+      "updated": "2026-12-28T15:37:26Z",
+      "url": "https://arxiv.org/abs/2612.45023v1",
+      "arxivId": "2612.45023v1",
       "categories": [
-        "cs.CV",
+        "cs.CR",
         "cs.LG"
       ],
       "authors": [
-        "Bocheng Li",
-        "Linli Xu"
+        "Shi Tang",
+        "Zirui Chen",
+        "Jiaqi Zheng",
+        "Xiaoyang Dong"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+      "summary": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the program's performanc",
+      "published": "2026-12-28T15:23:02Z",
+      "updated": "2026-12-28T15:23:02Z",
+      "url": "https://arxiv.org/abs/2612.45002v1",
+      "arxivId": "2612.45002v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Daisuke Kikuta"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+      "summary": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match t",
+      "published": "2026-12-28T15:02:17Z",
+      "updated": "2026-12-28T15:02:17Z",
+      "url": "https://arxiv.org/abs/2612.44975v1",
+      "arxivId": "2612.44975v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "stat.AP",
+        "stat.ML"
+      ],
+      "authors": [
+        "Yu-Shiou Willy Lin",
+        "Kaizheng Wang",
+        "Yaqi Duan",
+        "Garud Iyengar"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+      "summary": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its",
+      "published": "2026-12-28T14:39:20Z",
+      "updated": "2026-12-28T14:39:20Z",
+      "url": "https://arxiv.org/abs/2612.44934v1",
+      "arxivId": "2612.44934v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "physics.med-ph"
+      ],
+      "authors": [
+        "Giuseppe Antonio Motisi",
+        "Gianmarco Tiddia",
+        "Francesca Lizzi",
+        "Francesca Mainas",
+        "Sara Calderoni",
+        "Alessandra Retico"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes",
+      "published": "2026-12-28T14:28:35Z",
+      "updated": "2026-12-28T14:28:35Z",
+      "url": "https://arxiv.org/abs/2612.44916v1",
+      "arxivId": "2612.44916v1",
+      "categories": [
+        "cs.OS",
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Arya Raeesi",
+        "Isak Olav Sjøberg",
+        "Einar Nævdal"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
+      "summary": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key quantizer that represents each key as two sign vectors plus packed scalar gains in fixed randomized-DCT bases (2.125 bits/element at head dimen",
+      "published": "2026-12-28T14:27:55Z",
+      "updated": "2026-12-28T14:27:55Z",
+      "url": "https://arxiv.org/abs/2612.44913v1",
+      "arxivId": "2612.44913v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Talgat Daulbaev",
+        "Ivan Oseledets"
       ],
       "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection",
-      "summary": "The rapid development of large language models (LLMs) has raised widespread concerns about their potential misuse, making reliable discrimination between AI-generated and human-written text a pressing challenge. Existing methods output only a classification label, lacking user-friendly explanations and failing to leverage the reasoning capabilities of LLMs. LLM-as-a-Judge approaches deliver promising results, but the",
-      "published": "2026-12-28T08:46:38Z",
-      "updated": "2026-12-28T08:46:38Z",
-      "url": "https://arxiv.org/abs/2612.44501v1",
-      "arxivId": "2612.44501v1",
+      "title": "Implicit Thompson Sampling via Imagined Rewards",
+      "summary": "Thompson sampling (TS) is an efficient algorithm for addressing the exploration-exploitation trade-off in sequential decision-making. However, its application to modern auto-regressive predictive models (e.g., LLMs and TabPFN) is limited, since it requires sampling from the posterior of an \\emph{explicit} Bayesian model. To address this challenge, we propose Imagined Reward Thompson Sampling (IRTS) as a family of TS-",
+      "published": "2026-12-28T14:25:07Z",
+      "updated": "2026-12-28T14:25:07Z",
+      "url": "https://arxiv.org/abs/2612.44909v1",
+      "arxivId": "2612.44909v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Filippo Valdettaro",
+        "I. Shavindra Jayasekera",
+        "Kelly W. Zhang",
+        "A. Aldo Faisal",
+        "Yingzhen Li"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Learning Where to Adapt: Sparse Delta Learning for Online Test-Time Adaptation",
+      "summary": "Modern learning systems are often trained in controlled or simulated environments but deployed under shifting real-world conditions, creating a persistent training--deployment gap. Online Test-Time Adaptation (OTTA) addresses this gap by updating models from unlabeled target data, yet existing methods mainly focus on how to adapt while largely fixing where updates occur. We introduce Sparse Delta Learning (SDL), whic",
+      "published": "2026-12-28T14:14:03Z",
+      "updated": "2026-12-28T14:14:03Z",
+      "url": "https://arxiv.org/abs/2612.44892v1",
+      "arxivId": "2612.44892v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Yachen Gao",
+        "Kengyi Wang",
+        "Wenxiao Wu",
+        "Yanwei Fu",
+        "Xinwei Sun"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+      "summary": "Adaptive test-time scaling allocates extra compute only under large language model (LLM) uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus. ",
+      "published": "2026-12-28T14:07:20Z",
+      "updated": "2026-12-28T14:07:20Z",
+      "url": "https://arxiv.org/abs/2612.44885v1",
+      "arxivId": "2612.44885v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Jiahao Yuan",
+        "Ziyang Wang",
+        "Chunhang Zheng",
+        "Jinyang Wu",
+        "Siyu Yan",
+        "Xinglin Wang"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "llm",
+      "title": "OrgLaw: Bridging Organizational Topology and Context Representation via Scaling Laws",
+      "summary": "Organizational contexts for large language model agents span heterogeneous sources, intricate role and access structures, and multi-domain tasks, yet existing long-context methods treat context as flat token sequences and overlook how organizational and task structure shape performance and cost. To study this systematically, we build OrgGrid, a controlled benchmark covering 84 organizational worlds, 2,688 tasks, and ",
+      "published": "2026-12-28T14:01:24Z",
+      "updated": "2026-12-28T14:01:24Z",
+      "url": "https://arxiv.org/abs/2612.44876v1",
+      "arxivId": "2612.44876v1",
       "categories": [
         "cs.CL",
         "cs.AI"
       ],
       "authors": [
-        "Kailin Huang",
-        "Junxi Wu",
-        "Bin Chen",
-        "Hao Wu",
-        "Shu-Tao Xia"
+        "Yuzhou Chen",
+        "Yifan Zhu",
+        "Yan Wang",
+        "Yu Mi",
+        "Xuekun Zhang",
+        "Runze Jiang"
       ],
-      "authorCount": 5
+      "authorCount": 11
+    },
+    {
+      "domain": "llm",
+      "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+      "summary": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly reproducible. To addre",
+      "published": "2026-12-28T13:54:41Z",
+      "updated": "2026-12-28T13:54:41Z",
+      "url": "https://arxiv.org/abs/2612.44868v1",
+      "arxivId": "2612.44868v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Mikhail Seleznyov",
+        "Gleb Knyshev",
+        "Elena Tutubalina"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
+      "summary": "End-to-end autonomous driving requires compact representations that preserve planning-relevant spatial and temporal context. Recent ViT-based E2E planners often introduce trajectory queries only after visual feature extraction, which limits the interaction between planning intent and visual representation learning during encoding. In compact-token variants, scene tokens typically receive auxiliary supervision without",
+      "published": "2026-12-28T16:08:21Z",
+      "updated": "2026-12-28T16:08:21Z",
+      "url": "https://arxiv.org/abs/2612.45081v1",
+      "arxivId": "2612.45081v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Cheng Chi",
+        "Yun Wang",
+        "Kaixin Xiong",
+        "Jiayi Guan",
+        "Zhenxin Zhu",
+        "Guang Chen"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "ad",
+      "title": "Learning to Drive from the Future, Planning Trajectories in One Forward Pass",
+      "summary": "World-action models (WAMs) enrich autonomous-driving policies with future-state supervision, yet it remains unclear which future representations best support action learning and whether their benefits require future rollout or iterative action generation. We introduce JEWAM, a Joint-Embedding World-Action Model for joint future-state and action learning, and use this framework to evaluate different visual representat",
+      "published": "2026-12-28T15:25:48Z",
+      "updated": "2026-12-28T15:25:48Z",
+      "url": "https://arxiv.org/abs/2612.45006v1",
+      "arxivId": "2612.45006v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Chengrui Dong",
+        "Qi Xu",
+        "Peidong Liu"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "ad",
+      "title": "RePairDrive: Contrastive Supervision from Generator Failures for Safer Trajectory Proposals in End-to-End Driving",
+      "summary": "Selection-based planners have become a leading paradigm in end-to-end driving: a Generator produces multiple trajectory proposals, and a Scorer evaluates them to select one for execution. However, as long as unsafe proposals remain in the proposal set, a scoring error can lead the planner to choose an unsafe one. To address this problem, we propose RePairDrive, a contrastive post-training framework that reduces safet",
+      "published": "2026-12-28T13:18:25Z",
+      "updated": "2026-12-28T13:18:25Z",
+      "url": "https://arxiv.org/abs/2612.44827v1",
+      "arxivId": "2612.44827v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Mingyu Kim",
+        "Joonhee Lim",
+        "Dogun Kim",
+        "Junseong Kwak",
+        "Yongjae Lee",
+        "Seonmyeong Lee"
+      ],
+      "authorCount": 7
     },
     {
       "domain": "ad",
@@ -565,71 +630,6 @@
         "Chenglu Wen"
       ],
       "authorCount": 7
-    },
-    {
-      "domain": "ad",
-      "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
-      "summary": "Control algorithms for autonomous vehicles are often designed assuming instantaneous computation, while processor architectures are typically evaluated on generic workloads. When a controller runs on constrained embedded hardware, the computation time may exceed the sampling period, causing deadline misses that degrade performance and can compromise safety. We present a co-simulation framework that couples SHARC (Sim",
-      "published": "2026-12-25T00:57:28Z",
-      "updated": "2026-12-25T00:57:28Z",
-      "url": "https://arxiv.org/abs/2612.41626v1",
-      "arxivId": "2612.41626v1",
-      "categories": [
-        "cs.RO",
-        "cs.AR",
-        "eess.SY"
-      ],
-      "authors": [
-        "Yasin Sonmez",
-        "Shengmin Liu",
-        "Tyler Brady",
-        "Yash Mathur",
-        "Malavikha Sudarshan",
-        "Murat Arcak"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models",
-      "summary": "Video-generation-based world-action models (WAMs) extend pretrained video generators to autonomous driving by jointly predicting future scenes and ego trajectories. However, inaccurate imagined futures can mislead trajectory generation, while repeated rajectory samples for the same scene vary substantially in driving quality. We propose ReSightDrive, an end-to-end driving system integrating an efficient world-action ",
-      "published": "2026-12-24T13:15:02Z",
-      "updated": "2026-12-24T13:15:02Z",
-      "url": "https://arxiv.org/abs/2612.43213v1",
-      "arxivId": "2612.43213v1",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Yuhao Su",
-        "Boyang Jia",
-        "Wanjun Du",
-        "Jiawei Pan",
-        "Yang Li",
-        "Shunli Zhang"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "Applications of world models in autonomous driving",
-      "summary": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these applications vary considerably. A simulated driving sequence may provide useful training data yet offer little insight into how surrounding traffic would respond to an alternative manoeuvre. In this Review, we examine driving ",
-      "published": "2026-12-24T12:18:03Z",
-      "updated": "2026-12-24T12:18:03Z",
-      "url": "https://arxiv.org/abs/2612.40879v1",
-      "arxivId": "2612.40879v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Zhengxian Chen",
-        "Pengyi Xiao",
-        "Boqi Li",
-        "Jiwei Yang",
-        "Lechen Hu",
-        "Wenfeng Guo"
-      ],
-      "authorCount": 13
     },
     {
       "domain": "emb",
