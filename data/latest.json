@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-30T03:02:45.329Z",
+  "generatedAt": "2026-12-30T03:12:45.262Z",
   "domains": [
     {
       "id": "llm",
       "name": "大模型 (LLM)",
-      "count": 0,
-      "error": "arxiv llm status 429"
+      "count": 15
     },
     {
       "id": "ad",
@@ -19,6 +18,310 @@
     }
   ],
   "items": [
+    {
+      "domain": "llm",
+      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes the drafter difficult to reuse when the target changes. LoRA adaptation shifts these features, and replacing the target",
+      "published": "2026-12-29T11:48:28Z",
+      "updated": "2026-12-29T11:48:28Z",
+      "url": "https://arxiv.org/abs/2612.46444v1",
+      "arxivId": "2612.46444v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "authors": [
+        "Aryama V Murthy",
+        "Yashas Kotre",
+        "Mukund Hebbar",
+        "Maneesh Kumar Singh",
+        "Priyesh Shukla"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "summary": "How should the initialization, learning rate, and other hyperparameters of a neural network scale with its width, depth, context length, or batch size? Existing answers have each been derived for a specific architecture, optimizer, and scaling axis, as in $μ$P for width, Depth-$μ$P and CompleteP for depth, and SDE models of stochastic gradient training for batch size. We show that these rules follow from a single pri",
+      "published": "2026-12-29T11:40:27Z",
+      "updated": "2026-12-29T11:40:27Z",
+      "url": "https://arxiv.org/abs/2612.46437v1",
+      "arxivId": "2612.46437v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "authors": [
+        "Shikai Qiu",
+        "Martin Marek",
+        "Zixi Chen",
+        "Andres Potapczynski",
+        "Andrew Gordon Wilson"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models. We present SPOF-Bench, an open deterministic underwriting benchmark over hidden two- and three-hop vendor gr",
+      "published": "2026-12-29T11:16:52Z",
+      "updated": "2026-12-29T11:16:52Z",
+      "url": "https://arxiv.org/abs/2612.46406v1",
+      "arxivId": "2612.46406v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zidan Zhu"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+      "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitizer removes both, the ",
+      "published": "2026-12-29T11:05:28Z",
+      "updated": "2026-12-29T11:05:28Z",
+      "url": "https://arxiv.org/abs/2612.46389v1",
+      "arxivId": "2612.46389v1",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Weixian Deng",
+        "Zhiwei Xu",
+        "Xiaolin Peng",
+        "Tian Qiu",
+        "Jiabao Gao",
+        "Zirui Li"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
+      "summary": "Agents that act through external tools draft replies from tool results, and a reply can state something the result does not support. Decision models, which return a probability for a typed question instead of generating text, can validate every such reply at a fraction of the cost and latency of an LLM judge. On raw tool results, however, they are markedly less accurate: on a 200-case comparison a decision model dete",
+      "published": "2026-12-29T10:25:08Z",
+      "updated": "2026-12-29T10:25:08Z",
+      "url": "https://arxiv.org/abs/2612.46346v1",
+      "arxivId": "2612.46346v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Kofoworola David-Okesola"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "summary": "Downstream adaptation of electroencephalography (EEG) foundation models typically relies on final-layer representations, whereas directly fusing hierarchical features may introduce redundant or task-irrelevant information. To address this limitation, this study proposes cross-layer adaptive residual enhancement (CLARE), which extracts candidate complementary information through cross-layer prediction and selectively ",
+      "published": "2026-12-29T09:53:57Z",
+      "updated": "2026-12-29T09:53:57Z",
+      "url": "https://arxiv.org/abs/2612.46309v1",
+      "arxivId": "2612.46309v1",
+      "categories": [
+        "cs.LG",
+        "cs.HC"
+      ],
+      "authors": [
+        "Chenchao Yu",
+        "Yanbo Meng",
+        "Zhouyang Xu",
+        "Yulong Liu",
+        "Yonghao Song",
+        "Ge Rong"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "llm",
+      "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+      "summary": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Sp",
+      "published": "2026-12-29T09:51:17Z",
+      "updated": "2026-12-29T09:51:17Z",
+      "url": "https://arxiv.org/abs/2612.46307v1",
+      "arxivId": "2612.46307v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Siddhant Ujjain",
+        "Vaibhav Kagathara",
+        "Pooja Singh",
+        "Tapan Gandhi",
+        "Sandeep Kumar"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Rate, class, and a pinned token: an exact stability threshold in the attention flow",
+      "summary": "In the particle model of a transformer with an identity value map, tokens on a sphere are pulled toward their attention-weighted average and, in three or more dimensions, every clustered state except a single cluster is unstable; sharper attention only lengthens its life. We add the smallest structure that changes this: a pinned token, which pulls and is not pulled. For two opposite labels, each held by $m$ pinned to",
+      "published": "2026-12-29T09:17:59Z",
+      "updated": "2026-12-29T09:17:59Z",
+      "url": "https://arxiv.org/abs/2612.46267v1",
+      "arxivId": "2612.46267v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Ron Yellin Bergovoy",
+        "Yaniv David",
+        "Doron Gower"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+      "summary": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose",
+      "published": "2026-12-29T09:08:49Z",
+      "updated": "2026-12-29T09:08:49Z",
+      "url": "https://arxiv.org/abs/2612.46254v1",
+      "arxivId": "2612.46254v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhikai Jia",
+        "Qiufen Xia"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback",
+      "summary": "Many learning-based lens design methods predict complete starting prescriptions in one pass from target specifications without incorporating the evolving optical state during construction. However, each optical surface changes ray propagation and shapes downstream design decisions, limiting open-loop prediction when upstream surfaces change or packaging constraints tighten. To address this, we propose SurfaceGen, a p",
+      "published": "2026-12-29T08:31:11Z",
+      "updated": "2026-12-29T08:31:11Z",
+      "url": "https://arxiv.org/abs/2612.46196v1",
+      "arxivId": "2612.46196v1",
+      "categories": [
+        "physics.optics",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yanghan Zhou",
+        "Weijian Hu",
+        "Xiaolong Qian",
+        "Yao Gao",
+        "Kaiwei Wang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+      "summary": "Why can language models without chain of thought (CoT) solve difficult arithmetic in isolation yet stall when composing it serially? Prior work attributed this reversal blocking to exact arithmetic circuits concentrating near output layers. Across 37 models and 143 operators, we decompose single-forward-pass serial computation into single execution (solving an operator alone), transfer (passing its result downstream)",
+      "published": "2026-12-29T08:22:04Z",
+      "updated": "2026-12-29T08:22:04Z",
+      "url": "https://arxiv.org/abs/2612.46180v1",
+      "arxivId": "2612.46180v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Boxuan Jiang",
+        "Lingyu Li",
+        "Yan Teng",
+        "Xia Hu"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "TydFlow 1.0: Sign-Equivariant Multi-Resolution Causal State Models with Non-Parametric Series Memory for Universal Time-Series Forecasting",
+      "summary": "A mirrored series deserves the mirrored forecast, quantiles must not cross, the right temporal resolution differs from series to series, and a long cycle is often best predicted by copying it. General sequence models have to learn these facts from data. TydFlow 1.0 builds them into one causal transformer. Every hidden state has an even and an odd half, which makes the forecast exactly equivariant to a change of sign ",
+      "published": "2026-12-29T08:05:43Z",
+      "updated": "2026-12-29T08:05:43Z",
+      "url": "https://arxiv.org/abs/2612.46161v1",
+      "arxivId": "2612.46161v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "authors": [
+        "Guanqiao Chen",
+        "Weiwei Jiang",
+        "Yusen Zheng",
+        "Qian Lin",
+        "Tianyu Shi",
+        "Chunhui Wang"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+      "summary": "Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Comparing the response with a single solution cannot reliably distinguish these cases. We introduce Open",
+      "published": "2026-12-29T07:26:05Z",
+      "updated": "2026-12-29T07:26:05Z",
+      "url": "https://arxiv.org/abs/2612.46110v1",
+      "arxivId": "2612.46110v1",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hehao Qin",
+        "Zhuo Sun",
+        "Rui Su",
+        "Yang Yang",
+        "Guanjun Jiang",
+        "Ni Ji"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "Weight-Space Programming as Compilation",
+      "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Pyth",
+      "published": "2026-12-29T07:15:05Z",
+      "updated": "2026-12-29T07:15:05Z",
+      "url": "https://arxiv.org/abs/2612.46094v1",
+      "arxivId": "2612.46094v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Ahmed Bahloul"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Thinking with Noise and Reflection for Creative Writing",
+      "summary": "Large language models can generate fluent and coherent text, yet they often struggle to produce surprising and original outputs in open-ended creative writing. Although decoding strategies such as temperature sampling can increase textual diversity, generated text often remains close to familiar patterns because these methods operate only at the output-distribution level. We propose Thinking with Noise and Reflection",
+      "published": "2026-12-29T07:05:48Z",
+      "updated": "2026-12-29T07:05:48Z",
+      "url": "https://arxiv.org/abs/2612.46083v1",
+      "arxivId": "2612.46083v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Chen Wang",
+        "Tace McNamara",
+        "Jon McCormack",
+        "Stephen James Krol",
+        "Meng Yang"
+      ],
+      "authorCount": 5
+    },
     {
       "domain": "ad",
       "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
@@ -600,5 +903,5 @@
       "authorCount": 7
     }
   ],
-  "total": 28
+  "total": 43
 }
