@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:02:45.424Z",
+  "generatedAt": "2026-12-30T06:32:45.513Z",
   "domains": [
     {
       "id": "llm",
@@ -622,6 +622,28 @@
     },
     {
       "domain": "emb",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also t",
+      "published": "2026-12-29T18:44:12Z",
+      "updated": "2026-12-29T18:44:12Z",
+      "url": "https://arxiv.org/abs/2612.47147v1",
+      "arxivId": "2612.47147v1",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "authors": [
+        "Siyuan Ma",
+        "Ruotian Peng",
+        "Yuntian Wang",
+        "YuAn Wang",
+        "Yu Qi",
+        "Wenqian Zhang"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
       "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
       "summary": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key de",
       "published": "2026-12-29T16:38:38Z",
@@ -896,28 +918,6 @@
         "Robby T. Tan"
       ],
       "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
-      "summary": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it r",
-      "published": "2026-12-29T06:51:02Z",
-      "updated": "2026-12-29T06:51:02Z",
-      "url": "https://arxiv.org/abs/2612.46056v1",
-      "arxivId": "2612.46056v1",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Yuto Shibata",
-        "Ryo Hachiuma",
-        "Liwei Jiang",
-        "Yu-Chiang Frank Wang",
-        "Yoshimitsu Aoki",
-        "Yusuke Hirota"
-      ],
-      "authorCount": 6
     }
   ],
   "total": 44
