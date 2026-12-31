@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:52:42.736Z",
+  "generatedAt": "2026-12-31T03:32:42.878Z",
   "domains": [
     {
       "id": "llm",
@@ -20,303 +20,303 @@
   "items": [
     {
       "domain": "llm",
-      "title": "Predicting Missing Link Weights in Dynamically Weighted Directed Networks via Bilinear-Coupled Nonlinear Tensor Factorization",
-      "summary": "Dynamically weighted directed networks (DWDNs) characterize time-varying systems such as Internet of Things and cryptocurrency transaction networks, where a directed link with an associated weight represents a specific interaction between two entities. However, many link weights remain unobserved because of practical constraints, making missing link weight prediction essential. Although Latent Factorization of Tensor",
-      "published": "2026-12-30T04:24:34Z",
-      "updated": "2026-12-30T04:24:34Z",
-      "url": "https://arxiv.org/abs/2612.47728v1",
-      "arxivId": "2612.47728v1",
+      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+      "summary": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across relations (cluster-adjusted $p=.012$). IMPROVES_OVER reached .75, while ADDRESSES_TASK reached only .45. In 60% of the err",
+      "published": "2026-12-30T11:47:18Z",
+      "updated": "2026-12-30T11:47:18Z",
+      "url": "https://arxiv.org/abs/2612.48295v1",
+      "arxivId": "2612.48295v1",
       "categories": [
-        "cs.LG"
+        "cs.AI",
+        "cs.CL"
       ],
       "authors": [
-        "Dengqi Huang",
-        "Hao Wu"
+        "Shandong He",
+        "Kenji Ono"
       ],
       "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
-      "summary": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks a",
-      "published": "2026-12-30T04:15:13Z",
-      "updated": "2026-12-30T04:15:13Z",
-      "url": "https://arxiv.org/abs/2612.47719v1",
-      "arxivId": "2612.47719v1",
+      "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+      "summary": "Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrations in every prompt and inference call. We propose ShotAlign, a training-free method that adds one steering vector per f",
+      "published": "2026-12-30T11:38:38Z",
+      "updated": "2026-12-30T11:38:38Z",
+      "url": "https://arxiv.org/abs/2612.48282v1",
+      "arxivId": "2612.48282v1",
       "categories": [
         "cs.CL",
-        "cs.SE"
+        "cs.AI"
       ],
       "authors": [
-        "Sugam Panthi",
-        "Muhaiminul Yeamin",
-        "Siyan Luo",
-        "Rabab Abdelfattah"
+        "Branislav Pecher",
+        "Jan Cegin",
+        "Robert Belanec",
+        "Simon Ostermann"
       ],
       "authorCount": 4
     },
     {
       "domain": "llm",
-      "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
-      "summary": "Hallucinations remain an unsolved problem in code generation. Studying them is difficult because repeated runs of the same prompt do not produce hallucinations consistently. To address this, we explore methods for finding recurring real-world scenarios that lack real or practical solutions, making them impossible for an LLM to solve. We use three methods that vary the LLM's input and observe whether this increases th",
-      "published": "2026-12-30T03:53:10Z",
-      "updated": "2026-12-30T03:53:10Z",
-      "url": "https://arxiv.org/abs/2612.47694v1",
-      "arxivId": "2612.47694v1",
+      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "summary": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private roo",
+      "published": "2026-12-30T11:22:30Z",
+      "updated": "2026-12-30T11:22:30Z",
+      "url": "https://arxiv.org/abs/2612.48259v1",
+      "arxivId": "2612.48259v1",
       "categories": [
+        "cs.AI",
         "cs.CL",
-        "cs.SE"
+        "cs.MA"
       ],
       "authors": [
-        "Clarissa Miranda-Pena",
-        "Andrew Reeson",
-        "Cécile Paris",
-        "Josiah Poon",
-        "Jonathan K. Kummerfeld"
+        "Niranjan Chebrolu",
+        "Kokil Jaidka"
       ],
-      "authorCount": 5
+      "authorCount": 2
     },
     {
       "domain": "llm",
-      "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
-      "summary": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak, the first jailbreak attack that makes a decisio",
-      "published": "2026-12-30T03:31:33Z",
-      "updated": "2026-12-30T03:31:33Z",
-      "url": "https://arxiv.org/abs/2612.47668v1",
-      "arxivId": "2612.47668v1",
+      "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
+      "summary": "Runtime defenses for large language models (LLMs) typically inspect inputs before execution or outputs after decoding, leaving the prefill-to-decode boundary underused. We present vCRIS, a runtime safety control framework that uses existing target-model states at this boundary to make request-specific decisions. vCRIS derives a lightweight risk signal from model-specific cross-layer representation changes and maps it",
+      "published": "2026-12-30T10:59:31Z",
+      "updated": "2026-12-30T10:59:31Z",
+      "url": "https://arxiv.org/abs/2612.48215v1",
+      "arxivId": "2612.48215v1",
       "categories": [
         "cs.CR",
         "cs.AI",
         "cs.CL"
       ],
       "authors": [
-        "Woohyuk Choi",
-        "Myungbin Hwang",
-        "Byoungyoung Lee"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Block Recurrent Full-Bandwidth Transformer",
-      "summary": "Full-Bandwidth Transformer (FBT) feeds each position's final hidden state back into the next position, improving generation quality at practically no cost when decoding token by token. But this same recurrence makes token scoring sequential, so speculative decoding cannot verify drafts in parallel in one forward pass. We propose the Block Recurrent Full-Bandwidth Transformer (Block FBT), where we partition sequences ",
-      "published": "2026-12-30T03:29:35Z",
-      "updated": "2026-12-30T03:29:35Z",
-      "url": "https://arxiv.org/abs/2612.47666v1",
-      "arxivId": "2612.47666v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Max Yu",
-        "Zheyang Xiong",
-        "Xi Wang"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
-      "summary": "Cross-lingual alignment methods are commonly used to improve multilingual embedding spaces by explicitly aligning representations across languages. However, modern pretrained multilingual sentence embeddings may already encode substantial universal semantic structure before explicit alignment. In this work, we evaluate nine families of alignment methods across two multilingual embedding backbones using multilingual s",
-      "published": "2026-12-30T03:09:29Z",
-      "updated": "2026-12-30T03:09:29Z",
-      "url": "https://arxiv.org/abs/2612.47643v1",
-      "arxivId": "2612.47643v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Saughmon Boujkian",
-        "Mehrdad Oveisi"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
-      "summary": "Accurate span correspondence is essential for named entity recognition (NER) and extractive question answering, yet canonically equivalent Unicode encodings can differ in character coordinates, causing silent supervision loss or truncated predicted spans. We introduce CanonSpan, a diagnostic protocol pairing raw and NFC-normalized texts with exactly remapped annotations while fixing the tokenizer, settings, and consu",
-      "published": "2026-12-30T03:05:32Z",
-      "updated": "2026-12-30T03:05:32Z",
-      "url": "https://arxiv.org/abs/2612.47637v1",
-      "arxivId": "2612.47637v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Haochen Shi",
-        "Lin Li",
-        "Jiahui Li",
-        "Xuan Luo"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
-      "summary": "Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and cause query drift, a shift away from the original intent. Gains are therefore unstable, and performance degrades on many queries. Existing KG-based query expansion met",
-      "published": "2026-12-30T03:03:43Z",
-      "updated": "2026-12-30T03:03:43Z",
-      "url": "https://arxiv.org/abs/2612.47634v1",
-      "arxivId": "2612.47634v1",
-      "categories": [
-        "cs.IR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Seungwon Ha",
-        "Mujeen Sung",
-        "Donghee Choi"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "PA-Tree: Sparse CDF Distillation for Sampling-Aware Speculative Decoding",
-      "summary": "In inverse transform sampling, a token's probability gives the width of its sampling interval but leaves its location unknown. Even an accurate estimate of that probability can therefore lead a drafter to favor the wrong branch. We present PA-Tree, which predicts the target model's sampling intervals by distilling its cumulative distribution function (CDF) over a sparse set of candidates. We partition the target voca",
-      "published": "2026-12-30T02:59:52Z",
-      "updated": "2026-12-30T02:59:52Z",
-      "url": "https://arxiv.org/abs/2612.47627v1",
-      "arxivId": "2612.47627v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Runping Chen",
-        "Zeyong Cai",
-        "Fengrui Lei",
-        "Jianshe Zhang",
-        "Sijie Wang",
-        "Zheng Bian"
-      ],
-      "authorCount": 10
-    },
-    {
-      "domain": "llm",
-      "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
-      "summary": "Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received l",
-      "published": "2026-12-30T01:29:07Z",
-      "updated": "2026-12-30T01:29:07Z",
-      "url": "https://arxiv.org/abs/2612.47552v1",
-      "arxivId": "2612.47552v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "stat.ML"
-      ],
-      "authors": [
-        "Nastaran Alipour",
-        "Donat Sinani",
-        "Johannes Hog",
-        "Steven Adriaensen",
-        "Jenia Jitsev",
-        "Frank Hutter"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "llm",
-      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
-      "summary": "As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs of reasoning, tool calls, and outputs make it difficult to reconstruct how agents reached their decisions. Under delivery pressure, gaps in understanding can accumulate as cognitive debt. We therefore introduce hierarchical cognitive compression, a",
-      "published": "2026-12-30T00:48:58Z",
-      "updated": "2026-12-30T00:48:58Z",
-      "url": "https://arxiv.org/abs/2612.47526v1",
-      "arxivId": "2612.47526v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Wanqi Yang",
-        "Xia Chen",
-        "Mei Xie",
-        "Yutao Bai",
-        "Qilong Huang",
-        "Junqi Chen"
+        "Junfeng Zhao",
+        "Yifan Dou",
+        "Yuan Li",
+        "Lei Zheng",
+        "Jialai Wang",
+        "Chenglong Li"
       ],
       "authorCount": 8
     },
     {
       "domain": "llm",
-      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
-      "summary": "Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation ",
-      "published": "2026-12-30T00:29:52Z",
-      "updated": "2026-12-30T00:29:52Z",
-      "url": "https://arxiv.org/abs/2612.47513v1",
-      "arxivId": "2612.47513v1",
+      "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
+      "summary": "Despite efforts to satisfy the information needs of large language model (LLM) agents, search itself can give rise to new needs that go unrecognized. Our analysis shows that dependencies across search steps can reveal these needs before agents actively pursue them. Many approaches rely on LLMs to infer these dependencies from interaction histories, but LLMs often struggle to integrate evidence scattered across long c",
+      "published": "2026-12-30T10:37:12Z",
+      "updated": "2026-12-30T10:37:12Z",
+      "url": "https://arxiv.org/abs/2612.48189v1",
+      "arxivId": "2612.48189v1",
       "categories": [
-        "cs.CL"
+        "cs.CL",
+        "cs.AI"
       ],
       "authors": [
-        "Young-Seok Kweon",
-        "Gi-Hwan Shin"
+        "Qiutong Chen",
+        "Tingjie Wu",
+        "Xinrui Yang",
+        "Jianing Geng",
+        "Zheli Liu",
+        "Carl Yang"
       ],
-      "authorCount": 2
+      "authorCount": 7
     },
     {
       "domain": "llm",
-      "title": "Foresighter: Thinking Beyond the Next Token",
-      "summary": "Reusing a language model's layers lets us scale test-time compute without increasing its parameter count. Looped Transformers spend this extra computation revisiting the current position, often retaining a separate key-value (KV) history for each pass. We ask whether looking one token further ahead can help the model choose among plausible next tokens. We introduce Foresighter, which forms a soft draft of the next to",
-      "published": "2026-12-30T00:25:59Z",
-      "updated": "2026-12-30T00:25:59Z",
-      "url": "https://arxiv.org/abs/2612.47510v1",
-      "arxivId": "2612.47510v1",
+      "title": "Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching",
+      "summary": "Satellite retrievals of crop phenology are largely retrospective, whereas near-real-time (NRT) monitoring needs the not-yet-observed part of the season's vegetation-index trajectory. The spatiotemporal shape-matching model (SSMM) predicts this part of the two-band enhanced vegetation index (EVI2) trajectory of each 30-m pixel from neighboring pixels' curves of the preceding year, and these curves do not respond to th",
+      "published": "2026-12-30T10:27:42Z",
+      "updated": "2026-12-30T10:27:42Z",
+      "url": "https://arxiv.org/abs/2612.48177v1",
+      "arxivId": "2612.48177v1",
       "categories": [
         "cs.LG"
       ],
       "authors": [
-        "Zihan Shao",
-        "Siyu Chen",
-        "Xuyuan Xiong",
-        "Jianliang He",
-        "Fengzhuo Zhang",
-        "Zhuoran Yang"
+        "Genpei Zhang",
+        "Yudong Chen",
+        "Zhou Zhang"
       ],
-      "authorCount": 6
+      "authorCount": 3
     },
     {
       "domain": "llm",
-      "title": "Transformer Accelerated Smoothed Particle Hydrodynamics for Friction Extrusion",
-      "summary": "Smoothed particle hydrodynamics (SPH) is a meshfree Lagrangian method well-suited for simulating friction extrusion (FE), a solid-state process involving large plastic deformation, complex material flow, and strong thermomechanical physics. However, high-fidelity SPH simulations require large particle counts and many hours of computation, limiting systematic exploration of processing parameters for optimization. In t",
-      "published": "2026-12-29T23:57:46Z",
-      "updated": "2026-12-29T23:57:46Z",
-      "url": "https://arxiv.org/abs/2612.47489v1",
-      "arxivId": "2612.47489v1",
+      "title": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries",
+      "summary": "LLMs paired with retrieval-augmented generation are increasingly deployed to synthesize biomedical literature for drug development and clinical decision support. However, models tend to produce unfaithful statements that are hard to detect. A question-answering dataset with retrieved literature evidence was constructed from 1,403 gene-function queries. We developed an exhaustive confabulation taxonomy with mutually e",
+      "published": "2026-12-30T10:11:28Z",
+      "updated": "2026-12-30T10:11:28Z",
+      "url": "https://arxiv.org/abs/2612.48158v1",
+      "arxivId": "2612.48158v1",
       "categories": [
-        "cs.LG",
-        "physics.comp-ph"
+        "cs.CL"
       ],
       "authors": [
-        "Shadab A. Shaikh",
-        "Lei Li",
-        "Xi Tan",
-        "Ayoub Soulami"
+        "Adi Simhi",
+        "Tal Haklay",
+        "Vineet Verma",
+        "Dakota Robarts",
+        "Karin Noy",
+        "Mayur Khanna"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "llm",
+      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+      "summary": "Graph Retrieval-Augmented Generation (GraphRAG) has shown advantages in complex question answering tasks such as multihop reasoning, since it can organize external knowledge into knowledge graphs constructed by large language models. However, to preserve graph connectivity, existing GraphRAG methods often merge entity nodes with the same or similar surface names, potentially mixing knowledge about distinct concepts w",
+      "published": "2026-12-30T10:06:06Z",
+      "updated": "2026-12-30T10:06:06Z",
+      "url": "https://arxiv.org/abs/2612.48147v1",
+      "arxivId": "2612.48147v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Chenfeng Xu",
+        "Tao Gong",
+        "Qi Chu",
+        "Nenghai Yu"
       ],
       "authorCount": 4
     },
     {
       "domain": "llm",
-      "title": "Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning",
-      "summary": "Retrievers for reasoning-intensive search get their strongest results by calling a large language model (LLM) for every query, either to write out the reasoning behind the query or to search as an agent. We study whether a dense retriever can instead learn this reasoning during training, so that the original query suffices at test time. We propose Reason2Vec, which treats the LLM-written reasoning texts that already ",
-      "published": "2026-12-29T23:25:21Z",
-      "updated": "2026-12-29T23:25:21Z",
-      "url": "https://arxiv.org/abs/2612.47471v1",
-      "arxivId": "2612.47471v1",
+      "title": "A Systematic Study into Weight-Space Programming",
+      "summary": "How far can LLMs go in reading and writing neural network weights? We systematically study weight-space programming with GPT-6.2 Astra across multiple architectures and tasks, varying its access to computational tools, training examples, and evaluation feedback. By computing directly on trained weights, Astra recovered all ten CIFAR-10 class labels from a CNN without a single forward pass. It also constructed useful ",
+      "published": "2026-12-30T10:03:10Z",
+      "updated": "2026-12-30T10:03:10Z",
+      "url": "https://arxiv.org/abs/2612.48142v1",
+      "arxivId": "2612.48142v1",
       "categories": [
-        "cs.IR",
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Jiawen Dai",
+        "Yue Song"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+      "summary": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) how to reliably obtain sufficient evidence from memory. To address these challenges, we introduce Lightweight Graph Memory (LGMem), a memory ",
+      "published": "2026-12-30T09:56:58Z",
+      "updated": "2026-12-30T09:56:58Z",
+      "url": "https://arxiv.org/abs/2612.48131v1",
+      "arxivId": "2612.48131v1",
+      "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Abdelrahman Abdallah",
-        "Mohammed Ali",
-        "Amit Agarwal",
-        "Hitesh Laxmichand Patel",
-        "Muhammad Abdul-Mageed",
-        "Adam Jatowt"
+        "Zhipeng Zhang",
+        "Haoran Xiong",
+        "Yang Yang",
+        "Junbo Wang",
+        "Yipeng Yu",
+        "Guoqing Chao"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "llm",
+      "title": "Manufactured Confidence: A Factorial Analysis of Epistemic Humility",
+      "summary": "Large language models (LLMs) often struggle with epistemic humility, frequently hallucinating by fabricating certainty when faced with unanswerable questions. To systematically quantify this vulnerability, we introduce a dynamic, automated factorial pipeline that disentangles three critical LLM capabilities: generating adversarial questions (Generator), abstaining from ungrounded guessing (Student), and detecting hal",
+      "published": "2026-12-30T09:55:17Z",
+      "updated": "2026-12-30T09:55:17Z",
+      "url": "https://arxiv.org/abs/2612.48129v1",
+      "arxivId": "2612.48129v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Matej Martinc"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "llm",
+      "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+      "summary": "Long-term human behavior understanding is essential for healthcare and smart homes. Millimeter-wave (mmWave) language models (mmWave LMs) enable privacy-preserving human understanding, but only over a few seconds. We present mmHarness, a harness that enables small LLM agents to reason about human behavior over hours of mmWave radar data. Our key insight is that an hour-scale question decomposes into second-scale perc",
+      "published": "2026-12-30T09:53:47Z",
+      "updated": "2026-12-30T09:53:47Z",
+      "url": "https://arxiv.org/abs/2612.48125v1",
+      "arxivId": "2612.48125v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Duo Zhang",
+        "Zhehui Yin",
+        "Jianyu Sun",
+        "Zheyan Li",
+        "Xusheng Zhang",
+        "Hongliu Yang"
+      ],
+      "authorCount": 12
+    },
+    {
+      "domain": "llm",
+      "title": "Wavelet-Domain Multi-Scale Enhancement and Spectral Regularization for Semi-Supervised Ultrasound Image Segmentation",
+      "summary": "Ultrasound image segmentation is essential for computer-aided diagnosis owing to its non-invasive, low-cost and real-time advantages. However, accurate segmentation remains challenging due to variable anatomical scales, ambiguous boundaries, speckle noise and limited pixel-level annotations. This work proposes a frequency-decoupled semi-supervised framework named WMSR (Wavelet Multi-Scale Enhancement and Spectral Reg",
+      "published": "2026-12-30T09:42:35Z",
+      "updated": "2026-12-30T09:42:35Z",
+      "url": "https://arxiv.org/abs/2612.48107v1",
+      "arxivId": "2612.48107v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xinwei Zhang",
+        "Junyu Wu",
+        "Chunyi Yue",
+        "Jax Luo",
+        "Xiangyu Meng",
+        "Guoping Xu"
       ],
       "authorCount": 6
+    },
+    {
+      "domain": "llm",
+      "title": "Loop Connections: Improving In-Context Learning with Layer-Wise Memory",
+      "summary": "Looped Transformers (LTs) have proven effective for both in-context linear regression and language modelling. Standard LTs repeatedly apply the same layers and accumulate their updates in a shared hidden state. This design presents two challenges. (i) In linear regression, subsequent loops can no longer access each layer's gradient update separately. (ii) In language modelling, updates from the same layer tend to ali",
+      "published": "2026-12-30T09:34:52Z",
+      "updated": "2026-12-30T09:34:52Z",
+      "url": "https://arxiv.org/abs/2612.48093v1",
+      "arxivId": "2612.48093v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "authors": [
+        "Xianhe Chen",
+        "Hao Chen",
+        "Yucheng Xia",
+        "Yihong Dong"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models",
+      "summary": "Sensitive tabular records, such as clinical, financial, or census data, are valuable for research but often cannot be shared. Synthetic data is an alternative, and differential privacy (DP) limits the influence that any single record can have. We present SAGE, a configurable pipeline that turns small language models (SLMs) into tabular data synthesizers with optional DP, designed to keep the generated records valid e",
+      "published": "2026-12-30T09:27:15Z",
+      "updated": "2026-12-30T09:27:15Z",
+      "url": "https://arxiv.org/abs/2612.48084v1",
+      "arxivId": "2612.48084v1",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "authors": [
+        "Antonio Pelusi",
+        "Stefano Braghin",
+        "Alberto Trombetta"
+      ],
+      "authorCount": 3
     },
     {
       "domain": "ad",
