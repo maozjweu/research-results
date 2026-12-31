@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:52:42.958Z",
+  "generatedAt": "2026-12-31T06:22:42.859Z",
   "domains": [
     {
       "id": "llm",
@@ -638,6 +638,46 @@
     },
     {
       "domain": "emb",
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a fram",
+      "published": "2026-12-30T18:55:11Z",
+      "updated": "2026-12-30T18:55:11Z",
+      "url": "https://arxiv.org/abs/2612.49133v1",
+      "arxivId": "2612.49133v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Liwei Zhu",
+        "Sen Wang",
+        "Leyan Zhou",
+        "Yunfei Bao",
+        "Miao Kang",
+        "Jie Wang"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+      "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in ",
+      "published": "2026-12-30T18:51:43Z",
+      "updated": "2026-12-30T18:51:43Z",
+      "url": "https://arxiv.org/abs/2612.49119v1",
+      "arxivId": "2612.49119v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zongyao Yi",
+        "Joachim Hertzberg",
+        "Martin Atzmueller"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
       "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
       "summary": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive st",
       "published": "2026-12-30T16:39:24Z",
@@ -886,48 +926,6 @@
         "Zicheng Zhang"
       ],
       "authorCount": 7
-    },
-    {
-      "domain": "emb",
-      "title": "ThinkTime-Bench: How Fast Must a Robot Think?",
-      "summary": "A robot driven by a language model can decide at once, reason before it acts, or do both in parallel, but benchmarks for embodied planning cannot compare these strategies fairly, because they stop the world while the model thinks. We present ThinkTime-Bench, a simulated benchmark for long-horizon manipulation in which the clock keeps running: each model call is charged the time it would take on a given GPU, and scali",
-      "published": "2026-12-30T09:34:49Z",
-      "updated": "2026-12-30T09:34:49Z",
-      "url": "https://arxiv.org/abs/2612.48092v1",
-      "arxivId": "2612.48092v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Junheng Liang",
-        "Yuhang Yao",
-        "Tianyu Shi",
-        "Noah Feng",
-        "Pengbin Feng",
-        "Anna Min"
-      ],
-      "authorCount": 14
-    },
-    {
-      "domain": "emb",
-      "title": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
-      "summary": "Vision-language navigation (VLN) and embodied navigation benchmarks span specified goals, route instructions, target descriptions, and user intentions. In everyday interaction, users may express an underspecified request that combines intent, multiple entities, and partial spatial cues while providing incomplete navigation information. Fulfilling such requests jointly requires target grounding, spatial reasoning, and",
-      "published": "2026-12-30T08:30:58Z",
-      "updated": "2026-12-30T08:30:58Z",
-      "url": "https://arxiv.org/abs/2612.47997v1",
-      "arxivId": "2612.47997v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Jiaru Zhong",
-        "Yuxiang Yang",
-        "Wei Cui",
-        "Junliang Chen",
-        "Jingbo Zhang",
-        "Huaiyuan Xu"
-      ],
-      "authorCount": 11
     }
   ],
   "total": 44
