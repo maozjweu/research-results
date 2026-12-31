@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:22:42.826Z",
+  "generatedAt": "2026-12-31T02:52:42.736Z",
   "domains": [
     {
       "id": "llm",
@@ -320,6 +320,26 @@
     },
     {
       "domain": "ad",
+      "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+      "summary": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis techni",
+      "published": "2026-12-30T05:05:05Z",
+      "updated": "2026-12-30T05:05:05Z",
+      "url": "https://arxiv.org/abs/2612.47764v1",
+      "arxivId": "2612.47764v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Raahim Arbaz",
+        "Walid Khalid",
+        "Muhammad Ibrahim Khalid",
+        "Daneyal Rafique",
+        "Irtaza Khalid"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "ad",
       "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
       "summary": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and w",
       "published": "2026-12-29T14:20:03Z",
@@ -601,28 +621,6 @@
         "Jianan Gu",
         "Zhongzheng Ren Zhang",
         "Kang Gao",
-        "Kang Yang",
-        "Ivan Ruchkin"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "ad",
-      "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving",
-      "summary": "Imitation Learning for autonomous driving depends critically on high-quality expert demonstrations. However, real-world training data collection inevitably contains behavioral anomalies where visual context and human actions are mismatched (e.g., turning left when the lane is straight). Some of these misbehaviors are difficult to detect because they carry no labels and are defined by the image--action relationship ra",
-      "published": "2026-12-26T16:02:32Z",
-      "updated": "2026-12-26T16:02:32Z",
-      "url": "https://arxiv.org/abs/2612.42905v1",
-      "arxivId": "2612.42905v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Yuang Geng",
-        "Zhongzheng Ren Zhang",
-        "Jianan Gu",
-        "Boyang Zhang",
         "Kang Yang",
         "Ivan Ruchkin"
       ],
