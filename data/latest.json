@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:42:43.362Z",
+  "generatedAt": "2026-12-31T05:52:42.958Z",
   "domains": [
     {
       "id": "llm",
@@ -18,6 +18,273 @@
     }
   ],
   "items": [
+    {
+      "domain": "llm",
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere f",
+      "published": "2026-12-30T18:57:17Z",
+      "updated": "2026-12-30T18:57:17Z",
+      "url": "https://arxiv.org/abs/2612.49145v1",
+      "arxivId": "2612.49145v1",
+      "categories": [
+        "physics.ao-ph",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zhanxiang Hua",
+        "Chengqian Ma"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at",
+      "published": "2026-12-30T18:50:05Z",
+      "updated": "2026-12-30T18:50:05Z",
+      "url": "https://arxiv.org/abs/2612.49111v1",
+      "arxivId": "2612.49111v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "authors": [
+        "Tongyao Zhu",
+        "Wai Hong Teh",
+        "Timothy Baldwin",
+        "Min-Yen Kan"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+      "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor(N+1)^2/4\\rfloor}=\\frac{4+o(1)}{N}\\q",
+      "published": "2026-12-30T18:47:31Z",
+      "updated": "2026-12-30T18:47:31Z",
+      "url": "https://arxiv.org/abs/2612.49105v1",
+      "arxivId": "2612.49105v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Kehan Liu",
+        "Zhaoyun Chen",
+        "Jingxi Wu",
+        "Xinqi Chen",
+        "Xianquan Yan"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior a",
+      "published": "2026-12-30T18:47:00Z",
+      "updated": "2026-12-30T18:47:00Z",
+      "url": "https://arxiv.org/abs/2612.49102v1",
+      "arxivId": "2612.49102v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "authors": [
+        "Weibo Li",
+        "Xiyang Hu"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "llm",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-end",
+      "published": "2026-12-30T18:41:28Z",
+      "updated": "2026-12-30T18:41:28Z",
+      "url": "https://arxiv.org/abs/2612.49083v1",
+      "arxivId": "2612.49083v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "authors": [
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar",
+        "Rémi Munos"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+      "summary": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about when behavior-associated latent states appear and which internal concepts contribute to the behavior. We introduce CTA, a ",
+      "published": "2026-12-30T18:36:41Z",
+      "updated": "2026-12-30T18:36:41Z",
+      "url": "https://arxiv.org/abs/2612.49062v1",
+      "arxivId": "2612.49062v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xuemin Yu",
+        "Ankur Garg",
+        "A. B. Siddique",
+        "Samira Ebrahimi Kahou",
+        "Hassan Sajjad"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Learning with empirical measures: practical transformers with universality guarantees",
+      "summary": "We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport subprocedures. For measures on $\\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from",
+      "published": "2026-12-30T18:32:42Z",
+      "updated": "2026-12-30T18:32:42Z",
+      "url": "https://arxiv.org/abs/2612.49054v1",
+      "arxivId": "2612.49054v1",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "authors": [
+        "Maria-Luiza Vladarean",
+        "Pouria Fatemi",
+        "Suvrit Sra"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
+      "summary": "Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's proposed update direction to become misaligned with the current gradient. We introduce AGAM, a state-preserving, drop-in gating mechanism for mom",
+      "published": "2026-12-30T18:25:05Z",
+      "updated": "2026-12-30T18:25:05Z",
+      "url": "https://arxiv.org/abs/2612.49043v1",
+      "arxivId": "2612.49043v1",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "stat.ML"
+      ],
+      "authors": [
+        "Omar AlSuwaidi",
+        "Mohamed AlHajri",
+        "Yusra Abdulrahman"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat a",
+      "published": "2026-12-30T18:24:34Z",
+      "updated": "2026-12-30T18:24:34Z",
+      "url": "https://arxiv.org/abs/2612.49042v1",
+      "arxivId": "2612.49042v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC",
+        "cs.SE"
+      ],
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Zixuan Li",
+        "Lei Nico Zheng"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "llm",
+      "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+      "summary": "Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment me",
+      "published": "2026-12-30T18:24:22Z",
+      "updated": "2026-12-30T18:24:22Z",
+      "url": "https://arxiv.org/abs/2612.49041v1",
+      "arxivId": "2612.49041v1",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "authors": [
+        "Viet Vu",
+        "Lihua Lei",
+        "Zhenyu Zhao",
+        "Xiaoman Luo",
+        "Sui Huang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "llm",
+      "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+      "summary": "The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, delimiters and ordinary content, have different statistics, so no single basis suits them all. The coder therefore learns several principal-component bases per layer and c",
+      "published": "2026-12-30T18:08:29Z",
+      "updated": "2026-12-30T18:08:29Z",
+      "url": "https://arxiv.org/abs/2612.49014v1",
+      "arxivId": "2612.49014v1",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.CO"
+      ],
+      "authors": [
+        "Juan Aparicio",
+        "Xavier Barber",
+        "Juanjo Milla"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "llm",
+      "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at t",
+      "published": "2026-12-30T17:51:07Z",
+      "updated": "2026-12-30T17:51:07Z",
+      "url": "https://arxiv.org/abs/2612.48971v1",
+      "arxivId": "2612.48971v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "authors": [
+        "K. M. S. S. Kumarasingha",
+        "M. M. S. M. Hansana",
+        "W. M. D. M. Wickramasinghe",
+        "W. B. S. Sameepa",
+        "R. W. M. S. M. Rasingolla",
+        "K. M. H. L. Konara"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "llm",
+      "title": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+      "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actu",
+      "published": "2026-12-30T17:42:26Z",
+      "updated": "2026-12-30T17:42:26Z",
+      "url": "https://arxiv.org/abs/2612.48954v1",
+      "arxivId": "2612.48954v1",
+      "categories": [
+        "cs.AI",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yin Huang",
+        "Yongqi Dong",
+        "Youhua Tang",
+        "Zhiyuan Liu"
+      ],
+      "authorCount": 4
+    },
     {
       "domain": "llm",
       "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
@@ -58,263 +325,6 @@
         "R. M. D. Jayathilake"
       ],
       "authorCount": 8
-    },
-    {
-      "domain": "llm",
-      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-      "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses ta",
-      "published": "2026-12-30T17:25:50Z",
-      "updated": "2026-12-30T17:25:50Z",
-      "url": "https://arxiv.org/abs/2612.48915v1",
-      "arxivId": "2612.48915v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "Yan Zhan",
-        "Ziteng Feng",
-        "Yuxiang Xie",
-        "Zhenyu Cui",
-        "Mengkai Hou",
-        "Wanting Zhang"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "llm",
-      "title": "What Must an Agent Remember to Undo Its Work?",
-      "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook",
-      "published": "2026-12-30T17:10:46Z",
-      "updated": "2026-12-30T17:10:46Z",
-      "url": "https://arxiv.org/abs/2612.48887v1",
-      "arxivId": "2612.48887v1",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Tianyi Huang",
-        "Christopher Gao",
-        "Suri Li",
-        "Derek Li",
-        "Jason Li"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
-      "summary": "A content moderation model can fail in two distinct ways: overlooking harmful content in a low-resource language and falsely flagging harmless colloquial speech. Yet existing evaluations rarely disentangle language from register. We manually curate a parallel Tamil-English dataset of 12,160 two-turn conversations across seven toxic categories. Toxicity, language, and register are independently varied across matched E",
-      "published": "2026-12-30T16:36:16Z",
-      "updated": "2026-12-30T16:36:16Z",
-      "url": "https://arxiv.org/abs/2612.48804v1",
-      "arxivId": "2612.48804v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Mohana Ramnath",
-        "Srividhya Asuvathraman",
-        "Jyotiraditya Cheemakurthi",
-        "Avisha Das"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
-      "summary": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph networks. Unlike these methods, graph transformers require additional mechanisms to inject structural information. In this work, we focus on Lap",
-      "published": "2026-12-30T16:25:13Z",
-      "updated": "2026-12-30T16:25:13Z",
-      "url": "https://arxiv.org/abs/2612.48782v1",
-      "arxivId": "2612.48782v1",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "authors": [
-        "Vinam Arora",
-        "Divyansha Lachi",
-        "Shivashriganesh P. Mahato",
-        "Zihao Chen",
-        "Mehdi Azabou",
-        "Eva L. Dyer"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "llm",
-      "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
-      "summary": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost across candidate blocks, but on modern hybrid architectures, parallel multi-row verification can alter floating-point reductions and corrupt in-place recurrent states upon draft reject",
-      "published": "2026-12-30T16:09:42Z",
-      "updated": "2026-12-30T16:09:42Z",
-      "url": "https://arxiv.org/abs/2612.48743v1",
-      "arxivId": "2612.48743v1",
-      "categories": [
-        "cs.CL",
-        "cs.DC"
-      ],
-      "authors": [
-        "Chi Liu",
-        "Xin Chen",
-        "Yuchuan Weng",
-        "Srinivasan Manoharan"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "llm",
-      "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
-      "summary": "Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, operator-side framewo",
-      "published": "2026-12-30T16:02:44Z",
-      "updated": "2026-12-30T16:02:44Z",
-      "url": "https://arxiv.org/abs/2612.48724v1",
-      "arxivId": "2612.48724v1",
-      "categories": [
-        "cs.LG",
-        "cs.CY",
-        "cs.DC"
-      ],
-      "authors": [
-        "Ziji Chen",
-        "Ondrej Bajgar",
-        "Timothy Fist",
-        "Maike Osborne",
-        "Noa Zilberman"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "llm",
-      "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
-      "summary": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but intr",
-      "published": "2026-12-30T15:58:12Z",
-      "updated": "2026-12-30T15:58:12Z",
-      "url": "https://arxiv.org/abs/2612.48712v1",
-      "arxivId": "2612.48712v1",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Lorenzo Mannocci",
-        "Francesca Naretto",
-        "Anna Monreale"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "Steerable convolution kernels for a single linear operator: an elementary linear-algebraic account",
-      "summary": "Let a linear operator $A$ act on image patches, and let a family of convolution kernels be applied to a patch. We ask when the vector of kernel responses on the transformed patch is a fixed linear function, with matrix $Λ$, of the responses on the original patch, for every patch. We describe all matrices $Λ$ that can occur for a given $A$, and for each of them the linear space of kernel families that realise it. The ",
-      "published": "2026-12-30T15:54:06Z",
-      "updated": "2026-12-30T15:54:06Z",
-      "url": "https://arxiv.org/abs/2612.48701v1",
-      "arxivId": "2612.48701v1",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Viacheslav Dudar",
-        "Vladimir Semenov"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "Where Should the LoRA Rank Go? Layer-wise Capacity Placement under Sequential Fine-Tuning",
-      "summary": "Does moving a fixed budget of low-rank adaptation (LoRA) parameters across Transformer layers change what a model retains during sequential fine-tuning? We compare uniform ranks with three allocations that concentrate rank in the early, middle or late third of Qwen3-4B-Instruct-2507. Each uses 5,898,240 trainable parameters. We train one adapter per run on instruction following and mathematics in both orders. When in",
-      "published": "2026-12-30T15:44:20Z",
-      "updated": "2026-12-30T15:44:20Z",
-      "url": "https://arxiv.org/abs/2612.48685v1",
-      "arxivId": "2612.48685v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Matheus Costa Monteiro",
-        "Marcos Pires Matubara"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
-      "summary": "Multi-bit watermarking for large language models (LLMs) aims to embed decodable source identifiers into generated text, but exact and robust recovery remains difficult while preserving text quality in normal and adversarial settings. We propose UniCoMark, which co-designs two tightly coupled components: an embedding-extraction process for reliable watermark message recovery and a matched sampling process for text gen",
-      "published": "2026-12-30T15:38:37Z",
-      "updated": "2026-12-30T15:38:37Z",
-      "url": "https://arxiv.org/abs/2612.48677v1",
-      "arxivId": "2612.48677v1",
-      "categories": [
-        "cs.CR",
-        "cs.CL"
-      ],
-      "authors": [
-        "Yunkai Zhao",
-        "Yanxue Jia",
-        "Binghui Wang"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "llm",
-      "title": "\"No Errors Found\": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors",
-      "summary": "Large language models (LLMs) are proposed as a second check for errors in clinical notes, and health systems that keep patient data on site need open-weight models. Benchmarks omit the author, signature and review status that accompany a note in deployment. In a controlled experiment, only an uninformative metadata header varied; text, task and model were fixed. Signal detection theory separated discrimination (telli",
-      "published": "2026-12-30T15:37:47Z",
-      "updated": "2026-12-30T15:37:47Z",
-      "url": "https://arxiv.org/abs/2612.48673v1",
-      "arxivId": "2612.48673v1",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Nahid Hossain",
-        "Md Faisal Kabir"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
-      "summary": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensions. Joint optimizati",
-      "published": "2026-12-30T15:31:49Z",
-      "updated": "2026-12-30T15:31:49Z",
-      "url": "https://arxiv.org/abs/2612.48653v1",
-      "arxivId": "2612.48653v1",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "authors": [
-        "Jiachen Zeng",
-        "Xiaoxiao Long"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "llm",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents ",
-      "published": "2026-12-30T15:23:16Z",
-      "updated": "2026-12-30T15:23:16Z",
-      "url": "https://arxiv.org/abs/2612.48633v1",
-      "arxivId": "2612.48633v1",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "authors": [
-        "Zhixiang Wei",
-        "Yongxiang Hua",
-        "Yunhang Shen",
-        "Zhangquan Chen",
-        "Mingkong Tang",
-        "Haodong Lin"
-      ],
-      "authorCount": 35
     },
     {
       "domain": "ad",
