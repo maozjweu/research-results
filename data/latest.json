@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:12:40.910Z",
+  "generatedAt": "2027-01-01T07:02:40.832Z",
   "domains": [
     {
       "id": "llm",
@@ -632,6 +632,66 @@
     },
     {
       "domain": "emb",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program",
+      "published": "2026-12-31T18:41:57Z",
+      "updated": "2026-12-31T18:41:57Z",
+      "url": "https://arxiv.org/abs/2612.51119v1",
+      "arxivId": "2612.51119v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-f",
+      "published": "2026-12-31T18:17:47Z",
+      "updated": "2026-12-31T18:17:47Z",
+      "url": "https://arxiv.org/abs/2612.51061v1",
+      "arxivId": "2612.51061v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Lunjun Zhang",
+        "Jimmy Ba"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+      "summary": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when ",
+      "published": "2026-12-31T18:02:38Z",
+      "updated": "2026-12-31T18:02:38Z",
+      "url": "https://arxiv.org/abs/2612.51021v1",
+      "arxivId": "2612.51021v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Xi Zhang",
+        "Caicheng Wang",
+        "Ziyuan Qin",
+        "Shuo Li",
+        "Zipeng Ye",
+        "Jie Hu"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
       "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
       "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (ta",
       "published": "2026-12-31T15:43:03Z",
@@ -863,73 +923,6 @@
         "Weibang Bai"
       ],
       "authorCount": 2
-    },
-    {
-      "domain": "emb",
-      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
-      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to",
-      "published": "2026-12-31T08:37:36Z",
-      "updated": "2026-12-31T08:37:36Z",
-      "url": "https://arxiv.org/abs/2612.50057v1",
-      "arxivId": "2612.50057v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Rongkang Chen",
-        "Yuchen Kang",
-        "Ning Zhang",
-        "Yu Qiu",
-        "Chenhui Wang",
-        "Xiaoyu Yue"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "emb",
-      "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
-      "summary": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as c",
-      "published": "2026-12-31T08:25:20Z",
-      "updated": "2026-12-31T08:25:20Z",
-      "url": "https://arxiv.org/abs/2612.50045v1",
-      "arxivId": "2612.50045v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Wanyou Wang",
-        "Qichen Tan",
-        "Ziyi Liu",
-        "Sen Wang",
-        "Jiajie Xu",
-        "He Huang"
-      ],
-      "authorCount": 8
-    },
-    {
-      "domain": "emb",
-      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
-      "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion direc",
-      "published": "2026-12-31T07:58:03Z",
-      "updated": "2026-12-31T07:58:03Z",
-      "url": "https://arxiv.org/abs/2612.50021v1",
-      "arxivId": "2612.50021v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Liang Qin",
-        "Haolin Song",
-        "Sen Xu",
-        "Delong Li",
-        "Min Wang",
-        "Wengang Zhou"
-      ],
-      "authorCount": 8
     }
   ],
   "total": 45
