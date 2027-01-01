@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:22:42.859Z",
+  "generatedAt": "2027-01-01T02:12:43.890Z",
   "domains": [
     {
       "id": "llm",
@@ -638,6 +638,150 @@
     },
     {
       "domain": "emb",
+      "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+      "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that a hallmark of robotic intelligence is the ability to interpret these changes and determine which act",
+      "published": "2026-12-31T03:48:38Z",
+      "updated": "2026-12-31T03:48:38Z",
+      "url": "https://arxiv.org/abs/2612.49708v1",
+      "arxivId": "2612.49708v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xuanya Zhu",
+        "Feifan Song",
+        "Wenqing Wang",
+        "Haosen Yang",
+        "Da Li",
+        "Xiatian Zhu"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+      "summary": "As a software-defined mobile robot changes its mission, the memory budget for its vision-language-action policy changes. The policy should lose little success rate at any budget while its inference time should not change. However, the precision of the action module often follows a fixed rule although the suitable rule depends on the budget and the location of the sensitive layers in each policy. To address this probl",
+      "published": "2026-12-31T02:56:07Z",
+      "updated": "2026-12-31T02:56:07Z",
+      "url": "https://arxiv.org/abs/2612.49644v1",
+      "arxivId": "2612.49644v1",
+      "categories": [
+        "cs.RO",
+        "cs.PF"
+      ],
+      "authors": [
+        "Seongjin Yun",
+        "Seungtae Hong",
+        "Jeong-Si Kim"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+      "summary": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models,",
+      "published": "2026-12-30T22:28:50Z",
+      "updated": "2026-12-30T22:28:50Z",
+      "url": "https://arxiv.org/abs/2612.49425v1",
+      "arxivId": "2612.49425v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "authors": [
+        "Zakaria Lemhaouri"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "emb",
+      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+      "summary": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder ",
+      "published": "2026-12-30T20:15:43Z",
+      "updated": "2026-12-30T20:15:43Z",
+      "url": "https://arxiv.org/abs/2612.49308v1",
+      "arxivId": "2612.49308v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zuojin Tang",
+        "Yunchuan Peng",
+        "Jingzhou You",
+        "Zeyu Guo",
+        "Yechi Liu",
+        "Renwen Cui"
+      ],
+      "authorCount": 27
+    },
+    {
+      "domain": "emb",
+      "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "summary": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We prop",
+      "published": "2026-12-30T19:05:30Z",
+      "updated": "2026-12-30T19:05:30Z",
+      "url": "https://arxiv.org/abs/2612.49213v1",
+      "arxivId": "2612.49213v1",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Yeseul E. Chang",
+        "Woosang Lim",
+        "Jaewoo Lee"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+      "summary": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora",
+      "published": "2026-12-30T19:04:47Z",
+      "updated": "2026-12-30T19:04:47Z",
+      "url": "https://arxiv.org/abs/2612.49210v1",
+      "arxivId": "2612.49210v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Haoru Xue",
+        "Tonghe Zhang",
+        "Douglas Chen",
+        "Wenli Xiao",
+        "Chaoyi Pan",
+        "Ziqi Pang"
+      ],
+      "authorCount": 16
+    },
+    {
+      "domain": "emb",
+      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+      "summary": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, l",
+      "published": "2026-12-30T19:01:38Z",
+      "updated": "2026-12-30T19:01:38Z",
+      "url": "https://arxiv.org/abs/2612.49205v1",
+      "arxivId": "2612.49205v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Hongyu Lan",
+        "Chengxiao Dong",
+        "Alessio Caporali",
+        "Lei Zhang",
+        "Xingbang Tang",
+        "Qian Chen"
+      ],
+      "authorCount": 14
+    },
+    {
+      "domain": "emb",
       "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
       "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a fram",
       "published": "2026-12-30T18:55:11Z",
@@ -675,6 +819,27 @@
         "Martin Atzmueller"
       ],
       "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+      "summary": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act loop in which they perform detailed reasoning about visual feedback at the cost of substantial inference latency. To achieve fast action execution while preserving delib",
+      "published": "2026-12-30T18:03:21Z",
+      "updated": "2026-12-30T18:03:21Z",
+      "url": "https://arxiv.org/abs/2612.49170v1",
+      "arxivId": "2612.49170v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Pengchong Qiao",
+        "Kehan Li",
+        "Zesen Cheng",
+        "Minghao Zhu",
+        "Kun Xiang",
+        "Bohan Hou"
+      ],
+      "authorCount": 16
     },
     {
       "domain": "emb",
@@ -781,152 +946,7 @@
         "Daniel Alexander Braun"
       ],
       "authorCount": 6
-    },
-    {
-      "domain": "emb",
-      "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
-      "summary": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrad",
-      "published": "2026-12-30T13:36:17Z",
-      "updated": "2026-12-30T13:36:17Z",
-      "url": "https://arxiv.org/abs/2612.48454v1",
-      "arxivId": "2612.48454v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Xiyue Xu",
-        "Xuanhan Wang",
-        "Taotao Lu",
-        "Duo Peng",
-        "Pengpeng Zeng",
-        "Ying Cheng"
-      ],
-      "authorCount": 9
-    },
-    {
-      "domain": "emb",
-      "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
-      "summary": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted c",
-      "published": "2026-12-30T12:10:11Z",
-      "updated": "2026-12-30T12:10:11Z",
-      "url": "https://arxiv.org/abs/2612.48327v1",
-      "arxivId": "2612.48327v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Ziying Song",
-        "Zejian Kang",
-        "Lei Yang",
-        "Lin Liu",
-        "Shaoqing Xu",
-        "Mingyu Ma"
-      ],
-      "authorCount": 11
-    },
-    {
-      "domain": "emb",
-      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose quality and feasibilit",
-      "published": "2026-12-30T12:00:15Z",
-      "updated": "2026-12-30T12:00:15Z",
-      "url": "https://arxiv.org/abs/2612.48312v1",
-      "arxivId": "2612.48312v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "authors": [
-        "Rongkang Chen",
-        "Yuchen Kang",
-        "Lei Yi"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
-      "summary": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a",
-      "published": "2026-12-30T11:25:45Z",
-      "updated": "2026-12-30T11:25:45Z",
-      "url": "https://arxiv.org/abs/2612.48262v1",
-      "arxivId": "2612.48262v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Chang Wu",
-        "Yuqi Zhu",
-        "Gang He",
-        "Jiahao Shi",
-        "Guancheng Quan",
-        "Kepeng Xu"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "emb",
-      "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
-      "summary": "Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure monitors are needed to promptly detect executions that are likely to be unsuccessful without repeatedly interrupting successful ones. Existing monitors, such as SAFE, control the probability of a false alarm via conformal cal",
-      "published": "2026-12-30T11:00:34Z",
-      "updated": "2026-12-30T11:00:34Z",
-      "url": "https://arxiv.org/abs/2612.48217v1",
-      "arxivId": "2612.48217v1",
-      "categories": [
-        "stat.ML",
-        "cs.LG"
-      ],
-      "authors": [
-        "Amirmohammad Farzaneh",
-        "Osvaldo Simeone"
-      ],
-      "authorCount": 2
-    },
-    {
-      "domain": "emb",
-      "title": "TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots",
-      "summary": "Two cameras can agree simply because both inspected the wrong rack row. We study how the provenance and spatial alignment of observations constrain a supervisor's decision to rule out a target. TetrisDog XR specifies how an interface should display the selected region, the evidence covering it, and the conclusions that must be withdrawn when a spatial mapping changes. We derive exact check budgets under uncertain reg",
-      "published": "2026-12-30T10:53:53Z",
-      "updated": "2026-12-30T10:53:53Z",
-      "url": "https://arxiv.org/abs/2612.48208v1",
-      "arxivId": "2612.48208v1",
-      "categories": [
-        "cs.HC",
-        "cs.RO"
-      ],
-      "authors": [
-        "Zoe Li",
-        "Andy Peng",
-        "Qianshi Zou",
-        "Xu Chen"
-      ],
-      "authorCount": 4
-    },
-    {
-      "domain": "emb",
-      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
-      "summary": "Multimodal large language models (MLLMs) are evaluated mainly on external abilities such as perception, reasoning, and task success, while internal capacities such as sense of agency remain little examined. Yet they matter for multi-arm robots, where each arm must represent its own state and tell its own control from the others' motion. We present VisuoSelf, a controlled benchmark of embodied self-recognition through",
-      "published": "2026-12-30T10:52:38Z",
-      "updated": "2026-12-30T10:52:38Z",
-      "url": "https://arxiv.org/abs/2612.48206v1",
-      "arxivId": "2612.48206v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "authors": [
-        "Yunfei Feng",
-        "Chunyi Li",
-        "Shengyu Guo",
-        "Rui Qing",
-        "Jianbo Zhang",
-        "Zicheng Zhang"
-      ],
-      "authorCount": 7
     }
   ],
-  "total": 44
+  "total": 45
 }
