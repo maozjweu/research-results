@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:52:44.387Z",
+  "generatedAt": "2027-01-01T03:22:43.887Z",
   "domains": [
     {
       "id": "llm",
@@ -611,6 +611,297 @@
     },
     {
       "domain": "emb",
+      "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "summary": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routi",
+      "published": "2026-12-31T11:19:39Z",
+      "updated": "2026-12-31T11:19:39Z",
+      "url": "https://arxiv.org/abs/2612.50263v1",
+      "arxivId": "2612.50263v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jianyu Chen",
+        "Chenyang Jiang",
+        "Junyu Long",
+        "Guoying Sun",
+        "Yandong Guo",
+        "Yiren Zhao"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "summary": "Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments. To extend the reasoning, planning and tool-use capabilities of general agents from the digital to the physical world, w",
+      "published": "2026-12-31T11:18:55Z",
+      "updated": "2026-12-31T11:18:55Z",
+      "url": "https://arxiv.org/abs/2612.50262v1",
+      "arxivId": "2612.50262v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "ZYT AI Team",
+        "Chuangxin Yuan",
+        "Fan Zhou",
+        "Guiyong Zheng",
+        "Guli Zhang",
+        "Hanpeng Zhao"
+      ],
+      "authorCount": 47
+    },
+    {
+      "domain": "emb",
+      "title": "KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation",
+      "summary": "General-purpose robotic agents face significant end-to-end latency when performing dynamic manipulation, spanning from target observation capture to gripper closure. Targets move continuously throughout perception, reasoning, and execution, so grasps planned from stale observations frequently fail. This creates a core decision challenge for the agent, which needs to judge both when to acquire additional observations ",
+      "published": "2026-12-31T10:53:42Z",
+      "updated": "2026-12-31T10:53:42Z",
+      "url": "https://arxiv.org/abs/2612.50234v1",
+      "arxivId": "2612.50234v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qijin Song",
+        "Weibang Bai"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to",
+      "published": "2026-12-31T08:37:36Z",
+      "updated": "2026-12-31T08:37:36Z",
+      "url": "https://arxiv.org/abs/2612.50057v1",
+      "arxivId": "2612.50057v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Ning Zhang",
+        "Yu Qiu",
+        "Chenhui Wang",
+        "Xiaoyu Yue"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "summary": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as c",
+      "published": "2026-12-31T08:25:20Z",
+      "updated": "2026-12-31T08:25:20Z",
+      "url": "https://arxiv.org/abs/2612.50045v1",
+      "arxivId": "2612.50045v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Wanyou Wang",
+        "Qichen Tan",
+        "Ziyi Liu",
+        "Sen Wang",
+        "Jiajie Xu",
+        "He Huang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+      "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion direc",
+      "published": "2026-12-31T07:58:03Z",
+      "updated": "2026-12-31T07:58:03Z",
+      "url": "https://arxiv.org/abs/2612.50021v1",
+      "arxivId": "2612.50021v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Liang Qin",
+        "Haolin Song",
+        "Sen Xu",
+        "Delong Li",
+        "Min Wang",
+        "Wengang Zhou"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+      "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tunin",
+      "published": "2026-12-31T07:42:43Z",
+      "updated": "2026-12-31T07:42:43Z",
+      "url": "https://arxiv.org/abs/2612.49995v1",
+      "arxivId": "2612.49995v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hsuan-I Ho",
+        "Can Zhang",
+        "Yu-Chiang Frank Wang",
+        "GimHee Lee"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
+      "summary": "Memory is essential for long-horizon robotic manipulation: robots must remember task progress and retrieve historical visual details. The key lies in accurately associating the current task with relevant memory. We propose OnCue, a hierarchical memory framework that supports task-guided recall. Language descriptions record task progress, while subtask indices address the corresponding historical visual memories; scen",
+      "published": "2026-12-31T07:38:26Z",
+      "updated": "2026-12-31T07:38:26Z",
+      "url": "https://arxiv.org/abs/2612.49986v1",
+      "arxivId": "2612.49986v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yaoting Huang",
+        "Yifu Yuan",
+        "Yue Wang",
+        "Yutong Li",
+        "Shuoheng Zhang",
+        "Hongyao Tang"
+      ],
+      "authorCount": 10
+    },
+    {
+      "domain": "emb",
+      "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+      "summary": "Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predicts short, input-dependent field values. Recent work has explored spec",
+      "published": "2026-12-31T07:12:05Z",
+      "updated": "2026-12-31T07:12:05Z",
+      "url": "https://arxiv.org/abs/2612.49951v1",
+      "arxivId": "2612.49951v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Yushan Huang",
+        "Yixiao Teng",
+        "Yun Li",
+        "Lejing Zhang",
+        "Tianyu Liu",
+        "Xu Lin"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies",
+      "summary": "Generalist robot policies predict action chunks comprising commands that low-level controllers translate into motion. Controller mismatch at deployment can cause identical commands to yield different physical consequences. Correcting such deviations requires specifying intended action consequences and using feedback on realized consequences to adjust subsequent actions. We propose a consequence-grounded action latent",
+      "published": "2026-12-31T06:49:23Z",
+      "updated": "2026-12-31T06:49:23Z",
+      "url": "https://arxiv.org/abs/2612.49918v1",
+      "arxivId": "2612.49918v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Chupeng Liu",
+        "Jialin Liu",
+        "Buqing Nie",
+        "Runkai Zhao",
+        "Yinchen Tian",
+        "Yicheng Zhu"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents",
+      "summary": "Deploying a tool-using LLM agent on a new robot requires a tool API: a Python driver exposing motion and perception primitives. Today that driver is hand-authored, at days to weeks of effort per robot. Frameworks such as ReAct, Code-as-Policies, and CodeAct assume this layer already exists; we ask whether the same LLM can also synthesize it. Auto-Adapter is a five-phase LLM-agent pipeline. It reads an MJCF/URDF spec ",
+      "published": "2026-12-31T06:47:18Z",
+      "updated": "2026-12-31T06:47:18Z",
+      "url": "https://arxiv.org/abs/2612.49914v1",
+      "arxivId": "2612.49914v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Yifan Wang",
+        "Zekun Wu",
+        "Kleyton Da Costa",
+        "Clara Crommen",
+        "Hana Emma Hadidi",
+        "Philip Colin Treleaven"
+      ],
+      "authorCount": 7
+    },
+    {
+      "domain": "emb",
+      "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+      "summary": "Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and open",
+      "published": "2026-12-31T06:45:39Z",
+      "updated": "2026-12-31T06:45:39Z",
+      "url": "https://arxiv.org/abs/2612.49912v1",
+      "arxivId": "2612.49912v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "authors": [
+        "Parthib Roy",
+        "Wesley Maia",
+        "Ross Greer"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations",
+      "summary": "Where should a robot agent get its knowledge of a task? Code-writing language-model agents can already control a mobile manipulator without a trained policy, but the know-how they need for each task is usually written by people or accumulated through the agent's own trial and error. We present TermiAgent-RSI, the agent of our GCWM 1.5 system, which learns this know-how by reading human demonstrations. Read distils te",
+      "published": "2026-12-31T05:35:46Z",
+      "updated": "2026-12-31T05:35:46Z",
+      "url": "https://arxiv.org/abs/2612.49828v1",
+      "arxivId": "2612.49828v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Sheng Wang",
+        "Yong Yin",
+        "Yiyang Yu",
+        "Yanxi Lu",
+        "Guangrui Shen",
+        "Yingzhe Li"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation",
+      "summary": "Cross-embodiment dexterous grasping requires accommodating morphological differences among different robotic hands. Existing methods are often tied to a specific hand or require hand-specific training, limiting their applications on new hands. We present a cross-embodiment grasp generation framework named DexGenTransfer that uses hand Model with Articulated and Non-rigid defOrmations (MANO) as a canonical hand repres",
+      "published": "2026-12-31T04:20:16Z",
+      "updated": "2026-12-31T04:20:16Z",
+      "url": "https://arxiv.org/abs/2612.49752v1",
+      "arxivId": "2612.49752v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Junhao Wang",
+        "Jianshu Hu",
+        "Shuguang Li",
+        "Xiao Li",
+        "Yutong Ban"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
       "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
       "summary": "A longstanding goal of robotics is to develop intelligent systems that operate autonomously in a complex and ever-changing world. As a task unfolds, users may revise their instructions, rendering previously completed work unnecessary, while changes in the physical environment may help or hinder progress. We argue that a hallmark of robotic intelligence is the ability to interpret these changes and determine which act",
       "published": "2026-12-31T03:48:38Z",
@@ -630,278 +921,7 @@
         "Xiatian Zhu"
       ],
       "authorCount": 6
-    },
-    {
-      "domain": "emb",
-      "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
-      "summary": "As a software-defined mobile robot changes its mission, the memory budget for its vision-language-action policy changes. The policy should lose little success rate at any budget while its inference time should not change. However, the precision of the action module often follows a fixed rule although the suitable rule depends on the budget and the location of the sensitive layers in each policy. To address this probl",
-      "published": "2026-12-31T02:56:07Z",
-      "updated": "2026-12-31T02:56:07Z",
-      "url": "https://arxiv.org/abs/2612.49644v1",
-      "arxivId": "2612.49644v1",
-      "categories": [
-        "cs.RO",
-        "cs.PF"
-      ],
-      "authors": [
-        "Seongjin Yun",
-        "Seungtae Hong",
-        "Jeong-Si Kim"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
-      "summary": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder ",
-      "published": "2026-12-30T20:15:43Z",
-      "updated": "2026-12-30T20:15:43Z",
-      "url": "https://arxiv.org/abs/2612.49308v1",
-      "arxivId": "2612.49308v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Zuojin Tang",
-        "Yunchuan Peng",
-        "Jingzhou You",
-        "Zeyu Guo",
-        "Yechi Liu",
-        "Renwen Cui"
-      ],
-      "authorCount": 27
-    },
-    {
-      "domain": "emb",
-      "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
-      "summary": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We prop",
-      "published": "2026-12-30T19:05:30Z",
-      "updated": "2026-12-30T19:05:30Z",
-      "url": "https://arxiv.org/abs/2612.49213v1",
-      "arxivId": "2612.49213v1",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CV",
-        "cs.RO"
-      ],
-      "authors": [
-        "Yeseul E. Chang",
-        "Woosang Lim",
-        "Jaewoo Lee"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "Ora: Real-Time, Long-Context Robot Intelligence",
-      "summary": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora",
-      "published": "2026-12-30T19:04:47Z",
-      "updated": "2026-12-30T19:04:47Z",
-      "url": "https://arxiv.org/abs/2612.49210v1",
-      "arxivId": "2612.49210v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Haoru Xue",
-        "Tonghe Zhang",
-        "Douglas Chen",
-        "Wenli Xiao",
-        "Chaoyi Pan",
-        "Ziqi Pang"
-      ],
-      "authorCount": 16
-    },
-    {
-      "domain": "emb",
-      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
-      "summary": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, l",
-      "published": "2026-12-30T19:01:38Z",
-      "updated": "2026-12-30T19:01:38Z",
-      "url": "https://arxiv.org/abs/2612.49205v1",
-      "arxivId": "2612.49205v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Hongyu Lan",
-        "Chengxiao Dong",
-        "Alessio Caporali",
-        "Lei Zhang",
-        "Xingbang Tang",
-        "Qian Chen"
-      ],
-      "authorCount": 14
-    },
-    {
-      "domain": "emb",
-      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-      "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a fram",
-      "published": "2026-12-30T18:55:11Z",
-      "updated": "2026-12-30T18:55:11Z",
-      "url": "https://arxiv.org/abs/2612.49133v1",
-      "arxivId": "2612.49133v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Liwei Zhu",
-        "Sen Wang",
-        "Leyan Zhou",
-        "Yunfei Bao",
-        "Miao Kang",
-        "Jie Wang"
-      ],
-      "authorCount": 7
-    },
-    {
-      "domain": "emb",
-      "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-      "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in ",
-      "published": "2026-12-30T18:51:43Z",
-      "updated": "2026-12-30T18:51:43Z",
-      "url": "https://arxiv.org/abs/2612.49119v1",
-      "arxivId": "2612.49119v1",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "authors": [
-        "Zongyao Yi",
-        "Joachim Hertzberg",
-        "Martin Atzmueller"
-      ],
-      "authorCount": 3
-    },
-    {
-      "domain": "emb",
-      "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
-      "summary": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act loop in which they perform detailed reasoning about visual feedback at the cost of substantial inference latency. To achieve fast action execution while preserving delib",
-      "published": "2026-12-30T18:03:21Z",
-      "updated": "2026-12-30T18:03:21Z",
-      "url": "https://arxiv.org/abs/2612.49170v1",
-      "arxivId": "2612.49170v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Pengchong Qiao",
-        "Kehan Li",
-        "Zesen Cheng",
-        "Minghao Zhu",
-        "Kun Xiang",
-        "Bohan Hou"
-      ],
-      "authorCount": 16
-    },
-    {
-      "domain": "emb",
-      "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
-      "summary": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive st",
-      "published": "2026-12-30T16:39:24Z",
-      "updated": "2026-12-30T16:39:24Z",
-      "url": "https://arxiv.org/abs/2612.48815v1",
-      "arxivId": "2612.48815v1",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "authors": [
-        "Chen Gao",
-        "Ke Jin",
-        "Yuhang Zheng",
-        "Xiangrun Meng",
-        "Tianye Zhou",
-        "Zekai Huang"
-      ],
-      "authorCount": 14
-    },
-    {
-      "domain": "emb",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with",
-      "published": "2026-12-30T16:04:31Z",
-      "updated": "2026-12-30T16:04:31Z",
-      "url": "https://arxiv.org/abs/2612.48731v1",
-      "arxivId": "2612.48731v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Hongcheng Gao",
-        "Zelin Zheng",
-        "Alex Zhou",
-        "Jay Zhu",
-        "Shijia Ge",
-        "Yazhe Wang"
-      ],
-      "authorCount": 12
-    },
-    {
-      "domain": "emb",
-      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-      "summary": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose ",
-      "published": "2026-12-30T15:41:08Z",
-      "updated": "2026-12-30T15:41:08Z",
-      "url": "https://arxiv.org/abs/2612.48680v1",
-      "arxivId": "2612.48680v1",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "authors": [
-        "Michael Qian Vergnolle",
-        "Yunyue Wei",
-        "Jinhao Xu",
-        "Wanying Cao",
-        "Meili Vergnolle",
-        "Yanan Sui"
-      ],
-      "authorCount": 6
-    },
-    {
-      "domain": "emb",
-      "title": "MEMI: Reverse-Engineering What Robots Should Remember",
-      "summary": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal",
-      "published": "2026-12-30T15:09:38Z",
-      "updated": "2026-12-30T15:09:38Z",
-      "url": "https://arxiv.org/abs/2612.48606v1",
-      "arxivId": "2612.48606v1",
-      "categories": [
-        "cs.RO"
-      ],
-      "authors": [
-        "Sooyoung Ryu",
-        "Yinpei Dai",
-        "Yilun Du",
-        "Chelsea Finn",
-        "Yuejiang Liu"
-      ],
-      "authorCount": 5
-    },
-    {
-      "domain": "emb",
-      "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
-      "summary": "A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed b",
-      "published": "2026-12-30T13:44:26Z",
-      "updated": "2026-12-30T13:44:26Z",
-      "url": "https://arxiv.org/abs/2612.48464v1",
-      "arxivId": "2612.48464v1",
-      "categories": [
-        "cs.LG"
-      ],
-      "authors": [
-        "Zeqiang Zhang",
-        "Zhao Yang",
-        "Fabian Wurzberger",
-        "Vincent François-Lavet",
-        "Arne Peter Raulf",
-        "Daniel Alexander Braun"
-      ],
-      "authorCount": 6
     }
   ],
-  "total": 44
+  "total": 45
 }
