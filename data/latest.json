@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:32:40.775Z",
+  "generatedAt": "2027-01-01T05:52:40.748Z",
   "domains": [
     {
       "id": "llm",
@@ -15,8 +15,7 @@
     {
       "id": "emb",
       "name": "具身智能",
-      "count": 0,
-      "error": "arxiv emb status 429"
+      "count": 15
     }
   ],
   "items": [
@@ -323,7 +322,308 @@
         "Lequan Yu"
       ],
       "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+      "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (ta",
+      "published": "2026-12-31T15:43:03Z",
+      "updated": "2026-12-31T15:43:03Z",
+      "url": "https://arxiv.org/abs/2612.50728v1",
+      "arxivId": "2612.50728v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Yoshihiro Sato",
+        "Sunhwi Kang",
+        "Katsushi Ikeuchi"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+      "summary": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and ta",
+      "published": "2026-12-31T15:21:18Z",
+      "updated": "2026-12-31T15:21:18Z",
+      "url": "https://arxiv.org/abs/2612.50682v1",
+      "arxivId": "2612.50682v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Jian Liu",
+        "Shujuan Chen",
+        "Jian Xiao",
+        "Junyao Song",
+        "Yuchang Zhu",
+        "Na Zhao"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-st",
+      "published": "2026-12-31T15:09:33Z",
+      "updated": "2026-12-31T15:09:33Z",
+      "url": "https://arxiv.org/abs/2612.50662v1",
+      "arxivId": "2612.50662v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Xuji Zhang"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "emb",
+      "title": "TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents",
+      "summary": "Hierarchical robotic agents typically monitor execution progress by periodically querying a vision-language model (VLM). However, this paradigm frequently blocks the agent loop, incurs high API costs, and suffers from limited recognition accuracy. To address this limitation, we present TaskJev, a streaming verifier that scores continued execution, subgoal completion, and failure intervention from visual history. Trai",
+      "published": "2026-12-31T15:04:25Z",
+      "updated": "2026-12-31T15:04:25Z",
+      "url": "https://arxiv.org/abs/2612.50648v1",
+      "arxivId": "2612.50648v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jingqiu Wu",
+        "Lei Yao",
+        "Yirui Zhou",
+        "Lap-Pui Chau",
+        "Yi Wang"
+      ],
+      "authorCount": 5
+    },
+    {
+      "domain": "emb",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "summary": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid o",
+      "published": "2026-12-31T14:36:38Z",
+      "updated": "2026-12-31T14:36:38Z",
+      "url": "https://arxiv.org/abs/2612.50598v1",
+      "arxivId": "2612.50598v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Marcin Spoczynski",
+        "Selvakumar Panneer",
+        "Alexander Heinecke"
+      ],
+      "authorCount": 3
+    },
+    {
+      "domain": "emb",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoi",
+      "published": "2026-12-31T14:28:45Z",
+      "updated": "2026-12-31T14:28:45Z",
+      "url": "https://arxiv.org/abs/2612.50583v1",
+      "arxivId": "2612.50583v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yongdong Wang",
+        "Yuya Shimizu",
+        "Yusheng Wang",
+        "Jiaxu Wu",
+        "Tetsushi Kamegawa",
+        "Yuichiro Toda"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+      "summary": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose",
+      "published": "2026-12-31T14:04:55Z",
+      "updated": "2026-12-31T14:04:55Z",
+      "url": "https://arxiv.org/abs/2612.50536v1",
+      "arxivId": "2612.50536v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jingliang Gu"
+      ],
+      "authorCount": 1
+    },
+    {
+      "domain": "emb",
+      "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+      "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future pred",
+      "published": "2026-12-31T13:30:45Z",
+      "updated": "2026-12-31T13:30:45Z",
+      "url": "https://arxiv.org/abs/2612.50474v1",
+      "arxivId": "2612.50474v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jeong-Jung Kim",
+        "Dooyeol Koh",
+        "Changki Sung",
+        "Chang-Hyun Kim"
+      ],
+      "authorCount": 4
+    },
+    {
+      "domain": "emb",
+      "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+      "summary": "Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have",
+      "published": "2026-12-31T11:50:54Z",
+      "updated": "2026-12-31T11:50:54Z",
+      "url": "https://arxiv.org/abs/2612.50307v1",
+      "arxivId": "2612.50307v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yuzhe Gu",
+        "Reva Agarwal",
+        "Andrew Tao",
+        "Benjamin Irving",
+        "Xiaoliang \"David'' Wei",
+        "Yi Zhang"
+      ],
+      "authorCount": 6
+    },
+    {
+      "domain": "emb",
+      "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "summary": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routi",
+      "published": "2026-12-31T11:19:39Z",
+      "updated": "2026-12-31T11:19:39Z",
+      "url": "https://arxiv.org/abs/2612.50263v1",
+      "arxivId": "2612.50263v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Jianyu Chen",
+        "Chenyang Jiang",
+        "Junyu Long",
+        "Guoying Sun",
+        "Yandong Guo",
+        "Yiren Zhao"
+      ],
+      "authorCount": 11
+    },
+    {
+      "domain": "emb",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "summary": "Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments. To extend the reasoning, planning and tool-use capabilities of general agents from the digital to the physical world, w",
+      "published": "2026-12-31T11:18:55Z",
+      "updated": "2026-12-31T11:18:55Z",
+      "url": "https://arxiv.org/abs/2612.50262v1",
+      "arxivId": "2612.50262v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "ZYT AI Team",
+        "Chuangxin Yuan",
+        "Fan Zhou",
+        "Guiyong Zheng",
+        "Guli Zhang",
+        "Hanpeng Zhao"
+      ],
+      "authorCount": 47
+    },
+    {
+      "domain": "emb",
+      "title": "KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation",
+      "summary": "General-purpose robotic agents face significant end-to-end latency when performing dynamic manipulation, spanning from target observation capture to gripper closure. Targets move continuously throughout perception, reasoning, and execution, so grasps planned from stale observations frequently fail. This creates a core decision challenge for the agent, which needs to judge both when to acquire additional observations ",
+      "published": "2026-12-31T10:53:42Z",
+      "updated": "2026-12-31T10:53:42Z",
+      "url": "https://arxiv.org/abs/2612.50234v1",
+      "arxivId": "2612.50234v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Qijin Song",
+        "Weibang Bai"
+      ],
+      "authorCount": 2
+    },
+    {
+      "domain": "emb",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to",
+      "published": "2026-12-31T08:37:36Z",
+      "updated": "2026-12-31T08:37:36Z",
+      "url": "https://arxiv.org/abs/2612.50057v1",
+      "arxivId": "2612.50057v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Ning Zhang",
+        "Yu Qiu",
+        "Chenhui Wang",
+        "Xiaoyu Yue"
+      ],
+      "authorCount": 9
+    },
+    {
+      "domain": "emb",
+      "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "summary": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as c",
+      "published": "2026-12-31T08:25:20Z",
+      "updated": "2026-12-31T08:25:20Z",
+      "url": "https://arxiv.org/abs/2612.50045v1",
+      "arxivId": "2612.50045v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "authors": [
+        "Wanyou Wang",
+        "Qichen Tan",
+        "Ziyi Liu",
+        "Sen Wang",
+        "Jiajie Xu",
+        "He Huang"
+      ],
+      "authorCount": 8
+    },
+    {
+      "domain": "emb",
+      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+      "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion direc",
+      "published": "2026-12-31T07:58:03Z",
+      "updated": "2026-12-31T07:58:03Z",
+      "url": "https://arxiv.org/abs/2612.50021v1",
+      "arxivId": "2612.50021v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "authors": [
+        "Liang Qin",
+        "Haolin Song",
+        "Sen Xu",
+        "Delong Li",
+        "Min Wang",
+        "Wengang Zhou"
+      ],
+      "authorCount": 8
     }
   ],
-  "total": 15
+  "total": 30
 }
